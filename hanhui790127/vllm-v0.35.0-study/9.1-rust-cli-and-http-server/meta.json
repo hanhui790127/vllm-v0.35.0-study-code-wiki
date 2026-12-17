@@ -1,0 +1,444 @@
+{
+  "slug": "9.1-rust-cli-and-http-server",
+  "title": "Rust CLI and HTTP Server",
+  "page_title": "Rust CLI and HTTP Server | hanhui790127/vllm-v0.35.0-study | DeepWiki",
+  "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/9.1-rust-cli-and-http-server",
+  "http_status": 200,
+  "rendered": true,
+  "stats": {
+    "body_chars": 10273,
+    "html_bytes": 1088679,
+    "code_tags": 86,
+    "pre_blocks": 2,
+    "tables": 1,
+    "svg_total": 106,
+    "github_links": 77,
+    "headings": {
+      "h1": 1,
+      "h2": 5,
+      "h3": 6,
+      "h4": 0,
+      "h5": 0,
+      "h6": 0
+    },
+    "flowchart_svgs": 1
+  },
+  "figures": [
+    "fig_001.svg"
+  ],
+  "github_refs": [
+    {
+      "commit": "8046d172",
+      "path": "rust/src/chat/src/backend/hf.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/chat/src/backend/hf.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/chat/src/backend/mod.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/chat/src/backend/mod.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/cmd/src/cli.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/cmd/src/cli.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/cmd/src/cli/tests.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/cmd/src/cli/tests.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/cmd/src/cli/unsupported.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/cmd/src/cli/unsupported.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/managed-engine/src/cli.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/managed-engine/src/cli.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/server/examples/external_engine_openai_qwen.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/server/examples/external_engine_openai_qwen.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/server/src/config.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/server/src/config.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/server/src/lib.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/server/src/lib.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/server/src/render.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/server/src/render.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/server/src/routes.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/server/src/routes.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/server/src/routes/inference/generate.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/server/src/routes/inference/generate.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/server/src/routes/inference/generate/convert.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/server/src/routes/inference/generate/convert.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/server/src/routes/inference/generate/types.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/server/src/routes/inference/generate/types.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/server/src/routes/inference/generate/validate.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/server/src/routes/inference/generate/validate.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/server/src/routes/openai/chat_completions.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/server/src/routes/openai/chat_completions.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/server/src/routes/openai/chat_completions/convert.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/server/src/routes/openai/chat_completions/convert.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/server/src/routes/openai/chat_completions/types.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/server/src/routes/openai/chat_completions/types.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/server/src/routes/openai/chat_completions/validate.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/server/src/routes/openai/chat_completions/validate.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/server/src/routes/openai/completions.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/server/src/routes/openai/completions.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/server/src/routes/openai/completions/convert.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/server/src/routes/openai/completions/convert.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/server/src/routes/openai/completions/types.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/server/src/routes/openai/completions/types.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/server/src/routes/openai/completions/validate.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/server/src/routes/openai/completions/validate.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/server/src/routes/openai/utils/mod.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/server/src/routes/openai/utils/mod.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/server/src/routes/openai/utils/types.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/server/src/routes/openai/utils/types.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/server/src/routes/render.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/server/src/routes/render.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/server/src/routes/tests.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/server/src/routes/tests.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/server/src/routes/tokenize/types.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/server/src/routes/tokenize/types.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/server/src/state.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/server/src/state.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/cmd/src/cli.rs",
+      "line_start": 63,
+      "line_end": 72,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/cmd/src/cli.rs#L63-L72"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/cmd/src/cli.rs",
+      "line_start": 129,
+      "line_end": 141,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/cmd/src/cli.rs#L129-L141"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/cmd/src/cli.rs",
+      "line_start": 143,
+      "line_end": 148,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/cmd/src/cli.rs#L143-L148"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/cmd/src/cli.rs",
+      "line_start": 139,
+      "line_end": 140,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/cmd/src/cli.rs#L139-L140"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/cmd/src/cli.rs",
+      "line_start": 105,
+      "line_end": 105,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/cmd/src/cli.rs#L105-L105"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/server/src/config.rs",
+      "line_start": 75,
+      "line_end": 130,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/server/src/config.rs#L75-L130"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/cmd/tests.rs",
+      "line_start": 28,
+      "line_end": 34,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/cmd/tests.rs#L28-L34"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/server/src/config.rs",
+      "line_start": 49,
+      "line_end": 59,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/server/src/config.rs#L49-L59"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/cmd/src/cli.rs",
+      "line_start": 63,
+      "line_end": 148,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/cmd/src/cli.rs#L63-L148"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/server/src/config.rs",
+      "line_start": 49,
+      "line_end": 130,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/server/src/config.rs#L49-L130"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/cmd/src/cli/tests.rs",
+      "line_start": 28,
+      "line_end": 51,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/cmd/src/cli/tests.rs#L28-L51"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/server/src/routes.rs",
+      "line_start": 119,
+      "line_end": 124,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/server/src/routes.rs#L119-L124"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/server/src/routes.rs",
+      "line_start": 98,
+      "line_end": 106,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/server/src/routes.rs#L98-L106"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/server/src/routes.rs",
+      "line_start": 109,
+      "line_end": 115,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/server/src/routes.rs#L109-L115"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/server/src/routes.rs",
+      "line_start": 128,
+      "line_end": 129,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/server/src/routes.rs#L128-L129"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/server/src/routes.rs",
+      "line_start": 130,
+      "line_end": 130,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/server/src/routes.rs#L130-L130"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/server/src/routes.rs",
+      "line_start": 44,
+      "line_end": 194,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/server/src/routes.rs#L44-L194"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/server/src/routes/openai/chat_completions.rs",
+      "line_start": 71,
+      "line_end": 154,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/server/src/routes/openai/chat_completions.rs#L71-L154"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/server/src/routes/openai/chat_completions.rs",
+      "line_start": 76,
+      "line_end": 83,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/server/src/routes/openai/chat_completions.rs#L76-L83"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/server/src/routes/openai/chat_completions.rs",
+      "line_start": 81,
+      "line_end": 83,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/server/src/routes/openai/chat_completions.rs#L81-L83"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/server/src/routes/openai/chat_completions_convert.rs",
+      "line_start": 75,
+      "line_end": 75,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/server/src/routes/openai/chat_completions_convert.rs#L75-L75"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/server/src/routes/openai/chat_completions/convert.rs",
+      "line_start": 30,
+      "line_end": 161,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/server/src/routes/openai/chat_completions/convert.rs#L30-L161"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/server/src/routes/openai/chat_completions.rs",
+      "line_start": 105,
+      "line_end": 152,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/server/src/routes/openai/chat_completions.rs#L105-L152"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/server/src/routes/openai/completions.rs",
+      "line_start": 73,
+      "line_end": 77,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/server/src/routes/openai/completions.rs#L73-L77"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/server/src/routes/openai/completions.rs",
+      "line_start": 86,
+      "line_end": 89,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/server/src/routes/openai/completions.rs#L86-L89"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/server/src/routes/openai/completions.rs",
+      "line_start": 60,
+      "line_end": 133,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/server/src/routes/openai/completions.rs#L60-L133"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/server/src/routes/inference/generate.rs",
+      "line_start": 62,
+      "line_end": 66,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/server/src/routes/inference/generate.rs#L62-L66"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/server/src/routes/inference/generate.rs",
+      "line_start": 72,
+      "line_end": 136,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/server/src/routes/inference/generate.rs#L72-L136"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/server/src/routes/openai/completions.rs",
+      "line_start": 60,
+      "line_end": 135,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/server/src/routes/openai/completions.rs#L60-L135"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/server/src/routes/inference/generate.rs",
+      "line_start": 62,
+      "line_end": 137,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/server/src/routes/inference/generate.rs#L62-L137"
+    }
+  ]
+}

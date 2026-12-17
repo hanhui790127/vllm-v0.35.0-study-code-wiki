@@ -1,0 +1,522 @@
+{
+  "slug": "3.1-gpumodelrunner-and-cuda-graphs",
+  "title": "GPUModelRunner and CUDA Graphs",
+  "page_title": "GPUModelRunner and CUDA Graphs | hanhui790127/vllm-v0.35.0-study | DeepWiki",
+  "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/3.1-gpumodelrunner-and-cuda-graphs",
+  "http_status": 200,
+  "rendered": true,
+  "stats": {
+    "body_chars": 7429,
+    "html_bytes": 1061287,
+    "code_tags": 29,
+    "pre_blocks": 2,
+    "tables": 0,
+    "svg_total": 113,
+    "github_links": 89,
+    "headings": {
+      "h1": 1,
+      "h2": 5,
+      "h3": 1,
+      "h4": 0,
+      "h5": 0,
+      "h6": 0
+    },
+    "flowchart_svgs": 2
+  },
+  "figures": [
+    "fig_001.svg",
+    "fig_002.svg"
+  ],
+  "github_refs": [
+    {
+      "commit": "8046d172",
+      "path": "tests/kernels/attention/test_mixed_causal_attn.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/kernels/attention/test_mixed_causal_attn.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/models/test_deepseek_v41_decoder_replay_layers.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/models/test_deepseek_v41_decoder_replay_layers.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/models/test_deepseek_v41_replay_batch.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/models/test_deepseek_v41_replay_batch.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/models/test_qwen3_5_mtp_config.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/models/test_qwen3_5_mtp_config.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/multimodal/test_registry.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/multimodal/test_registry.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/cudagraph/test_breakable_cudagraph.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/cudagraph/test_breakable_cudagraph.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/cudagraph/test_cudagraph_dispatch.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/cudagraph/test_cudagraph_dispatch.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/cudagraph/test_cudagraph_manager.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/cudagraph/test_cudagraph_manager.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/cudagraph/test_cudagraph_mode.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/cudagraph/test_cudagraph_mode.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/e2e/spec_decode/draft_model/test_structured_output_pp.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/e2e/spec_decode/draft_model/test_structured_output_pp.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/e2e/spec_decode/mtp/qwen3_5/test_mtp.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/e2e/spec_decode/mtp/qwen3_5/test_mtp.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/spec_decode/test_adaptive_verification.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/spec_decode/test_adaptive_verification.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/spec_decode/test_dynamic_sd_cug.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/spec_decode/test_dynamic_sd_cug.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/test_outputs.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/test_outputs.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/worker/test_async_output_fault_flag.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/worker/test_async_output_fault_flag.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/worker/test_conf_compute_streams.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/worker/test_conf_compute_streams.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/worker/test_draft_tokens_handler.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/worker/test_draft_tokens_handler.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/worker/test_gpu_model_runner_v2.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/worker/test_gpu_model_runner_v2.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/worker/test_gpu_model_runner_v2_cudagraph_profiling.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/worker/test_gpu_model_runner_v2_cudagraph_profiling.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/worker/test_gpu_target_dependent_ar_speculator.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/worker/test_gpu_target_dependent_ar_speculator.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/worker/test_gpu_ubatch_slicing.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/worker/test_gpu_ubatch_slicing.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/worker/test_gpu_warmup_blocks.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/worker/test_gpu_warmup_blocks.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/worker/test_mixed_warmup_gate.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/worker/test_mixed_warmup_gate.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/compilation/breakable_cudagraph.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/compilation/breakable_cudagraph.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/compilation/cuda_graph.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/compilation/cuda_graph.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/device_communicators/cuda_wrapper.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/device_communicators/cuda_wrapper.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/warmup/flashinfer_sparse_mla_warmup.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/warmup/flashinfer_sparse_mla_warmup.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v41/decoder_replay_layers.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v41/decoder_replay_layers.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v41/nvidia/decoder_replay_cudagraph.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v41/nvidia/decoder_replay_cudagraph.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v41/nvidia/model_state.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v41/nvidia/model_state.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/hy_v4/common/dfly_speculator.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/hy_v4/common/dfly_speculator.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/multimodal/registry.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/multimodal/registry.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/utils/gc_utils.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/utils/gc_utils.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/conf_compute_utils.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/conf_compute_utils.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/outputs.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/outputs.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/gpu/async_utils.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/gpu/async_utils.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/gpu/cp_utils.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/gpu/cp_utils.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/gpu/cudagraph_utils.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/gpu/cudagraph_utils.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/gpu/dp_utils.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/gpu/dp_utils.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/gpu/model_runner.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/gpu/model_runner.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/gpu/sample/output.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/gpu/sample/output.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/gpu/spec_decode/adaptive_verification.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/gpu/spec_decode/adaptive_verification.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/gpu/spec_decode/autoregressive/cudagraph_utils.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/gpu/spec_decode/autoregressive/cudagraph_utils.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/gpu/spec_decode/autoregressive/speculator.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/gpu/spec_decode/autoregressive/speculator.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/gpu/spec_decode/dflash/cudagraph.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/gpu/spec_decode/dflash/cudagraph.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/gpu/spec_decode/dflash/speculator.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/gpu/spec_decode/dflash/speculator.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/gpu/spec_decode/extract_hidden_states.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/gpu/spec_decode/extract_hidden_states.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/gpu/spec_decode/multi_module_mtp/speculator.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/gpu/spec_decode/multi_module_mtp/speculator.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/gpu/spec_decode/speculator.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/gpu/spec_decode/speculator.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/gpu/spec_decode/standalone_ar/speculator.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/gpu/spec_decode/standalone_ar/speculator.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/gpu/spec_decode/target_dependent_ar/speculator.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/gpu/spec_decode/target_dependent_ar/speculator.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/gpu/spec_decode/utils.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/gpu/spec_decode/utils.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/gpu/ubatch_utils.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/gpu/ubatch_utils.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/gpu/warmup.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/gpu/warmup.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/gpu/model_runner.py",
+      "line_start": 33,
+      "line_end": 179,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/gpu/model_runner.py#L33-L179"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/gpu/cudagraph_utils.py",
+      "line_start": 145,
+      "line_end": 176,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/gpu/cudagraph_utils.py#L145-L176"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/gpu/model_runner.py",
+      "line_start": 3,
+      "line_end": 7,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/gpu/model_runner.py#L3-L7"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/core/sched/output.py",
+      "line_start": 86,
+      "line_end": 86,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/core/sched/output.py#L86-L86"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/gpu/model_runner.py",
+      "line_start": 3,
+      "line_end": 179,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/gpu/model_runner.py#L3-L179"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/gpu/cudagraph_utils.py",
+      "line_start": 75,
+      "line_end": 90,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/gpu/cudagraph_utils.py#L75-L90"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/compilation/breakable_cudagraph.py",
+      "line_start": 34,
+      "line_end": 36,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/compilation/breakable_cudagraph.py#L34-L36"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/gpu/cudagraph_utils.py",
+      "line_start": 136,
+      "line_end": 142,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/gpu/cudagraph_utils.py#L136-L142"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/gpu/cudagraph_utils.py",
+      "line_start": 75,
+      "line_end": 176,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/gpu/cudagraph_utils.py#L75-L176"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/gpu/model_runner.py",
+      "line_start": 130,
+      "line_end": 130,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/gpu/model_runner.py#L130-L130"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/gpu/cudagraph_utils.py",
+      "line_start": 88,
+      "line_end": 89,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/gpu/cudagraph_utils.py#L88-L89"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/worker/test_gpu_model_runner_v2.py",
+      "line_start": 95,
+      "line_end": 102,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/worker/test_gpu_model_runner_v2.py#L95-L102"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/utils/gc_utils.py",
+      "line_start": 81,
+      "line_end": 81,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/utils/gc_utils.py#L81-L81"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/gpu/warmup.py",
+      "line_start": 165,
+      "line_end": 178,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/gpu/warmup.py#L165-L178"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/worker/test_gpu_warmup_blocks.py",
+      "line_start": 3,
+      "line_end": 9,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/worker/test_gpu_warmup_blocks.py#L3-L9"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/warmup/jit_warmup.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/warmup/jit_warmup.py"
+    }
+  ]
+}

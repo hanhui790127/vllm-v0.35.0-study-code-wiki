@@ -1,0 +1,697 @@
+{
+  "slug": "5.3-quantization",
+  "title": "Quantization",
+  "page_title": "Quantization | hanhui790127/vllm-v0.35.0-study | DeepWiki",
+  "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/5.3-quantization",
+  "http_status": 200,
+  "rendered": true,
+  "stats": {
+    "body_chars": 8284,
+    "html_bytes": 1101543,
+    "code_tags": 62,
+    "pre_blocks": 2,
+    "tables": 0,
+    "svg_total": 129,
+    "github_links": 103,
+    "headings": {
+      "h1": 1,
+      "h2": 7,
+      "h3": 1,
+      "h4": 0,
+      "h5": 0,
+      "h6": 0
+    },
+    "flowchart_svgs": 2
+  },
+  "figures": [
+    "fig_001.svg",
+    "fig_002.svg"
+  ],
+  "github_refs": [
+    {
+      "commit": "8046d172",
+      "path": "cmake/external_projects/triton_kernels.cmake",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/cmake/external_projects/triton_kernels.cmake"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docs/features/quantization/llm_compressor/README.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docs/features/quantization/llm_compressor/README.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docs/features/quantization/modelopt.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docs/features/quantization/modelopt.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docs/features/quantization/online.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docs/features/quantization/online.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/distributed/test_eplb_quant_scale_consistency.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/distributed/test_eplb_quant_scale_consistency.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/distributed/test_localization.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/distributed/test_localization.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/evals/gsm8k/configs/humming/Qwen3-4B-mixed-quant-RTN-humming.yaml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/evals/gsm8k/configs/humming/Qwen3-4B-mixed-quant-RTN-humming.yaml"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/evals/gsm8k/configs/humming/Qwen3-4B-mixed-quant-RTN-no-w4a4-humming.yaml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/evals/gsm8k/configs/humming/Qwen3-4B-mixed-quant-RTN-no-w4a4-humming.yaml"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/evals/gsm8k/configs/humming/config-act-int8.txt",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/evals/gsm8k/configs/humming/config-act-int8.txt"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/kernels/moe/test_flashinfer_cutedsl_nvfp4_moe.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/kernels/moe/test_flashinfer_cutedsl_nvfp4_moe.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/kernels/moe/test_gpt_oss_triton_kernels.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/kernels/moe/test_gpt_oss_triton_kernels.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/kernels/moe/test_modular_oai_triton_moe.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/kernels/moe/test_modular_oai_triton_moe.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/kernels/moe/test_mori_moe.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/kernels/moe/test_mori_moe.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/kernels/moe/test_mori_prepare_finalize.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/kernels/moe/test_mori_prepare_finalize.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/kernels/moe/test_rocm_aiter_moe.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/kernels/moe/test_rocm_aiter_moe.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/kernels/quantization/test_mxfp4_triton_ep.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/kernels/quantization/test_mxfp4_triton_ep.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/models/kimi_k3/test_gfx942_int4.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/models/kimi_k3/test_gfx942_int4.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/models/quantization/test_gptq_marlin.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/models/quantization/test_gptq_marlin.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/quantization/test_auto_gptq.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/quantization/test_auto_gptq.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/quantization/test_compressed_tensors.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/quantization/test_compressed_tensors.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/quantization/test_gptq_dynamic.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/quantization/test_gptq_dynamic.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/quantization/test_lm_head.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/quantization/test_lm_head.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/quantization/test_modelopt.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/quantization/test_modelopt.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/quantization/test_modelopt_nvfp4_embedding.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/quantization/test_modelopt_nvfp4_embedding.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/quantization/test_moe_wna16.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/quantization/test_moe_wna16.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/quantization/test_online.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/quantization/test_online.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/quantization/test_quantization_config_args.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/quantization/test_quantization_config_args.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/quantization/test_trtllm_nvfp4_hidden_dim_padding.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/quantization/test_trtllm_nvfp4_hidden_dim_padding.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/transformers_utils/test_config.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/transformers_utils/test_config.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/metrics/test_perf_metrics.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/metrics/test_perf_metrics.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/config/quantization.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/config/quantization.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/localization.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/localization.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/kernels/linear/scaled_mm/marlin.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/kernels/linear/scaled_mm/marlin.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/fused_moe/experts/flashinfer_cutedsl_moe.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/fused_moe/experts/flashinfer_cutedsl_moe.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/fused_moe/experts/gpt_oss_triton_kernels_moe.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/fused_moe/experts/gpt_oss_triton_kernels_moe.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/fused_moe/experts/rocm_aiter_moe.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/fused_moe/experts/rocm_aiter_moe.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/fused_moe/oracle/fp8.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/fused_moe/oracle/fp8.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/fused_moe/oracle/int_wna16.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/fused_moe/oracle/int_wna16.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/fused_moe/oracle/mxfp4.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/fused_moe/oracle/mxfp4.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/fused_moe/oracle/nvfp4.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/fused_moe/oracle/nvfp4.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/fused_moe/prepare_finalize/mori.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/fused_moe/prepare_finalize/mori.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/quantization/__init__.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/quantization/__init__.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/quantization/auto_awq.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/quantization/auto_awq.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/quantization/auto_gptq.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/quantization/auto_gptq.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/quantization/base_config.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/quantization/base_config.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/quantization/compressed_tensors/compressed_tensors.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/quantization/compressed_tensors/compressed_tensors.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/quantization/compressed_tensors/compressed_tensors_moe/compressed_tensors_moe.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/quantization/compressed_tensors/compressed_tensors_moe/compressed_tensors_moe.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/quantization/compressed_tensors/compressed_tensors_moe/compressed_tensors_moe_w4a4_nvfp4.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/quantization/compressed_tensors/compressed_tensors_moe/compressed_tensors_moe_w4a4_nvfp4.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/quantization/compressed_tensors/compressed_tensors_moe/compressed_tensors_moe_w4a8_mxfp4.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/quantization/compressed_tensors/compressed_tensors_moe/compressed_tensors_moe_w4a8_mxfp4.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/quantization/compressed_tensors/compressed_tensors_moe/compressed_tensors_moe_w8a8_fp8.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/quantization/compressed_tensors/compressed_tensors_moe/compressed_tensors_moe_w8a8_fp8.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/quantization/compressed_tensors/compressed_tensors_moe/compressed_tensors_moe_w8a8_mxfp8.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/quantization/compressed_tensors/compressed_tensors_moe/compressed_tensors_moe_w8a8_mxfp8.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/quantization/compressed_tensors/compressed_tensors_moe/compressed_tensors_moe_wna16.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/quantization/compressed_tensors/compressed_tensors_moe/compressed_tensors_moe_wna16.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/quantization/compressed_tensors/schemes/__init__.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/quantization/compressed_tensors/schemes/__init__.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/quantization/compressed_tensors/schemes/compressed_tensors_w4a4_nvfp4.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/quantization/compressed_tensors/schemes/compressed_tensors_w4a4_nvfp4.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/quantization/compressed_tensors/schemes/compressed_tensors_w4a8_fp8.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/quantization/compressed_tensors/schemes/compressed_tensors_w4a8_fp8.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/quantization/compressed_tensors/schemes/compressed_tensors_w4a8_int.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/quantization/compressed_tensors/schemes/compressed_tensors_w4a8_int.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/quantization/compressed_tensors/schemes/compressed_tensors_w6a8_mxfp6.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/quantization/compressed_tensors/schemes/compressed_tensors_w6a8_mxfp6.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/quantization/compressed_tensors/schemes/compressed_tensors_w8a16_fp8.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/quantization/compressed_tensors/schemes/compressed_tensors_w8a16_fp8.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/quantization/compressed_tensors/schemes/compressed_tensors_w8a8_fp8.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/quantization/compressed_tensors/schemes/compressed_tensors_w8a8_fp8.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/quantization/compressed_tensors/schemes/compressed_tensors_wNa16.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/quantization/compressed_tensors/schemes/compressed_tensors_wNa16.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/quantization/compressed_tensors/schemes/compressed_tensors_wNa4.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/quantization/compressed_tensors/schemes/compressed_tensors_wNa4.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/quantization/compressed_tensors/schemes/compressed_tensors_wNa8.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/quantization/compressed_tensors/schemes/compressed_tensors_wNa8.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/quantization/compressed_tensors/schemes/compressed_tensors_wNa8o8.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/quantization/compressed_tensors/schemes/compressed_tensors_wNa8o8.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/quantization/fp8.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/quantization/fp8.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/quantization/inc/schemes/inc_mxfp8_moe.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/quantization/inc/schemes/inc_mxfp8_moe.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/quantization/modelopt.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/quantization/modelopt.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/quantization/moe_wna16.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/quantization/moe_wna16.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/quantization/mxfp4.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/quantization/mxfp4.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/quantization/online/base.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/quantization/online/base.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/quantization/online/fp8.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/quantization/online/fp8.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/quantization/online/int4.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/quantization/online/int4.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/quantization/online/moe_base.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/quantization/online/moe_base.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/quantization/online/mxfp4.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/quantization/online/mxfp4.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/quantization/online/mxfp8.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/quantization/online/mxfp8.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/quantization/online/nvfp4.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/quantization/online/nvfp4.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/quantization/online/requantization.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/quantization/online/requantization.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/quantization/quark/quark_moe.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/quantization/quark/quark_moe.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/quantization/utils/flashinfer_fp4_moe.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/quantization/utils/flashinfer_fp4_moe.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/quantization/utils/gptq_utils.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/quantization/utils/gptq_utils.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/quantization/utils/mxfp4_utils.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/quantization/utils/mxfp4_utils.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/scalar_type.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/scalar_type.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/metrics/perf.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/metrics/perf.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/spec_decode/metrics.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/spec_decode/metrics.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/quantization/test_online.py",
+      "line_start": 80,
+      "line_end": 84,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/quantization/test_online.py#L80-L84"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/quantization/fp8.py",
+      "line_start": 92,
+      "line_end": 186,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/quantization/fp8.py#L92-L186"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/quantization/modelopt.py",
+      "line_start": 27,
+      "line_end": 28,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/quantization/modelopt.py#L27-L28"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/quantization/fp8.py",
+      "line_start": 16,
+      "line_end": 18,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/quantization/fp8.py#L16-L18"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/fused_moe/oracle/fp8.py",
+      "line_start": 44,
+      "line_end": 84,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/fused_moe/oracle/fp8.py#L44-L84"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/quantization/modelopt.py",
+      "line_start": 174,
+      "line_end": 190,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/quantization/modelopt.py#L174-L190"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/quantization/modelopt.py",
+      "line_start": 185,
+      "line_end": 186,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/quantization/modelopt.py#L185-L186"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/quantization/modelopt.py",
+      "line_start": 187,
+      "line_end": 190,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/quantization/modelopt.py#L187-L190"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/quantization/compressed_tensors/compressed_tensors.py",
+      "line_start": 41,
+      "line_end": 57,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/quantization/compressed_tensors/compressed_tensors.py#L41-L57"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/fused_moe/oracle/mxfp4.py",
+      "line_start": 144,
+      "line_end": 180,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/fused_moe/oracle/mxfp4.py#L144-L180"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/quantization/quark/quark_moe.py",
+      "line_start": 141,
+      "line_end": 148,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/quantization/quark/quark_moe.py#L141-L148"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/quantization/test_online.py",
+      "line_start": 108,
+      "line_end": 141,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/quantization/test_online.py#L108-L141"
+    }
+  ]
+}

@@ -1,0 +1,543 @@
+{
+  "slug": "2-v1-engine-core",
+  "title": "V1 Engine Core",
+  "page_title": "V1 Engine Core | hanhui790127/vllm-v0.35.0-study | DeepWiki",
+  "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/2-v1-engine-core",
+  "http_status": 200,
+  "rendered": true,
+  "stats": {
+    "body_chars": 7234,
+    "html_bytes": 1061998,
+    "code_tags": 22,
+    "pre_blocks": 2,
+    "tables": 0,
+    "svg_total": 109,
+    "github_links": 84,
+    "headings": {
+      "h1": 1,
+      "h2": 6,
+      "h3": 1,
+      "h4": 0,
+      "h5": 0,
+      "h6": 0
+    },
+    "flowchart_svgs": 2
+  },
+  "figures": [
+    "fig_001.svg",
+    "fig_002.svg"
+  ],
+  "github_refs": [
+    {
+      "commit": "8046d172",
+      "path": "docs/serving/offline_inference.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docs/serving/offline_inference.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docs/training/async_rl.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docs/training/async_rl.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/engine-core-client/src/client.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/engine-core-client/src/client.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/engine-core-client/src/client/health.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/engine-core-client/src/client/health.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/engine-core-client/src/client/imp.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/engine-core-client/src/client/imp.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/engine-core-client/src/client/readiness.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/engine-core-client/src/client/readiness.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/engine-core-client/src/client/state.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/engine-core-client/src/client/state.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/engine-core-client/src/client/stream.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/engine-core-client/src/client/stream.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/engine-core-client/src/lib.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/engine-core-client/src/lib.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/engine-core-client/src/metrics.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/engine-core-client/src/metrics.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/engine-core-client/src/mock_engine.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/engine-core-client/src/mock_engine.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/engine-core-client/src/protocol/handshake.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/engine-core-client/src/protocol/handshake.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/engine-core-client/src/protocol/output.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/engine-core-client/src/protocol/output.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/engine-core-client/src/protocol/stats.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/engine-core-client/src/protocol/stats.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/engine-core-client/src/protocol/utility.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/engine-core-client/src/protocol/utility.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/engine-core-client/src/tests/client.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/engine-core-client/src/tests/client.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/engine-core-client/src/tests/python_compat.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/engine-core-client/src/tests/python_compat.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/llm/src/admission.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/llm/src/admission.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/llm/src/lib.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/llm/src/lib.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/llm/src/log_stats.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/llm/src/log_stats.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/llm/src/output.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/llm/src/output.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/llm/src/request_metrics.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/llm/src/request_metrics.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/llm/tests/generate.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/llm/tests/generate.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/metrics/Cargo.toml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/metrics/Cargo.toml"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/metrics/src/buckets.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/metrics/src/buckets.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/metrics/src/lib.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/metrics/src/lib.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/metrics/src/request.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/metrics/src/request.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/metrics/src/scheduler/kv_connector/mod.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/metrics/src/scheduler/kv_connector/mod.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/metrics/src/scheduler/kv_connector/nixl.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/metrics/src/scheduler/kv_connector/nixl.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/metrics/src/scheduler/mod.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/metrics/src/scheduler/mod.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/mock-engine/src/engine.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/mock-engine/src/engine.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/remote-llm/src/lib.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/remote-llm/src/lib.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/server/src/middleware/metrics.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/server/src/middleware/metrics.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/server/src/serve_tests.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/server/src/serve_tests.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/entrypoints/llm/test_collective_rpc.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/entrypoints/llm/test_collective_rpc.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/entrypoints/rl/state_transitions/test_pause_resume.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/entrypoints/rl/state_transitions/test_pause_resume.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/multimodal/test_cache.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/multimodal/test_cache.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/renderers/test_warmup.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/renderers/test_warmup.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/test_outputs.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/test_outputs.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/engine/test_async_llm.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/engine/test_async_llm.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/engine/test_engine_core.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/engine/test_engine_core.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/engine/test_engine_core_client.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/engine/test_engine_core_client.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/engine/test_llm_engine.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/engine/test_llm_engine.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/engine/test_output_processor.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/engine/test_output_processor.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/kv_connector/unit/test_handshake_pp_aggregation.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/kv_connector/unit/test_handshake_pp_aggregation.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/shutdown/conftest.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/shutdown/conftest.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/shutdown/test_forward_error.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/shutdown/test_forward_error.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/shutdown/test_startup_error.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/shutdown/test_startup_error.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/engine/protocol.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/engine/protocol.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/entrypoints/llm.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/entrypoints/llm.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/entrypoints/rl/online/api_router.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/entrypoints/rl/online/api_router.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/outputs.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/outputs.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/engine/__init__.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/engine/__init__.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/engine/async_llm.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/engine/async_llm.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/engine/core.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/engine/core.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/engine/core_client.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/engine/core_client.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/engine/llm_engine.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/engine/llm_engine.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/engine/output_processor.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/engine/output_processor.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/engine/parallel_sampling.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/engine/parallel_sampling.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/engine/core_client.py",
+      "line_start": 97,
+      "line_end": 105,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/engine/core_client.py#L97-L105"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/engine/core.py",
+      "line_start": 132,
+      "line_end": 133,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/engine/core.py#L132-L133"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/engine/async_llm.py",
+      "line_start": 104,
+      "line_end": 108,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/engine/async_llm.py#L104-L108"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/engine/core_client.py",
+      "line_start": 97,
+      "line_end": 106,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/engine/core_client.py#L97-L106"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/engine/core.py",
+      "line_start": 132,
+      "line_end": 135,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/engine/core.py#L132-L135"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/engine/async_llm.py",
+      "line_start": 104,
+      "line_end": 105,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/engine/async_llm.py#L104-L105"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/engine/llm_engine.py",
+      "line_start": 54,
+      "line_end": 55,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/engine/llm_engine.py#L54-L55"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/engine-core-client/src/protocol/request.rs",
+      "line_start": 26,
+      "line_end": 26,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/engine-core-client/src/protocol/request.rs#L26-L26"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/engine/llm_engine.py",
+      "line_start": 54,
+      "line_end": 56,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/engine/llm_engine.py#L54-L56"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/core/sched/interface.py",
+      "line_start": 77,
+      "line_end": 78,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/core/sched/interface.py#L77-L78"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/core/single_type_kv_cache_manager.py",
+      "line_start": 79,
+      "line_end": 82,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/core/single_type_kv_cache_manager.py#L79-L82"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/executor/__init__.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/executor/__init__.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/structured_output.py",
+      "line_start": 121,
+      "line_end": 121,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/structured_output.py#L121-L121"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/engine/core_client.py",
+      "line_start": 97,
+      "line_end": 100,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/engine/core_client.py#L97-L100"
+    }
+  ]
+}

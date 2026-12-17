@@ -1,0 +1,47 @@
+name: Deploy vLLM v0.35.0 Study Wiki to GitHub Pages
+
+on:
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Verify archive integrity
+        run: |
+          echo "== 归档完整性自检 =="
+          test -f index.html || { echo "缺少根 index.html"; exit 1; }
+          test -f .nojekyll || { echo "缺少 .nojekyll"; exit 1; }
+          PAGES=$(find hanhui790127/vllm-v0.35.0-study -name index.html | wc -l)
+          echo "页面数: $PAGES"
+          test "$PAGES" -ge 58 || { echo "页面数不足 58"; exit 1; }
+          echo "自检通过"
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: '.'
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

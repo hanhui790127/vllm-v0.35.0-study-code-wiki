@@ -1,0 +1,267 @@
+{
+  "slug": "11.3-test-suite-organization",
+  "title": "Test Suite Organization",
+  "page_title": "Test Suite Organization | hanhui790127/vllm-v0.35.0-study | DeepWiki",
+  "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/11.3-test-suite-organization",
+  "http_status": 200,
+  "rendered": true,
+  "stats": {
+    "body_chars": 6321,
+    "html_bytes": 959962,
+    "code_tags": 45,
+    "pre_blocks": 2,
+    "tables": 1,
+    "svg_total": 60,
+    "github_links": 40,
+    "headings": {
+      "h1": 1,
+      "h2": 5,
+      "h3": 3,
+      "h4": 0,
+      "h5": 0,
+      "h6": 0
+    },
+    "flowchart_svgs": 0
+  },
+  "figures": [],
+  "github_refs": [
+    {
+      "commit": "8046d172",
+      "path": "requirements/common.txt",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/requirements/common.txt"
+    },
+    {
+      "commit": "8046d172",
+      "path": "requirements/rocm.txt",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/requirements/rocm.txt"
+    },
+    {
+      "commit": "8046d172",
+      "path": "requirements/test/cpu.txt",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/requirements/test/cpu.txt"
+    },
+    {
+      "commit": "8046d172",
+      "path": "requirements/test/cuda.in",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/requirements/test/cuda.in"
+    },
+    {
+      "commit": "8046d172",
+      "path": "requirements/test/cuda.txt",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/requirements/test/cuda.txt"
+    },
+    {
+      "commit": "8046d172",
+      "path": "requirements/test/kv_connectors_cuda.txt",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/requirements/test/kv_connectors_cuda.txt"
+    },
+    {
+      "commit": "8046d172",
+      "path": "requirements/test/nightly-torch.txt",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/requirements/test/nightly-torch.txt"
+    },
+    {
+      "commit": "8046d172",
+      "path": "requirements/test/rocm.in",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/requirements/test/rocm.in"
+    },
+    {
+      "commit": "8046d172",
+      "path": "requirements/test/rocm.txt",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/requirements/test/rocm.txt"
+    },
+    {
+      "commit": "8046d172",
+      "path": "requirements/test/xpu.in",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/requirements/test/xpu.in"
+    },
+    {
+      "commit": "8046d172",
+      "path": "requirements/test/xpu.txt",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/requirements/test/xpu.txt"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/conftest.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/conftest.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/entrypoints/launchers/test_shutdown.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/entrypoints/launchers/test_shutdown.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/entrypoints/unit_tests/test_remote_vllm_server.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/entrypoints/unit_tests/test_remote_vllm_server.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/models/language/generation/test_hybrid.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/models/language/generation/test_hybrid.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/models/language/pooling/conftest.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/models/language/pooling/conftest.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/models/language/pooling/test_colbert.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/models/language/pooling/test_colbert.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/models/language/pooling/test_nomic_max_model_len.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/models/language/pooling/test_nomic_max_model_len.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/models/language/pooling_mteb_test/conftest.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/models/language/pooling_mteb_test/conftest.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/models/multimodal/pooling/conftest.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/models/multimodal/pooling/conftest.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/utils.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/utils.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/rotary_embedding/dynamic_ntk_scaling_rope.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/rotary_embedding/dynamic_ntk_scaling_rope.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/models/zaya.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/models/zaya.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/conftest.py",
+      "line_start": 1,
+      "line_end": 219,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/conftest.py#L1-L219"
+    },
+    {
+      "commit": "8046d172",
+      "path": "requirements/test/cuda.in",
+      "line_start": 1,
+      "line_end": 105,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/requirements/test/cuda.in#L1-L105"
+    },
+    {
+      "commit": "8046d172",
+      "path": "requirements/test/rocm.in",
+      "line_start": 1,
+      "line_end": 114,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/requirements/test/rocm.in#L1-L114"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/models/language/generation/test_hybrid.py",
+      "line_start": 29,
+      "line_end": 41,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/models/language/generation/test_hybrid.py#L29-L41"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/utils.py",
+      "line_start": 1,
+      "line_end": 95,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/utils.py#L1-L95"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/conftest.py",
+      "line_start": 7,
+      "line_end": 14,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/conftest.py#L7-L14"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/conftest.py",
+      "line_start": 19,
+      "line_end": 44,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/conftest.py#L19-L44"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/models/language/generation/test_hybrid.py",
+      "line_start": 69,
+      "line_end": 106,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/models/language/generation/test_hybrid.py#L69-L106"
+    },
+    {
+      "commit": "8046d172",
+      "path": "requirements/test/xpu.in",
+      "line_start": 1,
+      "line_end": 89,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/requirements/test/xpu.in#L1-L89"
+    },
+    {
+      "commit": "8046d172",
+      "path": "requirements/test/cpu.txt",
+      "line_start": 1,
+      "line_end": 92,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/requirements/test/cpu.txt#L1-L92"
+    },
+    {
+      "commit": "8046d172",
+      "path": "requirements/test/cuda.in",
+      "line_start": 41,
+      "line_end": 41,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/requirements/test/cuda.in#L41-L41"
+    }
+  ]
+}

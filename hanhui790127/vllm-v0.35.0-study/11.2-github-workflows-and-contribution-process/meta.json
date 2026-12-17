@@ -1,0 +1,732 @@
+{
+  "slug": "11.2-github-workflows-and-contribution-process",
+  "title": "GitHub Workflows and Contribution Process",
+  "page_title": "GitHub Workflows and Contribution Process | hanhui790127/vllm-v0.35.0-study | DeepWiki",
+  "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/11.2-github-workflows-and-contribution-process",
+  "http_status": 200,
+  "rendered": true,
+  "stats": {
+    "body_chars": 10321,
+    "html_bytes": 1152604,
+    "code_tags": 99,
+    "pre_blocks": 2,
+    "tables": 0,
+    "svg_total": 151,
+    "github_links": 120,
+    "headings": {
+      "h1": 1,
+      "h2": 6,
+      "h3": 7,
+      "h4": 0,
+      "h5": 0,
+      "h6": 0
+    },
+    "flowchart_svgs": 2
+  },
+  "figures": [
+    "fig_001.svg",
+    "fig_002.svg"
+  ],
+  "github_refs": [
+    {
+      "commit": "8046d172",
+      "path": ".agents/skills/add-cli-arg/SKILL.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.agents/skills/add-cli-arg/SKILL.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/image_build/amd_rocm_cache.yaml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/image_build/amd_rocm_cache.yaml"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/scripts/rocm/build.sh",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/scripts/rocm/build.sh"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".github/CODEOWNERS",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.github/CODEOWNERS"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".github/mergify.yml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.github/mergify.yml"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".github/workflows/_reusable-add-label-automerge.yml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.github/workflows/_reusable-add-label-automerge.yml"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".github/workflows/_reusable-notify-ci-authorized.yml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.github/workflows/_reusable-notify-ci-authorized.yml"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".github/workflows/_reusable-pre-commit.yml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.github/workflows/_reusable-pre-commit.yml"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".github/workflows/_reusable-record-ci-approval.yml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.github/workflows/_reusable-record-ci-approval.yml"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".github/workflows/_reusable-rocm-image-cache.yml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.github/workflows/_reusable-rocm-image-cache.yml"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".github/workflows/_reusable-run-ci-command.yml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.github/workflows/_reusable-run-ci-command.yml"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".github/workflows/add_label_automerge.yml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.github/workflows/add_label_automerge.yml"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".github/workflows/buf.yml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.github/workflows/buf.yml"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".github/workflows/ci-command-tests.yml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.github/workflows/ci-command-tests.yml"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".github/workflows/issue_autolabel.yml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.github/workflows/issue_autolabel.yml"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".github/workflows/macos-smoke-test.yml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.github/workflows/macos-smoke-test.yml"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".github/workflows/new_pr_bot.yml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.github/workflows/new_pr_bot.yml"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".github/workflows/notify-ci-authorized.yml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.github/workflows/notify-ci-authorized.yml"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".github/workflows/pre-commit.yml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.github/workflows/pre-commit.yml"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".github/workflows/proto-crate.yml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.github/workflows/proto-crate.yml"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".github/workflows/recipes-preview.yml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.github/workflows/recipes-preview.yml"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".github/workflows/record-ci-approval.yml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.github/workflows/record-ci-approval.yml"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".github/workflows/rocm-image-cache.yml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.github/workflows/rocm-image-cache.yml"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".github/workflows/run-ci-command.yml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.github/workflows/run-ci-command.yml"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".github/workflows/scripts/run_ci_command.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.github/workflows/scripts/run_ci_command.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".github/workflows/scripts/test_model_labels.cjs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.github/workflows/scripts/test_model_labels.cjs"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".github/workflows/scripts/test_run_ci_command.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.github/workflows/scripts/test_run_ci_command.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".github/workflows/stale.yml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.github/workflows/stale.yml"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".gitignore",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.gitignore"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".pre-commit-config.yaml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.pre-commit-config.yaml"
+    },
+    {
+      "commit": "8046d172",
+      "path": "CLAUDE.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/CLAUDE.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "SECURITY.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/SECURITY.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "csrc/CLAUDE.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/csrc/CLAUDE.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docs/benchmarking/dashboard.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docs/benchmarking/dashboard.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docs/community/reviewers.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docs/community/reviewers.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docs/contributing/README.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docs/contributing/README.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docs/contributing/editing-agent-instructions.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docs/contributing/editing-agent-instructions.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docs/contributing/labels.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docs/contributing/labels.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docs/contributing/vulnerability_management.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docs/contributing/vulnerability_management.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docs/features/quantization/llm_compressor/fp8.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docs/features/quantization/llm_compressor/fp8.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docs/features/speculative_decoding/README.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docs/features/speculative_decoding/README.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docs/features/speculative_decoding/draft_model.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docs/features/speculative_decoding/draft_model.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docs/features/speculative_decoding/fly.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docs/features/speculative_decoding/fly.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docs/features/speculative_decoding/n_gram.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docs/features/speculative_decoding/n_gram.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docs/governance/committers.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docs/governance/committers.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docs/governance/process.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docs/governance/process.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "pyproject.toml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/pyproject.toml"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/CLAUDE.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/CLAUDE.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/proto/Cargo.toml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/proto/Cargo.toml"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/proto/README.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/proto/README.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/proto/buf.yaml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/proto/buf.yaml"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/proto/build.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/proto/build.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/proto/src/lib.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/proto/src/lib.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/bench/CLAUDE.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/bench/CLAUDE.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/CLAUDE.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/CLAUDE.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/tools/test_check_agent_files.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/tools/test_check_agent_files.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/tools/test_rocm_build.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/tools/test_rocm_build.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tools/pre_commit/check_agent_files.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tools/pre_commit/check_agent_files.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tools/pre_commit/check_label_rules.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tools/pre_commit/check_label_rules.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tools/pre_commit/model_label_cases.json",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tools/pre_commit/model_label_cases.json"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v41/nvidia/specialized_decode/CLAUDE.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v41/nvidia/specialized_decode/CLAUDE.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/parser/CLAUDE.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/parser/CLAUDE.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/reasoning/CLAUDE.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/reasoning/CLAUDE.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/tool_parsers/CLAUDE.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/tool_parsers/CLAUDE.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/gpu/spec_decode/fly.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/gpu/spec_decode/fly.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".github/mergify.yml",
+      "line_start": 1,
+      "line_end": 244,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.github/mergify.yml#L1-L244"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".github/workflows/issue_autolabel.yml",
+      "line_start": 1,
+      "line_end": 199,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.github/workflows/issue_autolabel.yml#L1-L199"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".pre-commit-config.yaml",
+      "line_start": 1,
+      "line_end": 163,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.pre-commit-config.yaml#L1-L163"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".github/CODEOWNERS",
+      "line_start": 1,
+      "line_end": 145,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.github/CODEOWNERS#L1-L145"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".github/mergify.yml",
+      "line_start": 2,
+      "line_end": 15,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.github/mergify.yml#L2-L15"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".github/mergify.yml",
+      "line_start": 17,
+      "line_end": 29,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.github/mergify.yml#L17-L29"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".github/mergify.yml",
+      "line_start": 66,
+      "line_end": 82,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.github/mergify.yml#L66-L82"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".github/mergify.yml",
+      "line_start": 95,
+      "line_end": 108,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.github/mergify.yml#L95-L108"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".github/mergify.yml",
+      "line_start": 30,
+      "line_end": 54,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.github/mergify.yml#L30-L54"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".github/mergify.yml",
+      "line_start": 55,
+      "line_end": 65,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.github/mergify.yml#L55-L65"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".github/workflows/issue_autolabel.yml",
+      "line_start": 2,
+      "line_end": 14,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.github/workflows/issue_autolabel.yml#L2-L14"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".github/workflows/issue_autolabel.yml",
+      "line_start": 8,
+      "line_end": 10,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.github/workflows/issue_autolabel.yml#L8-L10"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".github/workflows/issue_autolabel.yml",
+      "line_start": 17,
+      "line_end": 20,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.github/workflows/issue_autolabel.yml#L17-L20"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".github/workflows/issue_autolabel.yml",
+      "line_start": 24,
+      "line_end": 30,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.github/workflows/issue_autolabel.yml#L24-L30"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".github/workflows/issue_autolabel.yml",
+      "line_start": 48,
+      "line_end": 57,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.github/workflows/issue_autolabel.yml#L48-L57"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".github/workflows/issue_autolabel.yml",
+      "line_start": 100,
+      "line_end": 197,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.github/workflows/issue_autolabel.yml#L100-L197"
+    },
+    {
+      "commit": "8046d172",
+      "path": "pyproject.toml",
+      "line_start": 1,
+      "line_end": 219,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/pyproject.toml#L1-L219"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".pre-commit-config.yaml",
+      "line_start": 11,
+      "line_end": 17,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.pre-commit-config.yaml#L11-L17"
+    },
+    {
+      "commit": "8046d172",
+      "path": "pyproject.toml",
+      "line_start": 67,
+      "line_end": 89,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/pyproject.toml#L67-L89"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".pre-commit-config.yaml",
+      "line_start": 18,
+      "line_end": 22,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.pre-commit-config.yaml#L18-L22"
+    },
+    {
+      "commit": "8046d172",
+      "path": "pyproject.toml",
+      "line_start": 183,
+      "line_end": 219,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/pyproject.toml#L183-L219"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".pre-commit-config.yaml",
+      "line_start": 23,
+      "line_end": 29,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.pre-commit-config.yaml#L23-L29"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".pre-commit-config.yaml",
+      "line_start": 30,
+      "line_end": 35,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.pre-commit-config.yaml#L30-L35"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".pre-commit-config.yaml",
+      "line_start": 36,
+      "line_end": 44,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.pre-commit-config.yaml#L36-L44"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".pre-commit-config.yaml",
+      "line_start": 45,
+      "line_end": 52,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.pre-commit-config.yaml#L45-L52"
+    },
+    {
+      "commit": "8046d172",
+      "path": "pyproject.toml",
+      "line_start": 109,
+      "line_end": 121,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/pyproject.toml#L109-L121"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".pre-commit-config.yaml",
+      "line_start": 53,
+      "line_end": 163,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.pre-commit-config.yaml#L53-L163"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".github/CODEOWNERS",
+      "line_start": 5,
+      "line_end": 5,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.github/CODEOWNERS#L5-L5"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".github/CODEOWNERS",
+      "line_start": 7,
+      "line_end": 7,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.github/CODEOWNERS#L7-L7"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".github/CODEOWNERS",
+      "line_start": 11,
+      "line_end": 11,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.github/CODEOWNERS#L11-L11"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".github/CODEOWNERS",
+      "line_start": 12,
+      "line_end": 12,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.github/CODEOWNERS#L12-L12"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".github/CODEOWNERS",
+      "line_start": 113,
+      "line_end": 113,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.github/CODEOWNERS#L113-L113"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".github/CODEOWNERS",
+      "line_start": 83,
+      "line_end": 83,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.github/CODEOWNERS#L83-L83"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".pre-commit-config.yaml",
+      "line_start": 7,
+      "line_end": 7,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.pre-commit-config.yaml#L7-L7"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".pre-commit-config.yaml",
+      "line_start": 1,
+      "line_end": 8,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.pre-commit-config.yaml#L1-L8"
+    }
+  ]
+}

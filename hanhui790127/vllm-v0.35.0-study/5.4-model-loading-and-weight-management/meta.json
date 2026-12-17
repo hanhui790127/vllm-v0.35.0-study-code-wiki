@@ -1,0 +1,382 @@
+{
+  "slug": "5.4-model-loading-and-weight-management",
+  "title": "Model Loading and Weight Management",
+  "page_title": "Model Loading and Weight Management | hanhui790127/vllm-v0.35.0-study | DeepWiki",
+  "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/5.4-model-loading-and-weight-management",
+  "http_status": 200,
+  "rendered": true,
+  "stats": {
+    "body_chars": 8655,
+    "html_bytes": 1031469,
+    "code_tags": 59,
+    "pre_blocks": 2,
+    "tables": 0,
+    "svg_total": 79,
+    "github_links": 53,
+    "headings": {
+      "h1": 1,
+      "h2": 6,
+      "h3": 2,
+      "h4": 0,
+      "h5": 0,
+      "h6": 0
+    },
+    "flowchart_svgs": 2
+  },
+  "figures": [
+    "fig_001.svg",
+    "fig_002.svg"
+  ],
+  "github_refs": [
+    {
+      "commit": "8046d172",
+      "path": "docs/features/preload.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docs/features/preload.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "examples/rl/rlhf_sharded_rdt_small_ep.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/examples/rl/rlhf_sharded_rdt_small_ep.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/distributed/test_sharded_rdt_plan.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/distributed/test_sharded_rdt_plan.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/distributed/test_sharded_rdt_producer.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/distributed/test_sharded_rdt_producer.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/distributed/test_sharded_rdt_trainer.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/distributed/test_sharded_rdt_trainer.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/kernels/mamba/test_short_conv_checkpoint.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/kernels/mamba/test_short_conv_checkpoint.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/model_executor/model_loader/instanttensor_loader/test_weight_utils.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/model_executor/model_loader/instanttensor_loader/test_weight_utils.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/model_executor/model_loader/test_filter_duplicate_safetensors.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/model_executor/model_loader/test_filter_duplicate_safetensors.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/model_executor/model_loader/test_gpt_oss_weight_loading.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/model_executor/model_loader/test_gpt_oss_weight_loading.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/model_executor/model_loader/test_modelexpress_loader.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/model_executor/model_loader/test_modelexpress_loader.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/model_executor/model_loader/test_registry.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/model_executor/model_loader/test_registry.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/model_executor/model_loader/test_reload.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/model_executor/model_loader/test_reload.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/model_executor/model_loader/test_weight_cache.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/model_executor/model_loader/test_weight_cache.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/model_executor/test_weight_utils.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/model_executor/test_weight_utils.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/models/qwen4_exp/test_ple.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/models/qwen4_exp/test_ple.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/config/load.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/config/load.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/weight_transfer/sharded_rdt_common.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/weight_transfer/sharded_rdt_common.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/weight_transfer/sharded_rdt_engine.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/weight_transfer/sharded_rdt_engine.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/weight_transfer/sharded_rdt_trainer.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/weight_transfer/sharded_rdt_trainer.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/entrypoints/cli/preload.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/entrypoints/cli/preload.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/model_loader/__init__.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/model_loader/__init__.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/model_loader/default_loader.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/model_loader/default_loader.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/model_loader/dummy_loader.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/model_loader/dummy_loader.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/model_loader/modelexpress_loader.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/model_loader/modelexpress_loader.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/model_loader/reload/inplace.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/model_loader/reload/inplace.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/model_loader/reload/layerwise.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/model_loader/reload/layerwise.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/model_loader/reload/meta.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/model_loader/reload/meta.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/model_loader/reload/types.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/model_loader/reload/types.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/model_loader/reload/utils.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/model_loader/reload/utils.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/model_loader/utils.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/model_loader/utils.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/model_loader/weight_cache/__init__.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/model_loader/weight_cache/__init__.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/model_loader/weight_cache/daemon.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/model_loader/weight_cache/daemon.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/model_loader/weight_cache/ipc_backends/base.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/model_loader/weight_cache/ipc_backends/base.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/model_loader/weight_cache/ipc_backends/memfd_storage.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/model_loader/weight_cache/ipc_backends/memfd_storage.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/model_loader/weight_cache/ipc_backends/torch_ipc.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/model_loader/weight_cache/ipc_backends/torch_ipc.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/model_loader/weight_cache/ipc_backends/vmm_ipc.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/model_loader/weight_cache/ipc_backends/vmm_ipc.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/model_loader/weight_cache/ipc_loader.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/model_loader/weight_cache/ipc_loader.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/model_loader/weight_cache/protocol.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/model_loader/weight_cache/protocol.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/model_loader/weight_cache/transport.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/model_loader/weight_cache/transport.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/model_loader/weight_cache/utils.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/model_loader/weight_cache/utils.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/model_loader/weight_cache/weight_seed/loader.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/model_loader/weight_cache/weight_seed/loader.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/model_loader/weight_cache/weight_seed/utils.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/model_loader/weight_cache/weight_seed/utils.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/model_loader/weight_utils.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/model_loader/weight_utils.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/models/gpt_oss.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/models/gpt_oss.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/qwen4_exp/amd/ple_layer.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/qwen4_exp/amd/ple_layer.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/qwen4_exp/common/ngram_embedding.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/qwen4_exp/common/ngram_embedding.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/qwen4_exp/common/ple.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/qwen4_exp/common/ple.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/qwen4_exp/nvidia/ngram_embedding.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/qwen4_exp/nvidia/ngram_embedding.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/qwen4_exp/nvidia/ple_layer.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/qwen4_exp/nvidia/ple_layer.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/backends/short_conv_attn.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/backends/short_conv_attn.py"
+    }
+  ]
+}

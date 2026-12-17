@@ -1,0 +1,908 @@
+{
+  "slug": "7.3-kv-cache-offloading-and-tiering",
+  "title": "KV Cache Offloading and Tiering",
+  "page_title": "KV Cache Offloading and Tiering | hanhui790127/vllm-v0.35.0-study | DeepWiki",
+  "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/7.3-kv-cache-offloading-and-tiering",
+  "http_status": 200,
+  "rendered": true,
+  "stats": {
+    "body_chars": 7225,
+    "html_bytes": 1153785,
+    "code_tags": 31,
+    "pre_blocks": 3,
+    "tables": 0,
+    "svg_total": 167,
+    "github_links": 138,
+    "headings": {
+      "h1": 1,
+      "h2": 6,
+      "h3": 1,
+      "h4": 0,
+      "h5": 0,
+      "h6": 0
+    },
+    "flowchart_svgs": 3
+  },
+  "figures": [
+    "fig_001.svg",
+    "fig_002.svg",
+    "fig_003.svg"
+  ],
+  "github_refs": [
+    {
+      "commit": "8046d172",
+      "path": "csrc/fs_io.cpp",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/csrc/fs_io.cpp"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docs/features/disagg_encoder.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docs/features/disagg_encoder.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docs/features/kv_offloading_usage.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docs/features/kv_offloading_usage.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docs/serving/parallelism_scaling.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docs/serving/parallelism_scaling.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "examples/disaggregated/disaggregated_serving/disagg_proxy_pushconnector_demo.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/examples/disaggregated/disaggregated_serving/disagg_proxy_pushconnector_demo.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "examples/features/kv_events/kv_events_subscriber.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/examples/features/kv_events/kv_events_subscriber.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "examples/rl/rdt_vllm_serve.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/examples/rl/rdt_vllm_serve.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/distributed/conftest.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/distributed/conftest.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/distributed/test_events.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/distributed/test_events.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/distributed/test_kimi_linear_context_parallel.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/distributed/test_kimi_linear_context_parallel.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/distributed/test_kv_cache_events.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/distributed/test_kv_cache_events.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/distributed/test_ray_v2_executor_e2e.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/distributed/test_ray_v2_executor_e2e.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/core/prefix_cache/test_partial_prefix_cache_primitives.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/core/prefix_cache/test_partial_prefix_cache_primitives.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/core/test_encoder_cache_manager.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/core/test_encoder_cache_manager.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/core/test_prefix_replay.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/core/test_prefix_replay.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/kv_connector/nixl_integration/toy_proxy_server.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/kv_connector/nixl_integration/toy_proxy_server.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/kv_connector/unit/offloading_connector/test_config.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/kv_connector/unit/offloading_connector/test_config.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/kv_connector/unit/offloading_connector/test_events.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/kv_connector/unit/offloading_connector/test_events.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/kv_connector/unit/offloading_connector/test_metrics.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/kv_connector/unit/offloading_connector/test_metrics.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/kv_connector/unit/offloading_connector/test_scheduler.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/kv_connector/unit/offloading_connector/test_scheduler.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/kv_connector/unit/offloading_connector/test_worker.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/kv_connector/unit/offloading_connector/test_worker.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/kv_connector/unit/offloading_connector/utils.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/kv_connector/unit/offloading_connector/utils.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/kv_connector/unit/test_decode_bench_connector.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/kv_connector/unit/test_decode_bench_connector.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/kv_connector/unit/test_offloading_connector.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/kv_connector/unit/test_offloading_connector.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/kv_connector/unit/test_simple_cpu_offload_connector.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/kv_connector/unit/test_simple_cpu_offload_connector.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/kv_connector/unit/test_simple_cpu_offload_metrics.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/kv_connector/unit/test_simple_cpu_offload_metrics.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/kv_offload/conftest.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/kv_offload/conftest.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/kv_offload/cpu/policies/test_factory.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/kv_offload/cpu/policies/test_factory.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/kv_offload/cpu/policies/test_lru.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/kv_offload/cpu/policies/test_lru.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/kv_offload/cpu/test_gpu_worker.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/kv_offload/cpu/test_gpu_worker.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/kv_offload/cpu/test_manager.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/kv_offload/cpu/test_manager.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/kv_offload/cpu/test_shared_offload_region.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/kv_offload/cpu/test_shared_offload_region.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/kv_offload/test_factory.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/kv_offload/test_factory.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/kv_offload/test_file_mapper.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/kv_offload/test_file_mapper.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/kv_offload/tiering/p2p/p2p_connector_proxy.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/kv_offload/tiering/p2p/p2p_connector_proxy.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/kv_offload/tiering/p2p/run_accuracy_test.sh",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/kv_offload/tiering/p2p/run_accuracy_test.sh"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/kv_offload/tiering/p2p/test_data_transport.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/kv_offload/tiering/p2p/test_data_transport.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/kv_offload/tiering/p2p/test_manager.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/kv_offload/tiering/p2p/test_manager.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/kv_offload/tiering/p2p/test_sessions.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/kv_offload/tiering/p2p/test_sessions.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/kv_offload/tiering/test_fs_tier.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/kv_offload/tiering/test_fs_tier.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/kv_offload/tiering/test_obj_tier.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/kv_offload/tiering/test_obj_tier.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/kv_offload/tiering/test_p2p_lifecycle_e2e.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/kv_offload/tiering/test_p2p_lifecycle_e2e.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/kv_offload/tiering/test_tiering_offloading.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/kv_offload/tiering/test_tiering_offloading.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/simple_kv_offload/conftest.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/simple_kv_offload/conftest.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/simple_kv_offload/test_hip_mem_ops.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/simple_kv_offload/test_hip_mem_ops.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/simple_kv_offload/test_host_buffer.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/simple_kv_offload/test_host_buffer.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/simple_kv_offload/test_integration.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/simple_kv_offload/test_integration.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/simple_kv_offload/test_kv_events.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/simple_kv_offload/test_kv_events.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/simple_kv_offload/test_scheduler.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/simple_kv_offload/test_scheduler.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/simple_kv_offload/test_worker.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/simple_kv_offload/test_worker.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/worker/test_worker_base.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/worker/test_worker_base.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/config/__init__.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/config/__init__.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/config/ec_events.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/config/ec_events.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/config/ec_manager_config.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/config/ec_manager_config.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/config/kv_events.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/config/kv_events.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/ec_transfer/ec_events.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/ec_transfer/ec_events.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/kv_events.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/kv_events.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/kv_transfer/kv_connector/v1/decode_bench_connector.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/kv_transfer/kv_connector/v1/decode_bench_connector.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/kv_transfer/kv_connector/v1/offloading/config.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/kv_transfer/kv_connector/v1/offloading/config.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/kv_transfer/kv_connector/v1/offloading/events.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/kv_transfer/kv_connector/v1/offloading/events.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/kv_transfer/kv_connector/v1/offloading/metrics.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/kv_transfer/kv_connector/v1/offloading/metrics.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/kv_transfer/kv_connector/v1/offloading/scheduler.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/kv_transfer/kv_connector/v1/offloading/scheduler.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/kv_transfer/kv_connector/v1/offloading/worker.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/kv_transfer/kv_connector/v1/offloading/worker.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/kv_transfer/kv_connector/v1/offloading_connector.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/kv_transfer/kv_connector/v1/offloading_connector.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/kv_transfer/kv_connector/v1/simple_cpu_offload_connector.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/kv_transfer/kv_connector/v1/simple_cpu_offload_connector.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/utils/host_memory.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/utils/host_memory.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/core/encoder_cache_manager.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/core/encoder_cache_manager.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/executor/abstract.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/executor/abstract.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/hisparse/backend.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/hisparse/backend.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/kv_offload/base.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/kv_offload/base.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/kv_offload/config.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/kv_offload/config.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/kv_offload/cpu/common.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/kv_offload/cpu/common.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/kv_offload/cpu/gpu_worker.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/kv_offload/cpu/gpu_worker.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/kv_offload/cpu/host_register.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/kv_offload/cpu/host_register.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/kv_offload/cpu/manager.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/kv_offload/cpu/manager.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/kv_offload/cpu/policies/arc.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/kv_offload/cpu/policies/arc.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/kv_offload/cpu/policies/base.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/kv_offload/cpu/policies/base.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/kv_offload/cpu/policies/lru.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/kv_offload/cpu/policies/lru.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/kv_offload/cpu/shared_offload_region.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/kv_offload/cpu/shared_offload_region.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/kv_offload/cpu/spec.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/kv_offload/cpu/spec.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/kv_offload/file_mapper.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/kv_offload/file_mapper.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/kv_offload/tiering/base.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/kv_offload/tiering/base.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/kv_offload/tiering/example/manager.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/kv_offload/tiering/example/manager.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/kv_offload/tiering/factory.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/kv_offload/tiering/factory.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/kv_offload/tiering/fs/io.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/kv_offload/tiering/fs/io.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/kv_offload/tiering/fs/manager.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/kv_offload/tiering/fs/manager.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/kv_offload/tiering/fs/thread_pool.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/kv_offload/tiering/fs/thread_pool.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/kv_offload/tiering/manager.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/kv_offload/tiering/manager.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/kv_offload/tiering/obj/manager.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/kv_offload/tiering/obj/manager.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/kv_offload/tiering/p2p/data/base.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/kv_offload/tiering/p2p/data/base.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/kv_offload/tiering/p2p/data/nixl.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/kv_offload/tiering/p2p/data/nixl.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/kv_offload/tiering/p2p/manager.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/kv_offload/tiering/p2p/manager.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/kv_offload/tiering/p2p/session/__init__.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/kv_offload/tiering/p2p/session/__init__.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/kv_offload/tiering/p2p/session/client.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/kv_offload/tiering/p2p/session/client.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/kv_offload/tiering/p2p/session/protocol.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/kv_offload/tiering/p2p/session/protocol.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/kv_offload/tiering/p2p/session/server.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/kv_offload/tiering/p2p/session/server.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/kv_offload/tiering/p2p/session/session.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/kv_offload/tiering/p2p/session/session.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/kv_offload/tiering/spec.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/kv_offload/tiering/spec.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/simple_kv_offload/copy_backend.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/simple_kv_offload/copy_backend.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/simple_kv_offload/cuda_mem_ops.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/simple_kv_offload/cuda_mem_ops.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/simple_kv_offload/disk_backend.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/simple_kv_offload/disk_backend.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/simple_kv_offload/host_buffer.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/simple_kv_offload/host_buffer.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/simple_kv_offload/manager.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/simple_kv_offload/manager.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/simple_kv_offload/metrics.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/simple_kv_offload/metrics.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/simple_kv_offload/worker.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/simple_kv_offload/worker.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/worker_base.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/worker_base.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/kv_transfer/kv_connector/v1/offloading/scheduler.py",
+      "line_start": 62,
+      "line_end": 63,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/kv_transfer/kv_connector/v1/offloading/scheduler.py#L62-L63"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/kv_transfer/kv_connector/v1/offloading/scheduler.py",
+      "line_start": 131,
+      "line_end": 135,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/kv_transfer/kv_connector/v1/offloading/scheduler.py#L131-L135"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/kv_transfer/kv_connector/v1/offloading/scheduler.py",
+      "line_start": 62,
+      "line_end": 175,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/kv_transfer/kv_connector/v1/offloading/scheduler.py#L62-L175"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/kv_offload/cpu/policies/factory.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/kv_offload/cpu/policies/factory.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/kv_offload/cpu/test_manager.py",
+      "line_start": 22,
+      "line_end": 29,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/kv_offload/cpu/test_manager.py#L22-L29"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/kv_offload/cpu/spec.py",
+      "line_start": 23,
+      "line_end": 28,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/kv_offload/cpu/spec.py#L23-L28"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/kv_offload/tiering/manager.py",
+      "line_start": 3,
+      "line_end": 20,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/kv_offload/tiering/manager.py#L3-L20"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/kv_offload/tiering/spec.py",
+      "line_start": 90,
+      "line_end": 100,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/kv_offload/tiering/spec.py#L90-L100"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/kv_offload/tiering/manager.py",
+      "line_start": 3,
+      "line_end": 170,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/kv_offload/tiering/manager.py#L3-L170"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/kv_offload/tiering/spec.py",
+      "line_start": 90,
+      "line_end": 104,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/kv_offload/tiering/spec.py#L90-L104"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/kv_offload/tiering/test_tiering_offloading.py",
+      "line_start": 3,
+      "line_end": 11,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/kv_offload/tiering/test_tiering_offloading.py#L3-L11"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/simple_kv_offload/manager.py",
+      "line_start": 143,
+      "line_end": 146,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/simple_kv_offload/manager.py#L143-L146"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/simple_kv_offload/manager.py",
+      "line_start": 52,
+      "line_end": 56,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/simple_kv_offload/manager.py#L52-L56"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/simple_kv_offload/manager.py",
+      "line_start": 120,
+      "line_end": 131,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/simple_kv_offload/manager.py#L120-L131"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/simple_kv_offload/manager.py",
+      "line_start": 143,
+      "line_end": 195,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/simple_kv_offload/manager.py#L143-L195"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/kv_transfer/kv_connector/v1/offloading/events.py",
+      "line_start": 21,
+      "line_end": 23,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/kv_transfer/kv_connector/v1/offloading/events.py#L21-L23"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/kv_transfer/kv_connector/v1/offloading/metrics.py",
+      "line_start": 25,
+      "line_end": 28,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/kv_transfer/kv_connector/v1/offloading/metrics.py#L25-L28"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/kv_transfer/kv_connector/v1/offloading/scheduler.py",
+      "line_start": 21,
+      "line_end": 28,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/kv_transfer/kv_connector/v1/offloading/scheduler.py#L21-L28"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/kv_offload/cpu/spec.py",
+      "line_start": 57,
+      "line_end": 130,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/kv_offload/cpu/spec.py#L57-L130"
+    }
+  ]
+}

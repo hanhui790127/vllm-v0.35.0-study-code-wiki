@@ -1,0 +1,518 @@
+{
+  "slug": "9.2-rust-chattext-rendering-and-tokenizer",
+  "title": "Rust Chat/Text Rendering and Tokenizer",
+  "page_title": "Rust Chat/Text Rendering and Tokenizer | hanhui790127/vllm-v0.35.0-study | DeepWiki",
+  "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/9.2-rust-chattext-rendering-and-tokenizer",
+  "http_status": 200,
+  "rendered": true,
+  "stats": {
+    "body_chars": 9564,
+    "html_bytes": 1150753,
+    "code_tags": 43,
+    "pre_blocks": 5,
+    "tables": 0,
+    "svg_total": 118,
+    "github_links": 75,
+    "headings": {
+      "h1": 1,
+      "h2": 7,
+      "h3": 6,
+      "h4": 0,
+      "h5": 0,
+      "h6": 0
+    },
+    "flowchart_svgs": 5
+  },
+  "figures": [
+    "fig_001.svg",
+    "fig_002.svg",
+    "fig_003.svg",
+    "fig_004.svg",
+    "fig_005.svg"
+  ],
+  "github_refs": [
+    {
+      "commit": "8046d172",
+      "path": "rust/Cargo.lock",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/Cargo.lock"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/Cargo.toml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/Cargo.toml"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/proto/render.proto",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/proto/render.proto"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/bench/src/lib.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/bench/src/lib.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/bench/src/main.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/bench/src/main.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/chat/Cargo.toml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/chat/Cargo.toml"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/chat/src/error.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/chat/src/error.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/chat/src/lib.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/chat/src/lib.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/chat/src/multimodal.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/chat/src/multimodal.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/chat/src/multimodal/audio.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/chat/src/multimodal/audio.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/chat/src/multimodal/expand.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/chat/src/multimodal/expand.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/chat/src/multimodal/image.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/chat/src/multimodal/image.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/chat/src/multimodal/tensor.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/chat/src/multimodal/tensor.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/chat/src/multimodal/timing.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/chat/src/multimodal/timing.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/chat/src/multimodal/video.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/chat/src/multimodal/video.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/chat/src/renderer/hf/mod.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/chat/src/renderer/hf/mod.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/chat/src/renderer/hf/template.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/chat/src/renderer/hf/template.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/chat/src/request.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/chat/src/request.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/cmd/Cargo.toml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/cmd/Cargo.toml"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/cmd/src/cli/logging.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/cmd/src/cli/logging.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/cmd/src/main.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/cmd/src/main.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/cmd/tests/remote_generation.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/cmd/tests/remote_generation.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/managed-engine/Cargo.toml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/managed-engine/Cargo.toml"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/managed-engine/src/process.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/managed-engine/src/process.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/remote-llm/Cargo.toml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/remote-llm/Cargo.toml"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/remote-llm/src/convert.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/remote-llm/src/convert.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/server/Cargo.toml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/server/Cargo.toml"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/server/src/error.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/server/src/error.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/server/src/grpc/render.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/server/src/grpc/render.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/text/src/backend/hf/config.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/text/src/backend/hf/config.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/text/src/backend/hf/mod.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/text/src/backend/hf/mod.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/text/src/backend/mod.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/text/src/backend/mod.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/text/src/error.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/text/src/error.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/text/src/lib.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/text/src/lib.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/text/src/lower.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/text/src/lower.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/text/src/lower/logprobs.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/text/src/lower/logprobs.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/text/src/lower/token_ids.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/text/src/lower/token_ids.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/text/src/request.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/text/src/request.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/tracing/Cargo.toml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/tracing/Cargo.toml"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/tracing/src/json.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/tracing/src/json.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/tracing/src/lib.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/tracing/src/lib.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/tracing/src/timing.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/tracing/src/timing.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/Cargo.toml",
+      "line_start": 1,
+      "line_end": 21,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/Cargo.toml#L1-L21"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/chat/src/lib.rs",
+      "line_start": 79,
+      "line_end": 121,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/chat/src/lib.rs#L79-L121"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/chat/src/renderer/hf/mod.rs",
+      "line_start": 75,
+      "line_end": 118,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/chat/src/renderer/hf/mod.rs#L75-L118"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/text/src/lib.rs",
+      "line_start": 51,
+      "line_end": 64,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/text/src/lib.rs#L51-L64"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/text/src/lower.rs",
+      "line_start": 31,
+      "line_end": 38,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/text/src/lower.rs#L31-L38"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/chat/src/renderer/hf/mod.rs",
+      "line_start": 75,
+      "line_end": 88,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/chat/src/renderer/hf/mod.rs#L75-L88"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/chat/src/renderer/hf/mod.rs",
+      "line_start": 39,
+      "line_end": 60,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/chat/src/renderer/hf/mod.rs#L39-L60"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/chat/src/renderer/hf/mod.rs",
+      "line_start": 135,
+      "line_end": 141,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/chat/src/renderer/hf/mod.rs#L135-L141"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/chat/src/renderer/hf/mod.rs",
+      "line_start": 39,
+      "line_end": 141,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/chat/src/renderer/hf/mod.rs#L39-L141"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/chat/src/multimodal.rs",
+      "line_start": 4,
+      "line_end": 13,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/chat/src/multimodal.rs#L4-L13"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/chat/src/multimodal.rs",
+      "line_start": 6,
+      "line_end": 9,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/chat/src/multimodal.rs#L6-L9"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/chat/src/multimodal.rs",
+      "line_start": 21,
+      "line_end": 27,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/chat/src/multimodal.rs#L21-L27"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/chat/src/multimodal.rs",
+      "line_start": 55,
+      "line_end": 58,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/chat/src/multimodal.rs#L55-L58"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/chat/src/multimodal.rs",
+      "line_start": 4,
+      "line_end": 61,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/chat/src/multimodal.rs#L4-L61"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/text/src/lower.rs",
+      "line_start": 66,
+      "line_end": 118,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/text/src/lower.rs#L66-L118"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/text/src/lower.rs",
+      "line_start": 122,
+      "line_end": 142,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/text/src/lower.rs#L122-L142"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/text/src/lower.rs",
+      "line_start": 31,
+      "line_end": 142,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/text/src/lower.rs#L31-L142"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/text/src/lower.rs",
+      "line_start": 72,
+      "line_end": 72,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/text/src/lower.rs#L72-L72"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/chat/src/renderer/hf/mod.rs",
+      "line_start": 82,
+      "line_end": 82,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/chat/src/renderer/hf/mod.rs#L82-L82"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/Cargo.toml",
+      "line_start": 18,
+      "line_end": 18,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/Cargo.toml#L18-L18"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/text/src/error.rs",
+      "line_start": 86,
+      "line_end": 115,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/text/src/error.rs#L86-L115"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/chat/src/error.rs",
+      "line_start": 12,
+      "line_end": 25,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/chat/src/error.rs#L12-L25"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/text/src/error.rs",
+      "line_start": 87,
+      "line_end": 92,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/text/src/error.rs#L87-L92"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/text/src/error.rs",
+      "line_start": 93,
+      "line_end": 95,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/text/src/error.rs#L93-L95"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/text/src/error.rs",
+      "line_start": 96,
+      "line_end": 98,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/text/src/error.rs#L96-L98"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/text/src/error.rs",
+      "line_start": 86,
+      "line_end": 153,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/text/src/error.rs#L86-L153"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/chat/src/error.rs",
+      "line_start": 12,
+      "line_end": 42,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/chat/src/error.rs#L12-L42"
+    }
+  ]
+}

@@ -1,0 +1,729 @@
+{
+  "slug": "1.1-getting-started-and-installation",
+  "title": "Getting Started and Installation",
+  "page_title": "Getting Started and Installation | hanhui790127/vllm-v0.35.0-study | DeepWiki",
+  "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/1.1-getting-started-and-installation",
+  "http_status": 200,
+  "rendered": true,
+  "stats": {
+    "body_chars": 11000,
+    "html_bytes": 1064544,
+    "code_tags": 91,
+    "pre_blocks": 12,
+    "tables": 1,
+    "svg_total": 125,
+    "github_links": 103,
+    "headings": {
+      "h1": 1,
+      "h2": 5,
+      "h3": 7,
+      "h4": 0,
+      "h5": 0,
+      "h6": 0
+    },
+    "flowchart_svgs": 0
+  },
+  "figures": [],
+  "github_refs": [
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/ci_config_intel.yaml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/ci_config_intel.yaml"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/ci_config_rocm.yaml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/ci_config_rocm.yaml"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/hardware_tests/amd.yaml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/hardware_tests/amd.yaml"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/image_build/image_build.sh",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/image_build/image_build.sh"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/image_build/image_build.yaml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/image_build/image_build.yaml"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/image_build/image_build_arm64.sh",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/image_build/image_build_arm64.sh"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/image_build/image_build_cpu.sh",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/image_build/image_build_cpu.sh"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/image_build/image_build_hpu.sh",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/image_build/image_build_hpu.sh"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/image_build/image_build_torch_nightly.sh",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/image_build/image_build_torch_nightly.sh"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/image_build/image_build_xpu.sh",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/image_build/image_build_xpu.sh"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/image_build/zstd.hcl",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/image_build/zstd.hcl"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/release-pipeline.yaml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/release-pipeline.yaml"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/scripts/annotate-image-build.sh",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/scripts/annotate-image-build.sh"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/scripts/ci-clean-log.sh",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/scripts/ci-clean-log.sh"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/scripts/ci-fetch-log.sh",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/scripts/ci-fetch-log.sh"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/scripts/cleanup-nightly-builds.sh",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/scripts/cleanup-nightly-builds.sh"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/scripts/docker-build-metadata-args.sh",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/scripts/docker-build-metadata-args.sh"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/scripts/generate-and-upload-nightly-index.sh",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/scripts/generate-and-upload-nightly-index.sh"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/scripts/generate-nightly-index.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/scripts/generate-nightly-index.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/scripts/hardware_ci/run-amd-test.sh",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/scripts/hardware_ci/run-amd-test.sh"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/scripts/hardware_ci/run-intel-test.sh",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/scripts/hardware_ci/run-intel-test.sh"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/scripts/publish-release-images.sh",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/scripts/publish-release-images.sh"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/scripts/publish-zstd-image.sh",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/scripts/publish-zstd-image.sh"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/scripts/push-nightly-builds-cpu.sh",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/scripts/push-nightly-builds-cpu.sh"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/scripts/push-nightly-builds.sh",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/scripts/push-nightly-builds.sh"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/scripts/rocm/publish.sh",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/scripts/rocm/publish.sh"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/scripts/run-multi-node-test.sh",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/scripts/run-multi-node-test.sh"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/scripts/tool_call/run-bfcl-eval.sh",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/scripts/tool_call/run-bfcl-eval.sh"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/scripts/upload-rocm-wheels.sh",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/scripts/upload-rocm-wheels.sh"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/scripts/xpu/create-xpu-ecr-manifest.sh",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/scripts/xpu/create-xpu-ecr-manifest.sh"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/scripts/xpu/publish-triton-shim.sh",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/scripts/xpu/publish-triton-shim.sh"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/scripts/xpu/push-nightly-builds-xpu.sh",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/scripts/xpu/push-nightly-builds-xpu.sh"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".github/workflows/matchers/shellcheck.json",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.github/workflows/matchers/shellcheck.json"
+    },
+    {
+      "commit": "8046d172",
+      "path": "README.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/README.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docker/Dockerfile",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docker/Dockerfile"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docker/Dockerfile.cpu",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docker/Dockerfile.cpu"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docker/Dockerfile.rocm",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docker/Dockerfile.rocm"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docker/Dockerfile.rocm_gfx1250",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docker/Dockerfile.rocm_gfx1250"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docker/Dockerfile.s390x",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docker/Dockerfile.s390x"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docker/Dockerfile.xpu",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docker/Dockerfile.xpu"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docker/docker-bake-rocm.hcl",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docker/docker-bake-rocm.hcl"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docker/docker-bake-xpu.hcl",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docker/docker-bake-xpu.hcl"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docker/entrypoints/test_vllm_nonroot_entrypoint.sh",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docker/entrypoints/test_vllm_nonroot_entrypoint.sh"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docker/entrypoints/vllm-nonroot-entrypoint.sh",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docker/entrypoints/vllm-nonroot-entrypoint.sh"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docker/versions.json",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docker/versions.json"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docs/README.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docs/README.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docs/assets/contributing/dockerfile-stages-dependency.png",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docs/assets/contributing/dockerfile-stages-dependency.png"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docs/benchmarking/README.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docs/benchmarking/README.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docs/configuration/serve_args.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docs/configuration/serve_args.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docs/contributing/ci/failures.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docs/contributing/ci/failures.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docs/contributing/ci/nightly_builds.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docs/contributing/ci/nightly_builds.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docs/contributing/dockerfile/dockerfile.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docs/contributing/dockerfile/dockerfile.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docs/deployment/docker.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docs/deployment/docker.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docs/getting_started/installation/cpu.s390x.inc.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docs/getting_started/installation/cpu.s390x.inc.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docs/getting_started/installation/gpu.cuda.inc.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docs/getting_started/installation/gpu.cuda.inc.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docs/getting_started/installation/gpu.rocm.inc.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docs/getting_started/installation/gpu.rocm.inc.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docs/getting_started/installation/gpu.xpu.inc.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docs/getting_started/installation/gpu.xpu.inc.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docs/getting_started/quickstart.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docs/getting_started/quickstart.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "requirements/build/cpu.txt",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/requirements/build/cpu.txt"
+    },
+    {
+      "commit": "8046d172",
+      "path": "requirements/build/cuda.txt",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/requirements/build/cuda.txt"
+    },
+    {
+      "commit": "8046d172",
+      "path": "requirements/common.txt",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/requirements/common.txt"
+    },
+    {
+      "commit": "8046d172",
+      "path": "requirements/cpu.txt",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/requirements/cpu.txt"
+    },
+    {
+      "commit": "8046d172",
+      "path": "requirements/cuda.txt",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/requirements/cuda.txt"
+    },
+    {
+      "commit": "8046d172",
+      "path": "requirements/rocm.txt",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/requirements/rocm.txt"
+    },
+    {
+      "commit": "8046d172",
+      "path": "requirements/rubin-prerelease.txt",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/requirements/rubin-prerelease.txt"
+    },
+    {
+      "commit": "8046d172",
+      "path": "requirements/test/cpu.txt",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/requirements/test/cpu.txt"
+    },
+    {
+      "commit": "8046d172",
+      "path": "requirements/test/cuda.in",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/requirements/test/cuda.in"
+    },
+    {
+      "commit": "8046d172",
+      "path": "requirements/test/cuda.txt",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/requirements/test/cuda.txt"
+    },
+    {
+      "commit": "8046d172",
+      "path": "requirements/test/kv_connectors_cuda.txt",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/requirements/test/kv_connectors_cuda.txt"
+    },
+    {
+      "commit": "8046d172",
+      "path": "requirements/test/kv_connectors_xpu.in",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/requirements/test/kv_connectors_xpu.in"
+    },
+    {
+      "commit": "8046d172",
+      "path": "requirements/test/kv_connectors_xpu.overrides",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/requirements/test/kv_connectors_xpu.overrides"
+    },
+    {
+      "commit": "8046d172",
+      "path": "requirements/test/kv_connectors_xpu.txt",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/requirements/test/kv_connectors_xpu.txt"
+    },
+    {
+      "commit": "8046d172",
+      "path": "requirements/test/nightly-torch.txt",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/requirements/test/nightly-torch.txt"
+    },
+    {
+      "commit": "8046d172",
+      "path": "requirements/test/rocm.in",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/requirements/test/rocm.in"
+    },
+    {
+      "commit": "8046d172",
+      "path": "requirements/test/rocm.txt",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/requirements/test/rocm.txt"
+    },
+    {
+      "commit": "8046d172",
+      "path": "requirements/test/xpu.in",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/requirements/test/xpu.in"
+    },
+    {
+      "commit": "8046d172",
+      "path": "requirements/test/xpu.txt",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/requirements/test/xpu.txt"
+    },
+    {
+      "commit": "8046d172",
+      "path": "requirements/xpu.txt",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/requirements/xpu.txt"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/standalone_tests/python_only_compile.sh",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/standalone_tests/python_only_compile.sh"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/tools/test_docker_build_metadata_args.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/tools/test_docker_build_metadata_args.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tools/ci/kernel_symbol_map.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tools/ci/kernel_symbol_map.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tools/install_torchcodec_rocm.sh",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tools/install_torchcodec_rocm.sh"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tools/vllm-rocm/therock_wheels.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tools/vllm-rocm/therock_wheels.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/fused_moe/experts/xpu_moe.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/fused_moe/experts/xpu_moe.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/utils/numa_wrapper.sh",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/utils/numa_wrapper.sh"
+    },
+    {
+      "commit": "8046d172",
+      "path": "requirements/common.txt",
+      "line_start": 11,
+      "line_end": 14,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/requirements/common.txt#L11-L14"
+    },
+    {
+      "commit": "8046d172",
+      "path": "requirements/common.txt",
+      "line_start": 17,
+      "line_end": 21,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/requirements/common.txt#L17-L21"
+    },
+    {
+      "commit": "8046d172",
+      "path": "requirements/common.txt",
+      "line_start": 28,
+      "line_end": 31,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/requirements/common.txt#L28-L31"
+    },
+    {
+      "commit": "8046d172",
+      "path": "requirements/common.txt",
+      "line_start": 2,
+      "line_end": 3,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/requirements/common.txt#L2-L3"
+    },
+    {
+      "commit": "8046d172",
+      "path": "requirements/common.txt",
+      "line_start": 24,
+      "line_end": 24,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/requirements/common.txt#L24-L24"
+    },
+    {
+      "commit": "8046d172",
+      "path": "requirements/common.txt",
+      "line_start": 58,
+      "line_end": 58,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/requirements/common.txt#L58-L58"
+    },
+    {
+      "commit": "8046d172",
+      "path": "requirements/cuda.txt",
+      "line_start": 13,
+      "line_end": 13,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/requirements/cuda.txt#L13-L13"
+    },
+    {
+      "commit": "8046d172",
+      "path": "requirements/cuda.txt",
+      "line_start": 18,
+      "line_end": 18,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/requirements/cuda.txt#L18-L18"
+    },
+    {
+      "commit": "8046d172",
+      "path": "requirements/cuda.txt",
+      "line_start": 26,
+      "line_end": 27,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/requirements/cuda.txt#L26-L27"
+    },
+    {
+      "commit": "8046d172",
+      "path": "requirements/test/cuda.in",
+      "line_start": 4,
+      "line_end": 5,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/requirements/test/cuda.in#L4-L5"
+    },
+    {
+      "commit": "8046d172",
+      "path": "requirements/test/cuda.in",
+      "line_start": 41,
+      "line_end": 41,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/requirements/test/cuda.in#L41-L41"
+    },
+    {
+      "commit": "8046d172",
+      "path": "requirements/test/cuda.in",
+      "line_start": 47,
+      "line_end": 47,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/requirements/test/cuda.in#L47-L47"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docker/Dockerfile",
+      "line_start": 46,
+      "line_end": 46,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docker/Dockerfile#L46-L46"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docker/Dockerfile.cpu",
+      "line_start": 57,
+      "line_end": 78,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docker/Dockerfile.cpu#L57-L78"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docker/Dockerfile.cpu",
+      "line_start": 102,
+      "line_end": 116,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docker/Dockerfile.cpu#L102-L116"
+    }
+  ]
+}

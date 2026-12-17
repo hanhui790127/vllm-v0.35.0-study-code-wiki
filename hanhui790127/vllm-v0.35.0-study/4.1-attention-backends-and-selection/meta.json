@@ -1,0 +1,530 @@
+{
+  "slug": "4.1-attention-backends-and-selection",
+  "title": "Attention Backends and Selection",
+  "page_title": "Attention Backends and Selection | hanhui790127/vllm-v0.35.0-study | DeepWiki",
+  "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/4.1-attention-backends-and-selection",
+  "http_status": 200,
+  "rendered": true,
+  "stats": {
+    "body_chars": 8318,
+    "html_bytes": 1089434,
+    "code_tags": 44,
+    "pre_blocks": 3,
+    "tables": 0,
+    "svg_total": 117,
+    "github_links": 84,
+    "headings": {
+      "h1": 1,
+      "h2": 6,
+      "h3": 5,
+      "h4": 0,
+      "h5": 0,
+      "h6": 0
+    },
+    "flowchart_svgs": 3
+  },
+  "figures": [
+    "fig_001.svg",
+    "fig_002.svg",
+    "fig_003.svg"
+  ],
+  "github_refs": [
+    {
+      "commit": "8046d172",
+      "path": "benchmarks/kernels/benchmark_rocm_gqa_verify.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/benchmarks/kernels/benchmark_rocm_gqa_verify.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "cmake/external_projects/vllm_flash_attn.cmake",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/cmake/external_projects/vllm_flash_attn.cmake"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docs/design/attention_backends.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docs/design/attention_backends.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/compile/passes/test_rocm_aiter_qk_norm_rope_kvcache_fusion.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/compile/passes/test_rocm_aiter_qk_norm_rope_kvcache_fusion.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/compile/passes/test_rope_kvcache_fusion.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/compile/passes/test_rope_kvcache_fusion.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/kernels/attention/test_attention_selector.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/kernels/attention/test_attention_selector.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/kernels/attention/test_flash_attn.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/kernels/attention/test_flash_attn.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/kernels/attention/test_flash_attn_interface.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/kernels/attention/test_flash_attn_interface.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/kernels/attention/test_rocm_aiter_fa.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/kernels/attention/test_rocm_aiter_fa.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/kernels/attention/test_rocm_aiter_unified_attn.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/kernels/attention/test_rocm_aiter_unified_attn.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/kernels/attention/test_segmented_attention.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/kernels/attention/test_segmented_attention.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/kernels/attention/test_triton_unified_attention.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/kernels/attention/test_triton_unified_attention.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/kernels/attention/test_use_trtllm_attention.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/kernels/attention/test_use_trtllm_attention.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/kernels/quantization/test_rocm_fp8.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/kernels/quantization/test_rocm_fp8.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/models/quantization/test_fp8.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/models/quantization/test_fp8.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/models/test_muse_spark_rocm_loading.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/models/test_muse_spark_rocm_loading.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/quantization/test_per_token_kv_cache.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/quantization/test_per_token_kv_cache.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/attention/test_attention_backends.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/attention/test_attention_backends.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/attention/test_flashinfer_dcp_spec_reorder.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/attention/test_flashinfer_dcp_spec_reorder.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/attention/test_flashinfer_mla_sparse_sm90.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/attention/test_flashinfer_mla_sparse_sm90.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/attention/test_mm_prefix.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/attention/test_mm_prefix.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/attention/test_rocm_attention_backends_selection.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/attention/test_rocm_attention_backends_selection.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/attention/test_rocm_gqa_verify.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/attention/test_rocm_gqa_verify.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/attention/test_triton_attn_metadata_builder.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/attention/test_triton_attn_metadata_builder.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/attention/test_triton_attn_segments.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/attention/test_triton_attn_segments.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/attention/test_trtllm_attention_integration.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/attention/test_trtllm_attention_integration.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/compilation/passes/fusion/qk_norm_rope_kvcache_fusion.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/compilation/passes/fusion/qk_norm_rope_kvcache_fusion.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/compilation/passes/fusion/rope_kvcache_fusion.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/compilation/passes/fusion/rope_kvcache_fusion.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/quantization/kv_cache.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/quantization/kv_cache.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/warmup/rocm_segmented_attn_autotune_warmup.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/warmup/rocm_segmented_attn_autotune_warmup.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/backend.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/backend.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/backends/composite.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/backends/composite.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/backends/fa_utils.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/backends/fa_utils.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/backends/flash_attn.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/backends/flash_attn.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/backends/flash_attn_diffkv.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/backends/flash_attn_diffkv.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/backends/flashinfer.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/backends/flashinfer.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/backends/mla/flashinfer_mla_sparse_sm90.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/backends/mla/flashinfer_mla_sparse_sm90.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/backends/registry.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/backends/registry.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/backends/rocm_aiter_fa.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/backends/rocm_aiter_fa.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/backends/rocm_aiter_unified_attn.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/backends/rocm_aiter_unified_attn.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/backends/rocm_attn.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/backends/rocm_attn.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/backends/rocm_segmented_attn.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/backends/rocm_segmented_attn.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/backends/triton_attn.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/backends/triton_attn.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/backends/triton_flash_attn.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/backends/triton_flash_attn.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/backends/utils.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/backends/utils.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/ops/flydsl_kernels/gqa_verify.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/ops/flydsl_kernels/gqa_verify.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/ops/int4_per_token_head.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/ops/int4_per_token_head.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/ops/rocm_gqa_verify.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/ops/rocm_gqa_verify.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/ops/segmented_attention.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/ops/segmented_attention.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/ops/segmented_attention_config.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/ops/segmented_attention_config.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/ops/triton_attention_helpers.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/ops/triton_attention_helpers.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/ops/triton_reshape_and_cache_flash.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/ops/triton_reshape_and_cache_flash.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/ops/triton_unified_attention.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/ops/triton_unified_attention.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/vllm_flash_attn/flash_attn_interface.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/vllm_flash_attn/flash_attn_interface.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/backend.py",
+      "line_start": 57,
+      "line_end": 106,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/backend.py#L57-L106"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/backend.py",
+      "line_start": 57,
+      "line_end": 166,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/backend.py#L57-L166"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/backend.py",
+      "line_start": 57,
+      "line_end": 206,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/backend.py#L57-L206"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/backend.py",
+      "line_start": 34,
+      "line_end": 48,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/backend.py#L34-L48"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/backends/flash_attn.py",
+      "line_start": 99,
+      "line_end": 125,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/backends/flash_attn.py#L99-L125"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/backends/flashinfer.py",
+      "line_start": 13,
+      "line_end": 28,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/backends/flashinfer.py#L13-L28"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/backends/flashinfer.py",
+      "line_start": 127,
+      "line_end": 151,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/backends/flashinfer.py#L127-L151"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/backends/triton_attn.py",
+      "line_start": 38,
+      "line_end": 46,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/backends/triton_attn.py#L38-L46"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/backends/flash_attn.py",
+      "line_start": 3,
+      "line_end": 125,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/backends/flash_attn.py#L3-L125"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/backends/flashinfer.py",
+      "line_start": 3,
+      "line_end": 28,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/backends/flashinfer.py#L3-L28"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/backends/triton_attn.py",
+      "line_start": 3,
+      "line_end": 46,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/backends/triton_attn.py#L3-L46"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/backends/triton_attn.py",
+      "line_start": 96,
+      "line_end": 150,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/backends/triton_attn.py#L96-L150"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/backends/utils.py",
+      "line_start": 139,
+      "line_end": 168,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/backends/utils.py#L139-L168"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/backends/triton_attn.py",
+      "line_start": 63,
+      "line_end": 95,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/backends/triton_attn.py#L63-L95"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/backend.py",
+      "line_start": 113,
+      "line_end": 134,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/backend.py#L113-L134"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/attention/test_attention_backends.py",
+      "line_start": 11,
+      "line_end": 59,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/attention/test_attention_backends.py#L11-L59"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/backends/rocm_aiter_unified_attn.py",
+      "line_start": 68,
+      "line_end": 125,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/backends/rocm_aiter_unified_attn.py#L68-L125"
+    }
+  ]
+}

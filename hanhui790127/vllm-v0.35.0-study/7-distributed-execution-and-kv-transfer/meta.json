@@ -1,0 +1,388 @@
+{
+  "slug": "7-distributed-execution-and-kv-transfer",
+  "title": "Distributed Execution and KV Transfer",
+  "page_title": "Distributed Execution and KV Transfer | hanhui790127/vllm-v0.35.0-study | DeepWiki",
+  "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/7-distributed-execution-and-kv-transfer",
+  "http_status": 200,
+  "rendered": true,
+  "stats": {
+    "body_chars": 7162,
+    "html_bytes": 984030,
+    "code_tags": 25,
+    "pre_blocks": 1,
+    "tables": 0,
+    "svg_total": 74,
+    "github_links": 54,
+    "headings": {
+      "h1": 1,
+      "h2": 5,
+      "h3": 1,
+      "h4": 0,
+      "h5": 0,
+      "h6": 0
+    },
+    "flowchart_svgs": 1
+  },
+  "figures": [
+    "fig_001.svg"
+  ],
+  "github_refs": [
+    {
+      "commit": "8046d172",
+      "path": "benchmarks/kernels/benchmark_device_communicators.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/benchmarks/kernels/benchmark_device_communicators.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docs/serving/expert_parallel_deployment.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docs/serving/expert_parallel_deployment.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/compile/passes/distributed/test_fusion_all_reduce.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/compile/passes/distributed/test_fusion_all_reduce.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/compile/passes/test_mla_rope_kvcache_cat_fusion.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/compile/passes/test_mla_rope_kvcache_cat_fusion.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/compile/passes/test_silu_mul_quant_fusion.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/compile/passes/test_silu_mul_quant_fusion.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/device_allocator/test_alloc_conf.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/device_allocator/test_alloc_conf.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/distributed/test_comm_ops.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/distributed/test_comm_ops.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/distributed/test_cpu_all_reduce.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/distributed/test_cpu_all_reduce.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/distributed/test_elastic_ep.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/distributed/test_elastic_ep.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/distributed/test_eplb_algo.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/distributed/test_eplb_algo.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/distributed/test_eplb_execute.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/distributed/test_eplb_execute.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/distributed/test_eplb_extension_hooks.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/distributed/test_eplb_extension_hooks.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/distributed/test_eplb_fused_moe_layer.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/distributed/test_eplb_fused_moe_layer.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/distributed/test_eplb_fused_moe_layer_dep_nvfp4.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/distributed/test_eplb_fused_moe_layer_dep_nvfp4.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/distributed/test_eplb_migration_scheduler.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/distributed/test_eplb_migration_scheduler.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/distributed/test_eplb_spec_decode.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/distributed/test_eplb_spec_decode.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/distributed/test_eplb_utils.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/distributed/test_eplb_utils.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/distributed/test_flashinfer_all_reduce.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/distributed/test_flashinfer_all_reduce.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/distributed/test_nccl_symm_mem.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/distributed/test_nccl_symm_mem.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/distributed/test_nvlink_fabric.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/distributed/test_nvlink_fabric.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/distributed/test_rocm_aiter_custom_ar.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/distributed/test_rocm_aiter_custom_ar.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/distributed/test_symm_mem_allreduce.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/distributed/test_symm_mem_allreduce.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/kernels/quantization/test_fp8_quant_group.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/kernels/quantization/test_fp8_quant_group.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/determinism/test_fused_allreduce_rms_norm_batch_invariant.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/determinism/test_fused_allreduce_rms_norm_batch_invariant.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/worker/test_gpu_model_runner_v2_eplb.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/worker/test_gpu_model_runner_v2_eplb.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/compilation/passes/fusion/allreduce_rms_fusion.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/compilation/passes/fusion/allreduce_rms_fusion.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/config/parallel.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/config/parallel.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/device_allocator/alloc_conf.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/device_allocator/alloc_conf.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/device_communicators/aiter_custom_all_reduce.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/device_communicators/aiter_custom_all_reduce.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/device_communicators/all_reduce_utils.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/device_communicators/all_reduce_utils.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/device_communicators/cuda_communicator.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/device_communicators/cuda_communicator.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/device_communicators/flashinfer_all_reduce.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/device_communicators/flashinfer_all_reduce.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/device_communicators/nvlink_fabric.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/device_communicators/nvlink_fabric.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/device_communicators/symm_mem.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/device_communicators/symm_mem.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/elastic_ep/elastic_execute.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/elastic_ep/elastic_execute.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/eplb/async_worker.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/eplb/async_worker.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/eplb/eplb_communicator.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/eplb/eplb_communicator.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/eplb/eplb_state.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/eplb/eplb_state.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/eplb/eplb_utils.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/eplb/eplb_utils.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/eplb/rebalance_execute.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/eplb/rebalance_execute.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/parallel_state.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/parallel_state.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/stateless_coordinator.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/stateless_coordinator.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/utils.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/utils.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/fused_allreduce_gemma_rms_norm.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/fused_allreduce_gemma_rms_norm.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/fused_moe/router/base_router.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/fused_moe/router/base_router.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/quantization/input_quant_fp8.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/quantization/input_quant_fp8.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/gpu/eplb_utils.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/gpu/eplb_utils.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/config/parallel.py",
+      "line_start": 171,
+      "line_end": 186,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/config/parallel.py#L171-L186"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/device_communicators/cuda_communicator.py",
+      "line_start": 35,
+      "line_end": 120,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/device_communicators/cuda_communicator.py#L35-L120"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/eplb/eplb_state.py",
+      "line_start": 113,
+      "line_end": 185,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/eplb/eplb_state.py#L113-L185"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/elastic_ep/elastic_execute.py",
+      "line_start": 153,
+      "line_end": 176,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/elastic_ep/elastic_execute.py#L153-L176"
+    }
+  ]
+}

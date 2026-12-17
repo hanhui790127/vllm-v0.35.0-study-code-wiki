@@ -1,0 +1,473 @@
+{
+  "slug": "3.2-gpu-worker-memory-and-kv-cache-allocation",
+  "title": "GPU Worker, Memory and KV Cache Allocation",
+  "page_title": "GPU Worker, Memory and KV Cache Allocation | hanhui790127/vllm-v0.35.0-study | DeepWiki",
+  "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/3.2-gpu-worker-memory-and-kv-cache-allocation",
+  "http_status": 200,
+  "rendered": true,
+  "stats": {
+    "body_chars": 8277,
+    "html_bytes": 1039340,
+    "code_tags": 41,
+    "pre_blocks": 2,
+    "tables": 0,
+    "svg_total": 94,
+    "github_links": 69,
+    "headings": {
+      "h1": 1,
+      "h2": 5,
+      "h3": 2,
+      "h4": 0,
+      "h5": 0,
+      "h6": 0
+    },
+    "flowchart_svgs": 2
+  },
+  "figures": [
+    "fig_001.svg",
+    "fig_002.svg"
+  ],
+  "github_refs": [
+    {
+      "commit": "8046d172",
+      "path": "csrc/hisparse_kernels.cu",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/csrc/hisparse_kernels.cu"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docs/design/hisparse.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docs/design/hisparse.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/distributed/test_pp_transport.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/distributed/test_pp_transport.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/entrypoints/openai/responses/test_structured_output.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/entrypoints/openai/responses/test_structured_output.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/models/language/pooling/test_reward.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/models/language/pooling/test_reward.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/models/multimodal/generation/test_memory_leak.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/models/multimodal/generation/test_memory_leak.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/utils_/test_mem_utils.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/utils_/test_mem_utils.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/attention/test_flashinfer_sparse_mla_sm120_api.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/attention/test_flashinfer_sparse_mla_sm120_api.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/attention/test_sparse_mla_kv_cache_layout.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/attention/test_sparse_mla_kv_cache_layout.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/core/test_contiguous_kv_packing.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/core/test_contiguous_kv_packing.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/core/test_kv_cache_planning.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/core/test_kv_cache_planning.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/engine/test_init_error_messaging.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/engine/test_init_error_messaging.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/kv_connector/unit/test_hisparse_connector.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/kv_connector/unit/test_hisparse_connector.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/worker/test_attn_utils.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/worker/test_attn_utils.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/worker/test_dsv4_packed_zeroer_geometry.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/worker/test_dsv4_packed_zeroer_geometry.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/worker/test_extensible_kv_cache.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/worker/test_extensible_kv_cache.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/worker/test_gpu_draft_lm_head.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/worker/test_gpu_draft_lm_head.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/worker/test_gpu_worker.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/worker/test_gpu_worker.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/worker/test_gpu_worker_weight_transfer.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/worker/test_gpu_worker_weight_transfer.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/worker/test_kv_block_zeroer.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/worker/test_kv_block_zeroer.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/worker/test_kv_cache_allocation_scope.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/worker/test_kv_cache_allocation_scope.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/worker/test_utils.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/worker/test_utils.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/compilation/passes/fx_utils.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/compilation/passes/fx_utils.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/kv_transfer/kv_connector/v1/hisparse/worker.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/kv_transfer/kv_connector/v1/hisparse/worker.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/kv_transfer/kv_connector/v1/lmcache_integration/utils.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/kv_transfer/kv_connector/v1/lmcache_integration/utils.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/pp_transport/__init__.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/pp_transport/__init__.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/pp_transport/copy_engine.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/pp_transport/copy_engine.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/pp_transport/rocm_sdma.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/pp_transport/rocm_sdma.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/utils/hpc.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/utils/hpc.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/utils/mem_utils.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/utils/mem_utils.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/backends/mla/flashinfer_mla_sparse_sm120.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/backends/mla/flashinfer_mla_sparse_sm120.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/backends/mla/index_group.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/backends/mla/index_group.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/core/kv_cache_planning.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/core/kv_cache_planning.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/hisparse/binding.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/hisparse/binding.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/hisparse/layout.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/hisparse/layout.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/hisparse/runtime.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/hisparse/runtime.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/extensible_kv_cache.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/extensible_kv_cache.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/gpu/attn_utils.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/gpu/attn_utils.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/gpu/mm/encoder_cache.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/gpu/mm/encoder_cache.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/gpu/model_states/mm_pruning.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/gpu/model_states/mm_pruning.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/gpu_worker.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/gpu_worker.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/startup_plan.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/startup_plan.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/utils.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/utils.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/gpu_worker.py",
+      "line_start": 1,
+      "line_end": 150,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/gpu_worker.py#L1-L150"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/extensible_kv_cache.py",
+      "line_start": 1,
+      "line_end": 50,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/extensible_kv_cache.py#L1-L50"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/core/kv_cache_planning.py",
+      "line_start": 1,
+      "line_end": 55,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/core/kv_cache_planning.py#L1-L55"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/worker/test_gpu_worker.py",
+      "line_start": 26,
+      "line_end": 39,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/worker/test_gpu_worker.py#L26-L39"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/gpu_worker.py",
+      "line_start": 31,
+      "line_end": 35,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/gpu_worker.py#L31-L35"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/gpu_worker.py",
+      "line_start": 70,
+      "line_end": 73,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/gpu_worker.py#L70-L73"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/gpu/attn_utils.py",
+      "line_start": 137,
+      "line_end": 158,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/gpu/attn_utils.py#L137-L158"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/core/kv_cache_planning.py",
+      "line_start": 141,
+      "line_end": 166,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/core/kv_cache_planning.py#L141-L166"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/core/kv_cache_planning.py",
+      "line_start": 99,
+      "line_end": 140,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/core/kv_cache_planning.py#L99-L140"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/core/kv_cache_planning.py",
+      "line_start": 99,
+      "line_end": 166,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/core/kv_cache_planning.py#L99-L166"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/extensible_kv_cache.py",
+      "line_start": 77,
+      "line_end": 134,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/extensible_kv_cache.py#L77-L134"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/test_extensible_kv_cache.py",
+      "line_start": 64,
+      "line_end": 79,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/test_extensible_kv_cache.py#L64-L79"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/test_extensible_kv_cache.py",
+      "line_start": 83,
+      "line_end": 118,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/test_extensible_kv_cache.py#L83-L118"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/test_extensible_kv_cache.py",
+      "line_start": 64,
+      "line_end": 118,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/test_extensible_kv_cache.py#L64-L118"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/gpu_worker.py",
+      "line_start": 108,
+      "line_end": 113,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/gpu_worker.py#L108-L113"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/test_extensible_kv_cache.py",
+      "line_start": 168,
+      "line_end": 185,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/test_extensible_kv_cache.py#L168-L185"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/extensible_kv_cache.py",
+      "line_start": 64,
+      "line_end": 71,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/extensible_kv_cache.py#L64-L71"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/gpu_worker.py",
+      "line_start": 80,
+      "line_end": 86,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/gpu_worker.py#L80-L86"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/gpu_worker.py",
+      "line_start": 87,
+      "line_end": 90,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/gpu_worker.py#L87-L90"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/gpu_worker.py",
+      "line_start": 70,
+      "line_end": 90,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/gpu_worker.py#L70-L90"
+    }
+  ]
+}

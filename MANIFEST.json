@@ -1,0 +1,1575 @@
+{
+  "project": "hanhui790127/vllm-v0.35.0-study DeepWiki Archive",
+  "source_url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study",
+  "archive_dir": "C:\\Users\\huihan\\Desktop\\vllm\\deepwiki\\local\\vllm-v0.35.0-study",
+  "created": "2026-12-17 08:32:27",
+  "last_updated": "2026-12-17 08:41:19",
+  "pages": [
+    {
+      "slug": "__home__",
+      "title": "hanhui790127/vllm-v0.35.0-study (Home)",
+      "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study",
+      "index": -1,
+      "status": "ok",
+      "error": null,
+      "stats": {
+        "body_chars": 5192,
+        "html_bytes": 1020615,
+        "code_tags": 26,
+        "pre_blocks": 2,
+        "tables": 0,
+        "svg_total": 91,
+        "github_links": 69,
+        "headings": {
+          "h1": 1,
+          "h2": 3,
+          "h3": 1,
+          "h4": 0,
+          "h5": 0,
+          "h6": 0
+        },
+        "flowchart_svgs": 2
+      },
+      "archived_at": "2026-12-17 08:32:36"
+    },
+    {
+      "slug": "1-overview",
+      "title": "Overview",
+      "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/1-overview",
+      "index": 0,
+      "status": "ok",
+      "error": null,
+      "stats": {
+        "body_chars": 5192,
+        "html_bytes": 1020568,
+        "code_tags": 26,
+        "pre_blocks": 2,
+        "tables": 0,
+        "svg_total": 91,
+        "github_links": 69,
+        "headings": {
+          "h1": 1,
+          "h2": 3,
+          "h3": 1,
+          "h4": 0,
+          "h5": 0,
+          "h6": 0
+        },
+        "flowchart_svgs": 2
+      },
+      "archived_at": "2026-12-17 08:32:44"
+    },
+    {
+      "slug": "1.1-getting-started-and-installation",
+      "title": "Getting Started and Installation",
+      "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/1.1-getting-started-and-installation",
+      "index": 1,
+      "status": "ok",
+      "error": null,
+      "stats": {
+        "body_chars": 11000,
+        "html_bytes": 1064544,
+        "code_tags": 91,
+        "pre_blocks": 12,
+        "tables": 1,
+        "svg_total": 125,
+        "github_links": 103,
+        "headings": {
+          "h1": 1,
+          "h2": 5,
+          "h3": 7,
+          "h4": 0,
+          "h5": 0,
+          "h6": 0
+        },
+        "flowchart_svgs": 0
+      },
+      "archived_at": "2026-12-17 08:32:54"
+    },
+    {
+      "slug": "1.2-configuration-system",
+      "title": "Configuration System",
+      "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/1.2-configuration-system",
+      "index": 2,
+      "status": "ok",
+      "error": null,
+      "stats": {
+        "body_chars": 7196,
+        "html_bytes": 1083204,
+        "code_tags": 52,
+        "pre_blocks": 2,
+        "tables": 0,
+        "svg_total": 127,
+        "github_links": 102,
+        "headings": {
+          "h1": 1,
+          "h2": 6,
+          "h3": 1,
+          "h4": 0,
+          "h5": 0,
+          "h6": 0
+        },
+        "flowchart_svgs": 2
+      },
+      "archived_at": "2026-12-17 08:33:02"
+    },
+    {
+      "slug": "1.3-repository-layout-and-developer-tooling",
+      "title": "Repository Layout and Developer Tooling",
+      "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/1.3-repository-layout-and-developer-tooling",
+      "index": 3,
+      "status": "ok",
+      "error": null,
+      "stats": {
+        "body_chars": 8063,
+        "html_bytes": 1068684,
+        "code_tags": 56,
+        "pre_blocks": 3,
+        "tables": 0,
+        "svg_total": 134,
+        "github_links": 111,
+        "headings": {
+          "h1": 1,
+          "h2": 5,
+          "h3": 5,
+          "h4": 0,
+          "h5": 0,
+          "h6": 0
+        },
+        "flowchart_svgs": 0
+      },
+      "archived_at": "2026-12-17 08:33:12"
+    },
+    {
+      "slug": "2-v1-engine-core",
+      "title": "V1 Engine Core",
+      "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/2-v1-engine-core",
+      "index": 4,
+      "status": "ok",
+      "error": null,
+      "stats": {
+        "body_chars": 7234,
+        "html_bytes": 1061998,
+        "code_tags": 22,
+        "pre_blocks": 2,
+        "tables": 0,
+        "svg_total": 109,
+        "github_links": 84,
+        "headings": {
+          "h1": 1,
+          "h2": 6,
+          "h3": 1,
+          "h4": 0,
+          "h5": 0,
+          "h6": 0
+        },
+        "flowchart_svgs": 2
+      },
+      "archived_at": "2026-12-17 08:33:20"
+    },
+    {
+      "slug": "2.1-engine-clients-and-request-lifecycle",
+      "title": "Engine Clients and Request Lifecycle",
+      "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/2.1-engine-clients-and-request-lifecycle",
+      "index": 5,
+      "status": "ok",
+      "error": null,
+      "stats": {
+        "body_chars": 9672,
+        "html_bytes": 1119675,
+        "code_tags": 69,
+        "pre_blocks": 2,
+        "tables": 1,
+        "svg_total": 137,
+        "github_links": 109,
+        "headings": {
+          "h1": 1,
+          "h2": 5,
+          "h3": 5,
+          "h4": 0,
+          "h5": 0,
+          "h6": 0
+        },
+        "flowchart_svgs": 2
+      },
+      "archived_at": "2026-12-17 08:33:28"
+    },
+    {
+      "slug": "2.2-scheduler",
+      "title": "Scheduler",
+      "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/2.2-scheduler",
+      "index": 6,
+      "status": "ok",
+      "error": null,
+      "stats": {
+        "body_chars": 8685,
+        "html_bytes": 1024695,
+        "code_tags": 53,
+        "pre_blocks": 2,
+        "tables": 0,
+        "svg_total": 77,
+        "github_links": 50,
+        "headings": {
+          "h1": 1,
+          "h2": 8,
+          "h3": 1,
+          "h4": 0,
+          "h5": 0,
+          "h6": 0
+        },
+        "flowchart_svgs": 2
+      },
+      "archived_at": "2026-12-17 08:33:36"
+    },
+    {
+      "slug": "2.3-kv-cache-management-and-prefix-caching",
+      "title": "KV Cache Management and Prefix Caching",
+      "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/2.3-kv-cache-management-and-prefix-caching",
+      "index": 7,
+      "status": "ok",
+      "error": null,
+      "stats": {
+        "body_chars": 8241,
+        "html_bytes": 1016732,
+        "code_tags": 60,
+        "pre_blocks": 4,
+        "tables": 1,
+        "svg_total": 76,
+        "github_links": 47,
+        "headings": {
+          "h1": 1,
+          "h2": 6,
+          "h3": 6,
+          "h4": 0,
+          "h5": 0,
+          "h6": 0
+        },
+        "flowchart_svgs": 1
+      },
+      "archived_at": "2026-12-17 08:33:45"
+    },
+    {
+      "slug": "2.4-executors-and-process-management",
+      "title": "Executors and Process Management",
+      "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/2.4-executors-and-process-management",
+      "index": 8,
+      "status": "ok",
+      "error": null,
+      "stats": {
+        "body_chars": 8007,
+        "html_bytes": 1082506,
+        "code_tags": 39,
+        "pre_blocks": 4,
+        "tables": 0,
+        "svg_total": 95,
+        "github_links": 59,
+        "headings": {
+          "h1": 1,
+          "h2": 5,
+          "h3": 5,
+          "h4": 0,
+          "h5": 0,
+          "h6": 0
+        },
+        "flowchart_svgs": 4
+      },
+      "archived_at": "2026-12-17 08:33:53"
+    },
+    {
+      "slug": "2.5-sampling-and-structured-outputs",
+      "title": "Sampling and Structured Outputs",
+      "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/2.5-sampling-and-structured-outputs",
+      "index": 9,
+      "status": "ok",
+      "error": null,
+      "stats": {
+        "body_chars": 6767,
+        "html_bytes": 990430,
+        "code_tags": 32,
+        "pre_blocks": 4,
+        "tables": 0,
+        "svg_total": 81,
+        "github_links": 60,
+        "headings": {
+          "h1": 1,
+          "h2": 6,
+          "h3": 1,
+          "h4": 0,
+          "h5": 0,
+          "h6": 0
+        },
+        "flowchart_svgs": 0
+      },
+      "archived_at": "2026-12-17 08:34:00"
+    },
+    {
+      "slug": "3-gpu-worker-and-model-execution",
+      "title": "GPU Worker and Model Execution",
+      "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/3-gpu-worker-and-model-execution",
+      "index": 10,
+      "status": "ok",
+      "error": null,
+      "stats": {
+        "body_chars": 7661,
+        "html_bytes": 1081331,
+        "code_tags": 12,
+        "pre_blocks": 2,
+        "tables": 0,
+        "svg_total": 114,
+        "github_links": 86,
+        "headings": {
+          "h1": 1,
+          "h2": 4,
+          "h3": 6,
+          "h4": 0,
+          "h5": 0,
+          "h6": 0
+        },
+        "flowchart_svgs": 1
+      },
+      "archived_at": "2026-12-17 08:34:08"
+    },
+    {
+      "slug": "3.1-gpumodelrunner-and-cuda-graphs",
+      "title": "GPUModelRunner and CUDA Graphs",
+      "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/3.1-gpumodelrunner-and-cuda-graphs",
+      "index": 11,
+      "status": "ok",
+      "error": null,
+      "stats": {
+        "body_chars": 7429,
+        "html_bytes": 1061287,
+        "code_tags": 29,
+        "pre_blocks": 2,
+        "tables": 0,
+        "svg_total": 113,
+        "github_links": 89,
+        "headings": {
+          "h1": 1,
+          "h2": 5,
+          "h3": 1,
+          "h4": 0,
+          "h5": 0,
+          "h6": 0
+        },
+        "flowchart_svgs": 2
+      },
+      "archived_at": "2026-12-17 08:34:17"
+    },
+    {
+      "slug": "3.2-gpu-worker-memory-and-kv-cache-allocation",
+      "title": "GPU Worker, Memory and KV Cache Allocation",
+      "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/3.2-gpu-worker-memory-and-kv-cache-allocation",
+      "index": 12,
+      "status": "ok",
+      "error": null,
+      "stats": {
+        "body_chars": 8277,
+        "html_bytes": 1039340,
+        "code_tags": 41,
+        "pre_blocks": 2,
+        "tables": 0,
+        "svg_total": 94,
+        "github_links": 69,
+        "headings": {
+          "h1": 1,
+          "h2": 5,
+          "h3": 2,
+          "h4": 0,
+          "h5": 0,
+          "h6": 0
+        },
+        "flowchart_svgs": 2
+      },
+      "archived_at": "2026-12-17 08:34:25"
+    },
+    {
+      "slug": "3.3-speculative-decoding",
+      "title": "Speculative Decoding",
+      "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/3.3-speculative-decoding",
+      "index": 13,
+      "status": "ok",
+      "error": null,
+      "stats": {
+        "body_chars": 8257,
+        "html_bytes": 1074225,
+        "code_tags": 50,
+        "pre_blocks": 2,
+        "tables": 0,
+        "svg_total": 121,
+        "github_links": 97,
+        "headings": {
+          "h1": 1,
+          "h2": 5,
+          "h3": 1,
+          "h4": 0,
+          "h5": 0,
+          "h6": 0
+        },
+        "flowchart_svgs": 2
+      },
+      "archived_at": "2026-12-17 08:34:32"
+    },
+    {
+      "slug": "3.4-model-states-and-encoder-runner",
+      "title": "Model States and Encoder Runner",
+      "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/3.4-model-states-and-encoder-runner",
+      "index": 14,
+      "status": "ok",
+      "error": null,
+      "stats": {
+        "body_chars": 7350,
+        "html_bytes": 1105768,
+        "code_tags": 30,
+        "pre_blocks": 3,
+        "tables": 0,
+        "svg_total": 116,
+        "github_links": 86,
+        "headings": {
+          "h1": 1,
+          "h2": 3,
+          "h3": 5,
+          "h4": 0,
+          "h5": 0,
+          "h6": 0
+        },
+        "flowchart_svgs": 3
+      },
+      "archived_at": "2026-12-17 08:34:39"
+    },
+    {
+      "slug": "3.5-cpu-and-xpu-workers",
+      "title": "CPU and XPU Workers",
+      "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/3.5-cpu-and-xpu-workers",
+      "index": 15,
+      "status": "ok",
+      "error": null,
+      "stats": {
+        "body_chars": 8974,
+        "html_bytes": 1095841,
+        "code_tags": 49,
+        "pre_blocks": 2,
+        "tables": 0,
+        "svg_total": 127,
+        "github_links": 97,
+        "headings": {
+          "h1": 1,
+          "h2": 5,
+          "h3": 7,
+          "h4": 0,
+          "h5": 0,
+          "h6": 0
+        },
+        "flowchart_svgs": 2
+      },
+      "archived_at": "2026-12-17 08:34:48"
+    },
+    {
+      "slug": "4-attention-subsystem",
+      "title": "Attention Subsystem",
+      "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/4-attention-subsystem",
+      "index": 16,
+      "status": "ok",
+      "error": null,
+      "stats": {
+        "body_chars": 7092,
+        "html_bytes": 1024376,
+        "code_tags": 11,
+        "pre_blocks": 2,
+        "tables": 0,
+        "svg_total": 78,
+        "github_links": 53,
+        "headings": {
+          "h1": 1,
+          "h2": 6,
+          "h3": 1,
+          "h4": 0,
+          "h5": 0,
+          "h6": 0
+        },
+        "flowchart_svgs": 2
+      },
+      "archived_at": "2026-12-17 08:34:56"
+    },
+    {
+      "slug": "4.1-attention-backends-and-selection",
+      "title": "Attention Backends and Selection",
+      "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/4.1-attention-backends-and-selection",
+      "index": 17,
+      "status": "ok",
+      "error": null,
+      "stats": {
+        "body_chars": 8318,
+        "html_bytes": 1089434,
+        "code_tags": 44,
+        "pre_blocks": 3,
+        "tables": 0,
+        "svg_total": 117,
+        "github_links": 84,
+        "headings": {
+          "h1": 1,
+          "h2": 6,
+          "h3": 5,
+          "h4": 0,
+          "h5": 0,
+          "h6": 0
+        },
+        "flowchart_svgs": 3
+      },
+      "archived_at": "2026-12-17 08:35:04"
+    },
+    {
+      "slug": "4.2-mla-and-sparse-attention",
+      "title": "MLA and Sparse Attention",
+      "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/4.2-mla-and-sparse-attention",
+      "index": 18,
+      "status": "ok",
+      "error": null,
+      "stats": {
+        "body_chars": 9309,
+        "html_bytes": 1141612,
+        "code_tags": 38,
+        "pre_blocks": 3,
+        "tables": 0,
+        "svg_total": 157,
+        "github_links": 128,
+        "headings": {
+          "h1": 1,
+          "h2": 6,
+          "h3": 1,
+          "h4": 0,
+          "h5": 0,
+          "h6": 0
+        },
+        "flowchart_svgs": 3
+      },
+      "archived_at": "2026-12-17 08:35:12"
+    },
+    {
+      "slug": "4.3-linear-recurrent-attention-(mamba-gdn-kda)",
+      "title": "Linear / Recurrent Attention (Mamba, GDN, KDA)",
+      "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/4.3-linear-recurrent-attention-(mamba-gdn-kda)",
+      "index": 19,
+      "status": "ok",
+      "error": null,
+      "stats": {
+        "body_chars": 9386,
+        "html_bytes": 1156770,
+        "code_tags": 35,
+        "pre_blocks": 4,
+        "tables": 0,
+        "svg_total": 139,
+        "github_links": 103,
+        "headings": {
+          "h1": 1,
+          "h2": 6,
+          "h3": 4,
+          "h4": 0,
+          "h5": 0,
+          "h6": 0
+        },
+        "flowchart_svgs": 4
+      },
+      "archived_at": "2026-12-17 08:35:20"
+    },
+    {
+      "slug": "5-model-executor:-layers-kernels-and-quantization",
+      "title": "Model Executor: Layers, Kernels and Quantization",
+      "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/5-model-executor:-layers-kernels-and-quantization",
+      "index": 20,
+      "status": "ok",
+      "error": null,
+      "stats": {
+        "body_chars": 7738,
+        "html_bytes": 1030972,
+        "code_tags": 7,
+        "pre_blocks": 2,
+        "tables": 0,
+        "svg_total": 88,
+        "github_links": 63,
+        "headings": {
+          "h1": 1,
+          "h2": 6,
+          "h3": 1,
+          "h4": 0,
+          "h5": 0,
+          "h6": 0
+        },
+        "flowchart_svgs": 2
+      },
+      "archived_at": "2026-12-17 08:38:40"
+    },
+    {
+      "slug": "5.1-linear-layers-and-kernel-backend-selection",
+      "title": "Linear Layers and Kernel Backend Selection",
+      "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/5.1-linear-layers-and-kernel-backend-selection",
+      "index": 21,
+      "status": "ok",
+      "error": null,
+      "stats": {
+        "body_chars": 8386,
+        "html_bytes": 1046124,
+        "code_tags": 39,
+        "pre_blocks": 2,
+        "tables": 0,
+        "svg_total": 94,
+        "github_links": 67,
+        "headings": {
+          "h1": 1,
+          "h2": 6,
+          "h3": 3,
+          "h4": 0,
+          "h5": 0,
+          "h6": 0
+        },
+        "flowchart_svgs": 2
+      },
+      "archived_at": "2026-12-17 08:35:42"
+    },
+    {
+      "slug": "5.2-mixture-of-experts",
+      "title": "Mixture-of-Experts",
+      "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/5.2-mixture-of-experts",
+      "index": 22,
+      "status": "ok",
+      "error": null,
+      "stats": {
+        "body_chars": 8454,
+        "html_bytes": 1121089,
+        "code_tags": 26,
+        "pre_blocks": 3,
+        "tables": 0,
+        "svg_total": 139,
+        "github_links": 110,
+        "headings": {
+          "h1": 1,
+          "h2": 6,
+          "h3": 1,
+          "h4": 0,
+          "h5": 0,
+          "h6": 0
+        },
+        "flowchart_svgs": 3
+      },
+      "archived_at": "2026-12-17 08:35:50"
+    },
+    {
+      "slug": "5.3-quantization",
+      "title": "Quantization",
+      "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/5.3-quantization",
+      "index": 23,
+      "status": "ok",
+      "error": null,
+      "stats": {
+        "body_chars": 8284,
+        "html_bytes": 1101543,
+        "code_tags": 62,
+        "pre_blocks": 2,
+        "tables": 0,
+        "svg_total": 129,
+        "github_links": 103,
+        "headings": {
+          "h1": 1,
+          "h2": 7,
+          "h3": 1,
+          "h4": 0,
+          "h5": 0,
+          "h6": 0
+        },
+        "flowchart_svgs": 2
+      },
+      "archived_at": "2026-12-17 08:35:58"
+    },
+    {
+      "slug": "5.4-model-loading-and-weight-management",
+      "title": "Model Loading and Weight Management",
+      "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/5.4-model-loading-and-weight-management",
+      "index": 24,
+      "status": "ok",
+      "error": null,
+      "stats": {
+        "body_chars": 8655,
+        "html_bytes": 1031469,
+        "code_tags": 59,
+        "pre_blocks": 2,
+        "tables": 0,
+        "svg_total": 79,
+        "github_links": 53,
+        "headings": {
+          "h1": 1,
+          "h2": 6,
+          "h3": 2,
+          "h4": 0,
+          "h5": 0,
+          "h6": 0
+        },
+        "flowchart_svgs": 2
+      },
+      "archived_at": "2026-12-17 08:36:06"
+    },
+    {
+      "slug": "5.5-compilation-and-fusion-passes",
+      "title": "Compilation and Fusion Passes",
+      "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/5.5-compilation-and-fusion-passes",
+      "index": 25,
+      "status": "ok",
+      "error": null,
+      "stats": {
+        "body_chars": 7655,
+        "html_bytes": 1092878,
+        "code_tags": 26,
+        "pre_blocks": 3,
+        "tables": 0,
+        "svg_total": 115,
+        "github_links": 82,
+        "headings": {
+          "h1": 1,
+          "h2": 5,
+          "h3": 6,
+          "h4": 0,
+          "h5": 0,
+          "h6": 0
+        },
+        "flowchart_svgs": 3
+      },
+      "archived_at": "2026-12-17 08:36:14"
+    },
+    {
+      "slug": "6-model-implementations",
+      "title": "Model Implementations",
+      "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/6-model-implementations",
+      "index": 26,
+      "status": "ok",
+      "error": null,
+      "stats": {
+        "body_chars": 8260,
+        "html_bytes": 1035377,
+        "code_tags": 34,
+        "pre_blocks": 1,
+        "tables": 0,
+        "svg_total": 105,
+        "github_links": 83,
+        "headings": {
+          "h1": 1,
+          "h2": 7,
+          "h3": 1,
+          "h4": 0,
+          "h5": 0,
+          "h6": 0
+        },
+        "flowchart_svgs": 1
+      },
+      "archived_at": "2026-12-17 08:36:21"
+    },
+    {
+      "slug": "6.1-model-registry-and-transformers-backend",
+      "title": "Model Registry and Transformers Backend",
+      "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/6.1-model-registry-and-transformers-backend",
+      "index": 27,
+      "status": "ok",
+      "error": null,
+      "stats": {
+        "body_chars": 9236,
+        "html_bytes": 1093805,
+        "code_tags": 64,
+        "pre_blocks": 2,
+        "tables": 1,
+        "svg_total": 126,
+        "github_links": 99,
+        "headings": {
+          "h1": 1,
+          "h2": 5,
+          "h3": 4,
+          "h4": 0,
+          "h5": 0,
+          "h6": 0
+        },
+        "flowchart_svgs": 2
+      },
+      "archived_at": "2026-12-17 08:36:28"
+    },
+    {
+      "slug": "6.2-deepseek-family-(v2v3.2v4v4.1)",
+      "title": "DeepSeek Family (V2/V3.2/V4/V4.1)",
+      "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/6.2-deepseek-family-(v2v3.2v4v4.1)",
+      "index": 28,
+      "status": "ok",
+      "error": null,
+      "stats": {
+        "body_chars": 7906,
+        "html_bytes": 1088785,
+        "code_tags": 36,
+        "pre_blocks": 2,
+        "tables": 1,
+        "svg_total": 133,
+        "github_links": 104,
+        "headings": {
+          "h1": 1,
+          "h2": 6,
+          "h3": 8,
+          "h4": 0,
+          "h5": 0,
+          "h6": 0
+        },
+        "flowchart_svgs": 1
+      },
+      "archived_at": "2026-12-17 08:36:36"
+    },
+    {
+      "slug": "6.3-qwen-kimi-minimax-glm-and-other-vendor-models",
+      "title": "Qwen, Kimi, MiniMax, GLM and Other Vendor Models",
+      "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/6.3-qwen-kimi-minimax-glm-and-other-vendor-models",
+      "index": 29,
+      "status": "ok",
+      "error": null,
+      "stats": {
+        "body_chars": 7699,
+        "html_bytes": 1175871,
+        "code_tags": 31,
+        "pre_blocks": 4,
+        "tables": 1,
+        "svg_total": 213,
+        "github_links": 189,
+        "headings": {
+          "h1": 1,
+          "h2": 5,
+          "h3": 5,
+          "h4": 0,
+          "h5": 0,
+          "h6": 0
+        },
+        "flowchart_svgs": 0
+      },
+      "archived_at": "2026-12-17 08:36:45"
+    },
+    {
+      "slug": "6.4-multimodal-models-and-processing",
+      "title": "Multimodal Models and Processing",
+      "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/6.4-multimodal-models-and-processing",
+      "index": 30,
+      "status": "ok",
+      "error": null,
+      "stats": {
+        "body_chars": 9370,
+        "html_bytes": 1241735,
+        "code_tags": 22,
+        "pre_blocks": 3,
+        "tables": 0,
+        "svg_total": 215,
+        "github_links": 182,
+        "headings": {
+          "h1": 1,
+          "h2": 5,
+          "h3": 6,
+          "h4": 0,
+          "h5": 0,
+          "h6": 0
+        },
+        "flowchart_svgs": 3
+      },
+      "archived_at": "2026-12-17 08:36:52"
+    },
+    {
+      "slug": "6.5-lora-support",
+      "title": "LoRA Support",
+      "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/6.5-lora-support",
+      "index": 31,
+      "status": "ok",
+      "error": null,
+      "stats": {
+        "body_chars": 6642,
+        "html_bytes": 1024303,
+        "code_tags": 20,
+        "pre_blocks": 4,
+        "tables": 0,
+        "svg_total": 89,
+        "github_links": 65,
+        "headings": {
+          "h1": 1,
+          "h2": 5,
+          "h3": 1,
+          "h4": 0,
+          "h5": 0,
+          "h6": 0
+        },
+        "flowchart_svgs": 2
+      },
+      "archived_at": "2026-12-17 08:37:02"
+    },
+    {
+      "slug": "7-distributed-execution-and-kv-transfer",
+      "title": "Distributed Execution and KV Transfer",
+      "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/7-distributed-execution-and-kv-transfer",
+      "index": 32,
+      "status": "ok",
+      "error": null,
+      "stats": {
+        "body_chars": 7162,
+        "html_bytes": 984030,
+        "code_tags": 25,
+        "pre_blocks": 1,
+        "tables": 0,
+        "svg_total": 74,
+        "github_links": 54,
+        "headings": {
+          "h1": 1,
+          "h2": 5,
+          "h3": 1,
+          "h4": 0,
+          "h5": 0,
+          "h6": 0
+        },
+        "flowchart_svgs": 1
+      },
+      "archived_at": "2026-12-17 08:37:09"
+    },
+    {
+      "slug": "7.1-parallelism-and-communicators",
+      "title": "Parallelism and Communicators",
+      "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/7.1-parallelism-and-communicators",
+      "index": 33,
+      "status": "ok",
+      "error": null,
+      "stats": {
+        "body_chars": 8703,
+        "html_bytes": 1082207,
+        "code_tags": 54,
+        "pre_blocks": 2,
+        "tables": 0,
+        "svg_total": 123,
+        "github_links": 98,
+        "headings": {
+          "h1": 1,
+          "h2": 5,
+          "h3": 2,
+          "h4": 0,
+          "h5": 0,
+          "h6": 0
+        },
+        "flowchart_svgs": 2
+      },
+      "archived_at": "2026-12-17 08:37:17"
+    },
+    {
+      "slug": "7.2-kv-connectors-for-disaggregated-serving",
+      "title": "KV Connectors for Disaggregated Serving",
+      "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/7.2-kv-connectors-for-disaggregated-serving",
+      "index": 34,
+      "status": "ok",
+      "error": null,
+      "stats": {
+        "body_chars": 10306,
+        "html_bytes": 1028732,
+        "code_tags": 43,
+        "pre_blocks": 3,
+        "tables": 0,
+        "svg_total": 110,
+        "github_links": 91,
+        "headings": {
+          "h1": 1,
+          "h2": 6,
+          "h3": 3,
+          "h4": 0,
+          "h5": 0,
+          "h6": 0
+        },
+        "flowchart_svgs": 0
+      },
+      "archived_at": "2026-12-17 08:37:24"
+    },
+    {
+      "slug": "7.3-kv-cache-offloading-and-tiering",
+      "title": "KV Cache Offloading and Tiering",
+      "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/7.3-kv-cache-offloading-and-tiering",
+      "index": 35,
+      "status": "ok",
+      "error": null,
+      "stats": {
+        "body_chars": 7225,
+        "html_bytes": 1153785,
+        "code_tags": 31,
+        "pre_blocks": 3,
+        "tables": 0,
+        "svg_total": 167,
+        "github_links": 138,
+        "headings": {
+          "h1": 1,
+          "h2": 6,
+          "h3": 1,
+          "h4": 0,
+          "h5": 0,
+          "h6": 0
+        },
+        "flowchart_svgs": 3
+      },
+      "archived_at": "2026-12-17 08:37:34"
+    },
+    {
+      "slug": "7.4-weight-transfer-and-rl-integration",
+      "title": "Weight Transfer and RL Integration",
+      "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/7.4-weight-transfer-and-rl-integration",
+      "index": 36,
+      "status": "ok",
+      "error": null,
+      "stats": {
+        "body_chars": 12346,
+        "html_bytes": 1188381,
+        "code_tags": 46,
+        "pre_blocks": 5,
+        "tables": 0,
+        "svg_total": 134,
+        "github_links": 88,
+        "headings": {
+          "h1": 1,
+          "h2": 6,
+          "h3": 10,
+          "h4": 0,
+          "h5": 0,
+          "h6": 0
+        },
+        "flowchart_svgs": 5
+      },
+      "archived_at": "2026-12-17 08:37:42"
+    },
+    {
+      "slug": "8-serving-entrypoints-(python)",
+      "title": "Serving Entrypoints (Python)",
+      "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/8-serving-entrypoints-(python)",
+      "index": 37,
+      "status": "ok",
+      "error": null,
+      "stats": {
+        "body_chars": 6945,
+        "html_bytes": 993117,
+        "code_tags": 23,
+        "pre_blocks": 2,
+        "tables": 0,
+        "svg_total": 86,
+        "github_links": 66,
+        "headings": {
+          "h1": 1,
+          "h2": 7,
+          "h3": 1,
+          "h4": 0,
+          "h5": 0,
+          "h6": 0
+        },
+        "flowchart_svgs": 0
+      },
+      "archived_at": "2026-12-17 08:37:49"
+    },
+    {
+      "slug": "8.1-openai-compatible-api",
+      "title": "OpenAI-Compatible API",
+      "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/8.1-openai-compatible-api",
+      "index": 38,
+      "status": "ok",
+      "error": null,
+      "stats": {
+        "body_chars": 8960,
+        "html_bytes": 1033954,
+        "code_tags": 74,
+        "pre_blocks": 3,
+        "tables": 0,
+        "svg_total": 90,
+        "github_links": 68,
+        "headings": {
+          "h1": 1,
+          "h2": 5,
+          "h3": 1,
+          "h4": 0,
+          "h5": 0,
+          "h6": 0
+        },
+        "flowchart_svgs": 0
+      },
+      "archived_at": "2026-12-17 08:37:57"
+    },
+    {
+      "slug": "8.2-renderers-and-prompt-construction",
+      "title": "Renderers and Prompt Construction",
+      "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/8.2-renderers-and-prompt-construction",
+      "index": 39,
+      "status": "ok",
+      "error": null,
+      "stats": {
+        "body_chars": 6842,
+        "html_bytes": 1007744,
+        "code_tags": 39,
+        "pre_blocks": 4,
+        "tables": 1,
+        "svg_total": 70,
+        "github_links": 45,
+        "headings": {
+          "h1": 1,
+          "h2": 6,
+          "h3": 1,
+          "h4": 0,
+          "h5": 0,
+          "h6": 0
+        },
+        "flowchart_svgs": 2
+      },
+      "archived_at": "2026-12-17 08:38:04"
+    },
+    {
+      "slug": "8.3-tool-calling-and-reasoning-parsers",
+      "title": "Tool Calling and Reasoning Parsers",
+      "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/8.3-tool-calling-and-reasoning-parsers",
+      "index": 40,
+      "status": "ok",
+      "error": null,
+      "stats": {
+        "body_chars": 12447,
+        "html_bytes": 1030411,
+        "code_tags": 95,
+        "pre_blocks": 3,
+        "tables": 2,
+        "svg_total": 108,
+        "github_links": 91,
+        "headings": {
+          "h1": 1,
+          "h2": 6,
+          "h3": 1,
+          "h4": 0,
+          "h5": 0,
+          "h6": 0
+        },
+        "flowchart_svgs": 0
+      },
+      "archived_at": "2026-12-17 08:38:56"
+    },
+    {
+      "slug": "8.4-pooling-embedding-and-speech-endpoints",
+      "title": "Pooling, Embedding and Speech Endpoints",
+      "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/8.4-pooling-embedding-and-speech-endpoints",
+      "index": 41,
+      "status": "ok",
+      "error": null,
+      "stats": {
+        "body_chars": 6488,
+        "html_bytes": 1066805,
+        "code_tags": 14,
+        "pre_blocks": 4,
+        "tables": 0,
+        "svg_total": 136,
+        "github_links": 113,
+        "headings": {
+          "h1": 1,
+          "h2": 4,
+          "h3": 5,
+          "h4": 0,
+          "h5": 0,
+          "h6": 0
+        },
+        "flowchart_svgs": 0
+      },
+      "archived_at": "2026-12-17 08:39:05"
+    },
+    {
+      "slug": "8.5-launchers-data-parallel-deployment-and-security",
+      "title": "Launchers, Data Parallel Deployment and Security",
+      "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/8.5-launchers-data-parallel-deployment-and-security",
+      "index": 42,
+      "status": "ok",
+      "error": null,
+      "stats": {
+        "body_chars": 8363,
+        "html_bytes": 1028145,
+        "code_tags": 58,
+        "pre_blocks": 3,
+        "tables": 1,
+        "svg_total": 64,
+        "github_links": 32,
+        "headings": {
+          "h1": 1,
+          "h2": 4,
+          "h3": 6,
+          "h4": 0,
+          "h5": 0,
+          "h6": 0
+        },
+        "flowchart_svgs": 3
+      },
+      "archived_at": "2026-12-17 08:39:14"
+    },
+    {
+      "slug": "9-rust-frontend-(vllm-rs)",
+      "title": "Rust Frontend (vllm-rs)",
+      "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/9-rust-frontend-(vllm-rs)",
+      "index": 43,
+      "status": "ok",
+      "error": null,
+      "stats": {
+        "body_chars": 4483,
+        "html_bytes": 978392,
+        "code_tags": 24,
+        "pre_blocks": 2,
+        "tables": 0,
+        "svg_total": 84,
+        "github_links": 68,
+        "headings": {
+          "h1": 1,
+          "h2": 3,
+          "h3": 1,
+          "h4": 0,
+          "h5": 0,
+          "h6": 0
+        },
+        "flowchart_svgs": 0
+      },
+      "archived_at": "2026-12-17 08:39:23"
+    },
+    {
+      "slug": "9.1-rust-cli-and-http-server",
+      "title": "Rust CLI and HTTP Server",
+      "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/9.1-rust-cli-and-http-server",
+      "index": 44,
+      "status": "ok",
+      "error": null,
+      "stats": {
+        "body_chars": 10273,
+        "html_bytes": 1088679,
+        "code_tags": 86,
+        "pre_blocks": 2,
+        "tables": 1,
+        "svg_total": 106,
+        "github_links": 77,
+        "headings": {
+          "h1": 1,
+          "h2": 5,
+          "h3": 6,
+          "h4": 0,
+          "h5": 0,
+          "h6": 0
+        },
+        "flowchart_svgs": 1
+      },
+      "archived_at": "2026-12-17 08:39:31"
+    },
+    {
+      "slug": "9.2-rust-chattext-rendering-and-tokenizer",
+      "title": "Rust Chat/Text Rendering and Tokenizer",
+      "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/9.2-rust-chattext-rendering-and-tokenizer",
+      "index": 45,
+      "status": "ok",
+      "error": null,
+      "stats": {
+        "body_chars": 9564,
+        "html_bytes": 1150753,
+        "code_tags": 43,
+        "pre_blocks": 5,
+        "tables": 0,
+        "svg_total": 118,
+        "github_links": 75,
+        "headings": {
+          "h1": 1,
+          "h2": 7,
+          "h3": 6,
+          "h4": 0,
+          "h5": 0,
+          "h6": 0
+        },
+        "flowchart_svgs": 5
+      },
+      "archived_at": "2026-12-17 08:39:39"
+    },
+    {
+      "slug": "9.3-engine-core-client-and-grpc",
+      "title": "Engine Core Client and gRPC",
+      "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/9.3-engine-core-client-and-grpc",
+      "index": 46,
+      "status": "ok",
+      "error": null,
+      "stats": {
+        "body_chars": 8121,
+        "html_bytes": 1059690,
+        "code_tags": 50,
+        "pre_blocks": 5,
+        "tables": 0,
+        "svg_total": 112,
+        "github_links": 84,
+        "headings": {
+          "h1": 1,
+          "h2": 5,
+          "h3": 7,
+          "h4": 0,
+          "h5": 0,
+          "h6": 0
+        },
+        "flowchart_svgs": 1
+      },
+      "archived_at": "2026-12-17 08:39:49"
+    },
+    {
+      "slug": "10-build-system-and-native-kernels",
+      "title": "Build System and Native Kernels",
+      "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/10-build-system-and-native-kernels",
+      "index": 47,
+      "status": "ok",
+      "error": null,
+      "stats": {
+        "body_chars": 5395,
+        "html_bytes": 1010037,
+        "code_tags": 17,
+        "pre_blocks": 1,
+        "tables": 0,
+        "svg_total": 93,
+        "github_links": 75,
+        "headings": {
+          "h1": 1,
+          "h2": 3,
+          "h3": 1,
+          "h4": 0,
+          "h5": 0,
+          "h6": 0
+        },
+        "flowchart_svgs": 1
+      },
+      "archived_at": "2026-12-17 08:39:59"
+    },
+    {
+      "slug": "10.1-cmake-and-setup.py-build-pipeline",
+      "title": "CMake and setup.py Build Pipeline",
+      "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/10.1-cmake-and-setup.py-build-pipeline",
+      "index": 48,
+      "status": "ok",
+      "error": null,
+      "stats": {
+        "body_chars": 8090,
+        "html_bytes": 1139730,
+        "code_tags": 49,
+        "pre_blocks": 4,
+        "tables": 0,
+        "svg_total": 129,
+        "github_links": 93,
+        "headings": {
+          "h1": 1,
+          "h2": 5,
+          "h3": 5,
+          "h4": 0,
+          "h5": 0,
+          "h6": 0
+        },
+        "flowchart_svgs": 4
+      },
+      "archived_at": "2026-12-17 08:40:08"
+    },
+    {
+      "slug": "10.2-external-kernel-projects",
+      "title": "External Kernel Projects",
+      "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/10.2-external-kernel-projects",
+      "index": 49,
+      "status": "ok",
+      "error": null,
+      "stats": {
+        "body_chars": 8047,
+        "html_bytes": 1009854,
+        "code_tags": 31,
+        "pre_blocks": 2,
+        "tables": 0,
+        "svg_total": 96,
+        "github_links": 75,
+        "headings": {
+          "h1": 1,
+          "h2": 3,
+          "h3": 6,
+          "h4": 0,
+          "h5": 0,
+          "h6": 0
+        },
+        "flowchart_svgs": 0
+      },
+      "archived_at": "2026-12-17 08:40:16"
+    },
+    {
+      "slug": "10.3-hardware-platforms-(cudarocmxpucpu)",
+      "title": "Hardware Platforms (CUDA/ROCm/XPU/CPU)",
+      "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/10.3-hardware-platforms-(cudarocmxpucpu)",
+      "index": 50,
+      "status": "ok",
+      "error": null,
+      "stats": {
+        "body_chars": 8178,
+        "html_bytes": 1068197,
+        "code_tags": 73,
+        "pre_blocks": 2,
+        "tables": 0,
+        "svg_total": 102,
+        "github_links": 75,
+        "headings": {
+          "h1": 1,
+          "h2": 5,
+          "h3": 4,
+          "h4": 0,
+          "h5": 0,
+          "h6": 0
+        },
+        "flowchart_svgs": 2
+      },
+      "archived_at": "2026-12-17 08:40:24"
+    },
+    {
+      "slug": "11-ci-testing-and-benchmarking",
+      "title": "CI, Testing and Benchmarking",
+      "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/11-ci-testing-and-benchmarking",
+      "index": 51,
+      "status": "ok",
+      "error": null,
+      "stats": {
+        "body_chars": 6889,
+        "html_bytes": 1019927,
+        "code_tags": 9,
+        "pre_blocks": 2,
+        "tables": 0,
+        "svg_total": 83,
+        "github_links": 60,
+        "headings": {
+          "h1": 1,
+          "h2": 4,
+          "h3": 1,
+          "h4": 0,
+          "h5": 0,
+          "h6": 0
+        },
+        "flowchart_svgs": 2
+      },
+      "archived_at": "2026-12-17 08:40:34"
+    },
+    {
+      "slug": "11.1-buildkite-ci-pipelines",
+      "title": "Buildkite CI Pipelines",
+      "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/11.1-buildkite-ci-pipelines",
+      "index": 52,
+      "status": "ok",
+      "error": null,
+      "stats": {
+        "body_chars": 9851,
+        "html_bytes": 1089513,
+        "code_tags": 54,
+        "pre_blocks": 15,
+        "tables": 0,
+        "svg_total": 139,
+        "github_links": 113,
+        "headings": {
+          "h1": 1,
+          "h2": 8,
+          "h3": 5,
+          "h4": 0,
+          "h5": 0,
+          "h6": 0
+        },
+        "flowchart_svgs": 0
+      },
+      "archived_at": "2026-12-17 08:40:42"
+    },
+    {
+      "slug": "11.2-github-workflows-and-contribution-process",
+      "title": "GitHub Workflows and Contribution Process",
+      "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/11.2-github-workflows-and-contribution-process",
+      "index": 53,
+      "status": "ok",
+      "error": null,
+      "stats": {
+        "body_chars": 10321,
+        "html_bytes": 1152604,
+        "code_tags": 99,
+        "pre_blocks": 2,
+        "tables": 0,
+        "svg_total": 151,
+        "github_links": 120,
+        "headings": {
+          "h1": 1,
+          "h2": 6,
+          "h3": 7,
+          "h4": 0,
+          "h5": 0,
+          "h6": 0
+        },
+        "flowchart_svgs": 2
+      },
+      "archived_at": "2026-12-17 08:40:53"
+    },
+    {
+      "slug": "11.3-test-suite-organization",
+      "title": "Test Suite Organization",
+      "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/11.3-test-suite-organization",
+      "index": 54,
+      "status": "ok",
+      "error": null,
+      "stats": {
+        "body_chars": 6321,
+        "html_bytes": 959962,
+        "code_tags": 45,
+        "pre_blocks": 2,
+        "tables": 1,
+        "svg_total": 60,
+        "github_links": 40,
+        "headings": {
+          "h1": 1,
+          "h2": 5,
+          "h3": 3,
+          "h4": 0,
+          "h5": 0,
+          "h6": 0
+        },
+        "flowchart_svgs": 0
+      },
+      "archived_at": "2026-12-17 08:41:02"
+    },
+    {
+      "slug": "11.4-benchmarking-and-profiling",
+      "title": "Benchmarking and Profiling",
+      "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/11.4-benchmarking-and-profiling",
+      "index": 55,
+      "status": "ok",
+      "error": null,
+      "stats": {
+        "body_chars": 10097,
+        "html_bytes": 1067089,
+        "code_tags": 28,
+        "pre_blocks": 14,
+        "tables": 0,
+        "svg_total": 96,
+        "github_links": 64,
+        "headings": {
+          "h1": 1,
+          "h2": 6,
+          "h3": 8,
+          "h4": 0,
+          "h5": 0,
+          "h6": 0
+        },
+        "flowchart_svgs": 2
+      },
+      "archived_at": "2026-12-17 08:41:11"
+    },
+    {
+      "slug": "12-glossary",
+      "title": "Glossary",
+      "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/12-glossary",
+      "index": 56,
+      "status": "ok",
+      "error": null,
+      "stats": {
+        "body_chars": 13870,
+        "html_bytes": 1341530,
+        "code_tags": 48,
+        "pre_blocks": 2,
+        "tables": 0,
+        "svg_total": 261,
+        "github_links": 195,
+        "headings": {
+          "h1": 1,
+          "h2": 9,
+          "h3": 39,
+          "h4": 0,
+          "h5": 0,
+          "h6": 0
+        },
+        "flowchart_svgs": 2
+      },
+      "archived_at": "2026-12-17 08:41:19"
+    }
+  ]
+}

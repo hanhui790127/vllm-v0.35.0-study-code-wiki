@@ -1,0 +1,710 @@
+{
+  "slug": "6.2-deepseek-family-(v2v3.2v4v4.1)",
+  "title": "DeepSeek Family (V2/V3.2/V4/V4.1)",
+  "page_title": "DeepSeek Family (V2/V3.2/V4/V4.1) | hanhui790127/vllm-v0.35.0-study | DeepWiki",
+  "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/6.2-deepseek-family-(v2v3.2v4v4.1)",
+  "http_status": 200,
+  "rendered": true,
+  "stats": {
+    "body_chars": 7906,
+    "html_bytes": 1088785,
+    "code_tags": 36,
+    "pre_blocks": 2,
+    "tables": 1,
+    "svg_total": 133,
+    "github_links": 104,
+    "headings": {
+      "h1": 1,
+      "h2": 6,
+      "h3": 8,
+      "h4": 0,
+      "h5": 0,
+      "h6": 0
+    },
+    "flowchart_svgs": 1
+  },
+  "figures": [
+    "fig_001.svg"
+  ],
+  "github_refs": [
+    {
+      "commit": "8046d172",
+      "path": "benchmarks/kernels/benchmark_mhc_flashinfer_mega.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/benchmarks/kernels/benchmark_mhc_flashinfer_mega.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "benchmarks/kernels/benchmark_mhc_seam_rocm.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/benchmarks/kernels/benchmark_mhc_seam_rocm.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "csrc/fused_deepseek_v4_qnorm_rope_kv_insert_kernel.cu",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/csrc/fused_deepseek_v4_qnorm_rope_kv_insert_kernel.cu"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docs/features/engram.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docs/features/engram.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/distributed/test_engram_dp_shard.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/distributed/test_engram_dp_shard.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/kernels/attention/test_deepgemm_attention.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/kernels/attention/test_deepgemm_attention.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/kernels/attention/test_flashmla_sparse.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/kernels/attention/test_flashmla_sparse.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/kernels/attention/test_fused_mqa_topk.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/kernels/attention/test_fused_mqa_topk.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/kernels/core/test_fused_q_kv_rmsnorm.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/kernels/core/test_fused_q_kv_rmsnorm.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/kernels/mhc/test_mhc_flashinfer_mega.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/kernels/mhc/test_mhc_flashinfer_mega.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/kernels/mhc/test_mhc_kernels.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/kernels/mhc/test_mhc_kernels.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/kernels/models/amd/test_dsv41_mxfp8_input_fusion.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/kernels/models/amd/test_dsv41_mxfp8_input_fusion.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/kernels/test_engram.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/kernels/test_engram.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/kernels/test_fused_deepseek_v4_qnorm_rope_kv_insert.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/kernels/test_fused_deepseek_v4_qnorm_rope_kv_insert.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/kernels/test_fused_indexer_q_rope_quant.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/kernels/test_fused_indexer_q_rope_quant.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/kernels/test_fused_inv_rope_fp8_quant.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/kernels/test_fused_inv_rope_fp8_quant.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/lora/test_transformers_model.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/lora/test_transformers_model.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/models/deepseek_v32/test_pp_topk.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/models/deepseek_v32/test_pp_topk.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/models/deepseek_v32/test_sequence_parallel.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/models/deepseek_v32/test_sequence_parallel.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/models/deepseek_v32/test_shardq_sequence_parallel.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/models/deepseek_v32/test_shardq_sequence_parallel.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/models/test_deepseek_v4_aiter_mega_moe.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/models/test_deepseek_v4_aiter_mega_moe.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/models/test_deepseek_v4_mega_moe.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/models/test_deepseek_v4_mega_moe.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/models/test_deepseek_v4_vl_rocm.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/models/test_deepseek_v4_vl_rocm.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/models/test_dspark_mla.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/models/test_dspark_mla.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/utils_/test_deep_gemm_utils.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/utils_/test_deep_gemm_utils.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/attention/test_indexer_native_next_n.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/attention/test_indexer_native_next_n.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/spec_decode/test_dsv4_mtp_local_argmax.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/spec_decode/test_dsv4_mtp_local_argmax.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/config/engram.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/config/engram.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/kernels/attention/dsa/sparse_mqa_logits.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/kernels/attention/dsa/sparse_mqa_logits.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/kernels/mhc/__init__.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/kernels/mhc/__init__.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/kernels/mhc/aiter.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/kernels/mhc/aiter.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/kernels/mhc/flashinfer_mega.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/kernels/mhc/flashinfer_mega.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/kernels/mhc/triton.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/kernels/mhc/triton.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/mhc.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/mhc.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/mla.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/mla.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/sparse_mqa_indexer.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/sparse_mqa_indexer.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/models/deepseek_mtp.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/models/deepseek_mtp.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/models/deepseek_v2.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/models/deepseek_v2.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/common/ops/__init__.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/common/ops/__init__.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/common/ops/fused_qk_rmsnorm.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/common/ops/fused_qk_rmsnorm.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v32/amd/model.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v32/amd/model.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v32/amd/mtp.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v32/amd/mtp.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v32/nvidia/model.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v32/nvidia/model.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v32/nvidia/mtp.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v32/nvidia/mtp.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v4/amd/mega_moe.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v4/amd/mega_moe.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v4/amd/model.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v4/amd/model.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v4/amd/mtp.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v4/amd/mtp.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v4/amd/rocm.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v4/amd/rocm.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v4/amd/silu_and_mul_mxfp8.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v4/amd/silu_and_mul_mxfp8.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v4/attention.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v4/attention.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v4/common/grouped_wo_a.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v4/common/grouped_wo_a.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v4/common/ops/__init__.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v4/common/ops/__init__.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v4/common/ops/cache_utils.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v4/common/ops/cache_utils.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v4/common/ops/fused_compress_quant_cache.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v4/common/ops/fused_compress_quant_cache.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v4/common/ops/fused_indexer_q.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v4/common/ops/fused_indexer_q.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v4/common/ops/fused_inv_rope_fp8_quant.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v4/common/ops/fused_inv_rope_fp8_quant.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v4/common/ops/fused_mtp_input_rmsnorm.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v4/common/ops/fused_mtp_input_rmsnorm.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v4/common/ops/save_partial_states.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v4/common/ops/save_partial_states.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v4/compressor.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v4/compressor.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v4/nvidia/dspark.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v4/nvidia/dspark.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v4/nvidia/flashinfer_sparse.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v4/nvidia/flashinfer_sparse.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v4/nvidia/flashmla.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v4/nvidia/flashmla.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v4/nvidia/model.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v4/nvidia/model.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v4/nvidia/mtp.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v4/nvidia/mtp.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v4/nvidia/ops/fused_indexer_q_cutedsl.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v4/nvidia/ops/fused_indexer_q_cutedsl.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v4/nvidia/ops/o_proj.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v4/nvidia/ops/o_proj.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v4/nvidia/ops/sparse_attn_compress_cutedsl.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v4/nvidia/ops/sparse_attn_compress_cutedsl.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v4/sparse_mla.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v4/sparse_mla.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v41/amd/mhc.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v41/amd/mhc.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v41/amd/model.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v41/amd/model.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v41/common/engram.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v41/common/engram.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v41/nvidia/dspark.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v41/nvidia/dspark.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v41/nvidia/model.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v41/nvidia/model.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v41/nvidia/ops/cute_dsl/__init__.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v41/nvidia/ops/cute_dsl/__init__.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v41/nvidia/ops/cute_dsl/all_reduce_mhc.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v41/nvidia/ops/cute_dsl/all_reduce_mhc.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v41/nvidia/ops/mega_mhc.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v41/nvidia/ops/mega_mhc.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v41/nvidia/ops/mhc.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v41/nvidia/ops/mhc.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v41/nvidia/ops/mhc_boundary.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v41/nvidia/ops/mhc_boundary.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/dots3_note/nvidia/model.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/dots3_note/nvidia/model.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/kimi_k3/nvidia/dspark_mla.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/kimi_k3/nvidia/dspark_mla.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/utils/deep_gemm.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/utils/deep_gemm.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/utils/math_utils.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/utils/math_utils.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/backends/mla/sparse_indexer.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/backends/mla/sparse_indexer.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/backends/mla/sparse_swa.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/backends/mla/sparse_swa.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v41/common/engram.py",
+      "line_start": 1,
+      "line_end": 188,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v41/common/engram.py#L1-L188"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/models/deepseek_v2.py",
+      "line_start": 151,
+      "line_end": 186,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/models/deepseek_v2.py#L151-L186"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v4/attention.py",
+      "line_start": 137,
+      "line_end": 174,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v4/attention.py#L137-L174"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/backends/mla/sparse_swa.py",
+      "line_start": 76,
+      "line_end": 179,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/backends/mla/sparse_swa.py#L76-L179"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v4/nvidia/model.py",
+      "line_start": 136,
+      "line_end": 190,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v4/nvidia/model.py#L136-L190"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v4/amd/model.py",
+      "line_start": 150,
+      "line_end": 195,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v4/amd/model.py#L150-L195"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v41/nvidia/model.py",
+      "line_start": 147,
+      "line_end": 197,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v41/nvidia/model.py#L147-L197"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/models/test_deepseek_v4_mega_moe.py",
+      "line_start": 10,
+      "line_end": 136,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/models/test_deepseek_v4_mega_moe.py#L10-L136"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v32/nvidia/mtp.py",
+      "line_start": 59,
+      "line_end": 167,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v32/nvidia/mtp.py#L59-L167"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v32/nvidia/mtp.py",
+      "line_start": 87,
+      "line_end": 89,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v32/nvidia/mtp.py#L87-L89"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v41/amd/model.py",
+      "line_start": 33,
+      "line_end": 83,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v41/amd/model.py#L33-L83"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v41/nvidia/model.py",
+      "line_start": 28,
+      "line_end": 138,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v41/nvidia/model.py#L28-L138"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v4/amd/rocm.py",
+      "line_start": 1,
+      "line_end": 179,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v4/amd/rocm.py#L1-L179"
+    }
+  ]
+}

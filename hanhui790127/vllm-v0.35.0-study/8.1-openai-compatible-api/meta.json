@@ -1,0 +1,484 @@
+{
+  "slug": "8.1-openai-compatible-api",
+  "title": "OpenAI-Compatible API",
+  "page_title": "OpenAI-Compatible API | hanhui790127/vllm-v0.35.0-study | DeepWiki",
+  "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/8.1-openai-compatible-api",
+  "http_status": 200,
+  "rendered": true,
+  "stats": {
+    "body_chars": 8960,
+    "html_bytes": 1033954,
+    "code_tags": 74,
+    "pre_blocks": 3,
+    "tables": 0,
+    "svg_total": 90,
+    "github_links": 68,
+    "headings": {
+      "h1": 1,
+      "h2": 5,
+      "h3": 1,
+      "h4": 0,
+      "h5": 0,
+      "h6": 0
+    },
+    "flowchart_svgs": 0
+  },
+  "figures": [],
+  "github_refs": [
+    {
+      "commit": "8046d172",
+      "path": "docs/serving/integrations/claude_code.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docs/serving/integrations/claude_code.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/entrypoints/anthropic/test_anthropic_messages_conversion.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/entrypoints/anthropic/test_anthropic_messages_conversion.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/entrypoints/anthropic/test_messages.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/entrypoints/anthropic/test_messages.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/entrypoints/common/test_cli_args.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/entrypoints/common/test_cli_args.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/entrypoints/llm/offline_mode/__init__.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/entrypoints/llm/offline_mode/__init__.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/entrypoints/openai/chat_completion/test_chat_error.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/entrypoints/openai/chat_completion/test_chat_error.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/entrypoints/openai/chat_completion/test_serving_chat.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/entrypoints/openai/chat_completion/test_serving_chat.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/entrypoints/openai/completion/test_completion_error.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/entrypoints/openai/completion/test_completion_error.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/entrypoints/openai/completion/test_completion_text_offset.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/entrypoints/openai/completion/test_completion_text_offset.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/entrypoints/openai/completion/test_completion_with_prompt_embeds.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/entrypoints/openai/completion/test_completion_with_prompt_embeds.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/entrypoints/openai/responses/test_basic.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/entrypoints/openai/responses/test_basic.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/entrypoints/openai/responses/test_function_call.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/entrypoints/openai/responses/test_function_call.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/entrypoints/openai/responses/test_parsable_context_unit.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/entrypoints/openai/responses/test_parsable_context_unit.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/entrypoints/openai/responses/test_protocol.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/entrypoints/openai/responses/test_protocol.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/entrypoints/openai/responses/test_responses_utils.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/entrypoints/openai/responses/test_responses_utils.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/entrypoints/openai/responses/test_serving_responses.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/entrypoints/openai/responses/test_serving_responses.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/entrypoints/openai/responses/test_streaming_events.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/entrypoints/openai/responses/test_streaming_events.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/entrypoints/openai/test_render_parity.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/entrypoints/openai/test_render_parity.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/entrypoints/openai/test_tool_choice_content_none.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/entrypoints/openai/test_tool_choice_content_none.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/entrypoints/serve/exception_handling/__init__.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/entrypoints/serve/exception_handling/__init__.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/entrypoints/serve/exception_handling/test_error_sanitization.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/entrypoints/serve/exception_handling/test_error_sanitization.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/entrypoints/serve/exception_handling/test_validation_exception_handler.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/entrypoints/serve/exception_handling/test_validation_exception_handler.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/entrypoints/serve/sagemaker/__init__.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/entrypoints/serve/sagemaker/__init__.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/entrypoints/serve/sagemaker/test_sagemaker_handler_overrides.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/entrypoints/serve/sagemaker/test_sagemaker_handler_overrides.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/entrypoints/serve/sagemaker/test_sagemaker_lora_adapters.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/entrypoints/serve/sagemaker/test_sagemaker_lora_adapters.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/entrypoints/serve/sagemaker/test_sagemaker_middleware_integration.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/entrypoints/serve/sagemaker/test_sagemaker_middleware_integration.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/entrypoints/serve/sagemaker/test_sagemaker_stateful_sessions.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/entrypoints/serve/sagemaker/test_sagemaker_stateful_sessions.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/entrypoints/serve/tokenize/test_tokenize_matches_chat.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/entrypoints/serve/tokenize/test_tokenize_matches_chat.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/entrypoints/serve/utils/test_api_utils.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/entrypoints/serve/utils/test_api_utils.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/entrypoints/serve/utils/test_sse_keep_alive.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/entrypoints/serve/utils/test_sse_keep_alive.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/entrypoints/unit_tests/test_context.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/entrypoints/unit_tests/test_context.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/test_envs.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/test_envs.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/tool_use/test_chat_completion_request_validations.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/tool_use/test_chat_completion_request_validations.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/tool_use/test_chat_completions.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/tool_use/test_chat_completions.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/entrypoints/anthropic/api_router.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/entrypoints/anthropic/api_router.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/entrypoints/anthropic/protocol.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/entrypoints/anthropic/protocol.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/entrypoints/anthropic/serving.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/entrypoints/anthropic/serving.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/entrypoints/common/cli_args.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/entrypoints/common/cli_args.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/entrypoints/generate/api_router.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/entrypoints/generate/api_router.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/entrypoints/generate/base/protocol.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/entrypoints/generate/base/protocol.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/entrypoints/generate/base/serving.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/entrypoints/generate/base/serving.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/entrypoints/launchers/api_server/app_state.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/entrypoints/launchers/api_server/app_state.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/entrypoints/launchers/render/app_state.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/entrypoints/launchers/render/app_state.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/entrypoints/mcp/tool.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/entrypoints/mcp/tool.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/entrypoints/openai/chat_completion/api_router.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/entrypoints/openai/chat_completion/api_router.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/entrypoints/openai/chat_completion/protocol.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/entrypoints/openai/chat_completion/protocol.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/entrypoints/openai/chat_completion/serving.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/entrypoints/openai/chat_completion/serving.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/entrypoints/openai/completion/api_router.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/entrypoints/openai/completion/api_router.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/entrypoints/openai/completion/protocol.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/entrypoints/openai/completion/protocol.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/entrypoints/openai/completion/serving.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/entrypoints/openai/completion/serving.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/entrypoints/openai/responses/context.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/entrypoints/openai/responses/context.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/entrypoints/openai/responses/protocol.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/entrypoints/openai/responses/protocol.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/entrypoints/openai/responses/serving.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/entrypoints/openai/responses/serving.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/entrypoints/openai/responses/streaming_events.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/entrypoints/openai/responses/streaming_events.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/entrypoints/openai/responses/utils.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/entrypoints/openai/responses/utils.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/entrypoints/serve/engine/protocol.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/entrypoints/serve/engine/protocol.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/entrypoints/serve/exception_handling/error_response.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/entrypoints/serve/exception_handling/error_response.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/entrypoints/serve/exception_handling/handlers/validation.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/entrypoints/serve/exception_handling/handlers/validation.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/entrypoints/serve/exception_handling/utils.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/entrypoints/serve/exception_handling/utils.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/entrypoints/serve/tokenize/protocol.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/entrypoints/serve/tokenize/protocol.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/entrypoints/serve/utils/api_utils.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/entrypoints/serve/utils/api_utils.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/entrypoints/serve/utils/sse_keep_alive.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/entrypoints/serve/utils/sse_keep_alive.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/envs.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/envs.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/renderers/online_renderer.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/renderers/online_renderer.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/engine/exceptions.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/engine/exceptions.py"
+    }
+  ]
+}

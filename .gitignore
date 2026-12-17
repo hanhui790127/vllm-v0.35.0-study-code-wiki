@@ -1,0 +1,24 @@
+# 浏览器缓存 / 临时文件
+__pycache__/
+*.py[cod]
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
+
+# 抓取脚本与本地中间产物（保留在 local，不进仓库）
+_gh_*.py
+_dw_*.py
+dw_archive.py
+*.log
+
+# 本地预览截图（非站点内容）
+_preview_offline.png
+
+# 任务规范副本 / 推送说明（非站点内容）
+agent.md.txt
+PUSH_INSTRUCTIONS.md
+
+# 敏感信息（严禁提交）
+*.token
+.env

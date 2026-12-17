@@ -1,0 +1,540 @@
+{
+  "slug": "8.3-tool-calling-and-reasoning-parsers",
+  "title": "Tool Calling and Reasoning Parsers",
+  "page_title": "Tool Calling and Reasoning Parsers | hanhui790127/vllm-v0.35.0-study | DeepWiki",
+  "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/8.3-tool-calling-and-reasoning-parsers",
+  "http_status": 200,
+  "rendered": true,
+  "stats": {
+    "body_chars": 12447,
+    "html_bytes": 1030411,
+    "code_tags": 95,
+    "pre_blocks": 3,
+    "tables": 2,
+    "svg_total": 108,
+    "github_links": 91,
+    "headings": {
+      "h1": 1,
+      "h2": 6,
+      "h3": 1,
+      "h4": 0,
+      "h5": 0,
+      "h6": 0
+    },
+    "flowchart_svgs": 0
+  },
+  "figures": [],
+  "github_refs": [
+    {
+      "commit": "8046d172",
+      "path": "docs/features/reasoning_outputs.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docs/features/reasoning_outputs.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docs/features/tool_calling.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docs/features/tool_calling.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/parser/src/unified/inkling.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/parser/src/unified/inkling.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/entrypoints/openai/test_reasoning_enable_thinking.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/entrypoints/openai/test_reasoning_enable_thinking.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/entrypoints/tool_parsers/test_functiongemma_tool_parser.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/entrypoints/tool_parsers/test_functiongemma_tool_parser.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/parser/engine/replay_harness.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/parser/engine/replay_harness.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/parser/engine/test_delegating_replay.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/parser/engine/test_delegating_replay.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/parser/engine/test_engine.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/parser/engine/test_engine.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/parser/engine/test_granite.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/parser/engine/test_granite.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/parser/engine/test_inkling.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/parser/engine/test_inkling.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/parser/engine/test_llama_json.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/parser/engine/test_llama_json.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/parser/engine/test_nemotron_v3.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/parser/engine/test_nemotron_v3.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/parser/engine/test_parser_engine.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/parser/engine/test_parser_engine.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/parser/engine/test_replay.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/parser/engine/test_replay.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/parser/engine/test_token_id_scanner.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/parser/engine/test_token_id_scanner.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/parser/engine/trace_builder.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/parser/engine/trace_builder.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/parser/test_harmony.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/parser/test_harmony.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/parser/test_include_reasoning.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/parser/test_include_reasoning.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/parser/test_parse.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/parser/test_parse.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/parser/test_streaming.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/parser/test_streaming.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/reasoning/test_gptoss_reasoning_parser.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/reasoning/test_gptoss_reasoning_parser.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/standalone_tests/lazy_imports.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/standalone_tests/lazy_imports.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/tool_parsers/test_functiongemma_tool_parser.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/tool_parsers/test_functiongemma_tool_parser.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/tool_parsers/test_structural_tag_registry.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/tool_parsers/test_structural_tag_registry.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/utils_/test_import_utils.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/utils_/test_import_utils.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/parser/abstract_parser.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/parser/abstract_parser.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/parser/engine/adapters.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/parser/engine/adapters.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/parser/engine/events.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/parser/engine/events.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/parser/engine/incremental_lexer.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/parser/engine/incremental_lexer.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/parser/engine/parser_engine.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/parser/engine/parser_engine.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/parser/engine/parser_engine_config.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/parser/engine/parser_engine_config.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/parser/engine/registered_adapters.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/parser/engine/registered_adapters.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/parser/engine/streaming_parser_engine.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/parser/engine/streaming_parser_engine.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/parser/engine/token_id_scanner.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/parser/engine/token_id_scanner.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/parser/granite.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/parser/granite.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/parser/harmony.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/parser/harmony.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/parser/inkling.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/parser/inkling.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/reasoning/__init__.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/reasoning/__init__.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/reasoning/abs_reasoning_parsers.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/reasoning/abs_reasoning_parsers.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/reasoning/gptoss_reasoning_parser.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/reasoning/gptoss_reasoning_parser.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/tool_parsers/__init__.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/tool_parsers/__init__.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/tool_parsers/abstract_tool_parser.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/tool_parsers/abstract_tool_parser.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/tool_parsers/functiongemma_tool_parser.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/tool_parsers/functiongemma_tool_parser.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/tool_parsers/gptoss_tool_parser.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/tool_parsers/gptoss_tool_parser.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/tool_parsers/mimo_tool_parser.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/tool_parsers/mimo_tool_parser.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/tool_parsers/structural_tag_registry.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/tool_parsers/structural_tag_registry.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/utils/import_utils.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/utils/import_utils.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/parser/abstract_parser.py",
+      "line_start": 112,
+      "line_end": 120,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/parser/abstract_parser.py#L112-L120"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/parser/engine/parser_engine.py",
+      "line_start": 139,
+      "line_end": 144,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/parser/engine/parser_engine.py#L139-L144"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/parser/engine/test_parser_engine.py",
+      "line_start": 57,
+      "line_end": 95,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/parser/engine/test_parser_engine.py#L57-L95"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/parser/abstract_parser.py",
+      "line_start": 67,
+      "line_end": 110,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/parser/abstract_parser.py#L67-L110"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/parser/engine/parser_engine.py",
+      "line_start": 139,
+      "line_end": 194,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/parser/engine/parser_engine.py#L139-L194"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/parser/abstract_parser.py",
+      "line_start": 112,
+      "line_end": 155,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/parser/abstract_parser.py#L112-L155"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/tool_parsers/structural_tag_registry.py",
+      "line_start": 200,
+      "line_end": 207,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/tool_parsers/structural_tag_registry.py#L200-L207"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/tool_parsers/structural_tag_registry.py",
+      "line_start": 175,
+      "line_end": 198,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/tool_parsers/structural_tag_registry.py#L175-L198"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/tool_parsers/structural_tag_registry.py",
+      "line_start": 70,
+      "line_end": 87,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/tool_parsers/structural_tag_registry.py#L70-L87"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/tool_parsers/structural_tag_registry.py",
+      "line_start": 70,
+      "line_end": 90,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/tool_parsers/structural_tag_registry.py#L70-L90"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/tool_parsers/structural_tag_registry.py",
+      "line_start": 175,
+      "line_end": 207,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/tool_parsers/structural_tag_registry.py#L175-L207"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/parser/harmony.py",
+      "line_start": 107,
+      "line_end": 124,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/parser/harmony.py#L107-L124"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/parser/test_harmony.py",
+      "line_start": 30,
+      "line_end": 30,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/parser/test_harmony.py#L30-L30"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/parser/harmony.py",
+      "line_start": 62,
+      "line_end": 79,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/parser/harmony.py#L62-L79"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/parser/harmony.py",
+      "line_start": 136,
+      "line_end": 149,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/parser/harmony.py#L136-L149"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/parser/harmony.py",
+      "line_start": 151,
+      "line_end": 175,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/parser/harmony.py#L151-L175"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/parser/harmony.py",
+      "line_start": 62,
+      "line_end": 175,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/parser/harmony.py#L62-L175"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/parser/test_harmony.py",
+      "line_start": 30,
+      "line_end": 68,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/parser/test_harmony.py#L30-L68"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/tool_parsers/__init__.py",
+      "line_start": 24,
+      "line_end": 262,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/tool_parsers/__init__.py#L24-L262"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/tool_parsers/__init__.py",
+      "line_start": 29,
+      "line_end": 48,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/tool_parsers/__init__.py#L29-L48"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/tool_parsers/__init__.py",
+      "line_start": 89,
+      "line_end": 92,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/tool_parsers/__init__.py#L89-L92"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/tool_parsers/__init__.py",
+      "line_start": 65,
+      "line_end": 68,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/tool_parsers/__init__.py#L65-L68"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/tool_parsers/__init__.py",
+      "line_start": 129,
+      "line_end": 132,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/tool_parsers/__init__.py#L129-L132"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/tool_parsers/__init__.py",
+      "line_start": 137,
+      "line_end": 140,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/tool_parsers/__init__.py#L137-L140"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/tool_parsers/__init__.py",
+      "line_start": 177,
+      "line_end": 180,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/tool_parsers/__init__.py#L177-L180"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/tool_parsers/test_structural_tag_registry.py",
+      "line_start": 40,
+      "line_end": 67,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/tool_parsers/test_structural_tag_registry.py#L40-L67"
+    }
+  ]
+}

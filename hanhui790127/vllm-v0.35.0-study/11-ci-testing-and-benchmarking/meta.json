@@ -1,0 +1,410 @@
+{
+  "slug": "11-ci-testing-and-benchmarking",
+  "title": "CI, Testing and Benchmarking",
+  "page_title": "CI, Testing and Benchmarking | hanhui790127/vllm-v0.35.0-study | DeepWiki",
+  "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/11-ci-testing-and-benchmarking",
+  "http_status": 200,
+  "rendered": true,
+  "stats": {
+    "body_chars": 6889,
+    "html_bytes": 1019927,
+    "code_tags": 9,
+    "pre_blocks": 2,
+    "tables": 0,
+    "svg_total": 83,
+    "github_links": 60,
+    "headings": {
+      "h1": 1,
+      "h2": 4,
+      "h3": 1,
+      "h4": 0,
+      "h5": 0,
+      "h6": 0
+    },
+    "flowchart_svgs": 2
+  },
+  "figures": [
+    "fig_001.svg",
+    "fig_002.svg"
+  ],
+  "github_refs": [
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/test-amd.yaml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/test-amd.yaml"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/test_areas/attention.yaml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/test_areas/attention.yaml"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/test_areas/basic_correctness.yaml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/test_areas/basic_correctness.yaml"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/test_areas/benchmarks.yaml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/test_areas/benchmarks.yaml"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/test_areas/disaggregated.yaml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/test_areas/disaggregated.yaml"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/test_areas/distributed.yaml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/test_areas/distributed.yaml"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/test_areas/engine.yaml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/test_areas/engine.yaml"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/test_areas/entrypoints.yaml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/test_areas/entrypoints.yaml"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/test_areas/expert_parallelism.yaml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/test_areas/expert_parallelism.yaml"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/test_areas/fault_tolerance.yaml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/test_areas/fault_tolerance.yaml"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/test_areas/kernels.yaml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/test_areas/kernels.yaml"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/test_areas/lm_eval.yaml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/test_areas/lm_eval.yaml"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/test_areas/lora.yaml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/test_areas/lora.yaml"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/test_areas/misc.yaml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/test_areas/misc.yaml"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/test_areas/models_basic.yaml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/test_areas/models_basic.yaml"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/test_areas/models_distributed.yaml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/test_areas/models_distributed.yaml"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/test_areas/models_language.yaml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/test_areas/models_language.yaml"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/test_areas/models_multimodal.yaml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/test_areas/models_multimodal.yaml"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/test_areas/pytorch.yaml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/test_areas/pytorch.yaml"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/test_areas/quantization.yaml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/test_areas/quantization.yaml"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/test_areas/rust_frontend.yaml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/test_areas/rust_frontend.yaml"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/test_areas/spec_decode.yaml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/test_areas/spec_decode.yaml"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/test_areas/torch_abi.yaml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/test_areas/torch_abi.yaml"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/conftest.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/conftest.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/entrypoints/launchers/test_shutdown.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/entrypoints/launchers/test_shutdown.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/entrypoints/unit_tests/test_remote_vllm_server.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/entrypoints/unit_tests/test_remote_vllm_server.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/models/language/generation/test_hybrid.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/models/language/generation/test_hybrid.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/models/language/pooling/conftest.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/models/language/pooling/conftest.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/models/language/pooling/test_colbert.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/models/language/pooling/test_colbert.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/models/language/pooling/test_nomic_max_model_len.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/models/language/pooling/test_nomic_max_model_len.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/models/language/pooling_mteb_test/conftest.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/models/language/pooling_mteb_test/conftest.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/models/multimodal/pooling/conftest.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/models/multimodal/pooling/conftest.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/utils.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/utils.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/rotary_embedding/dynamic_ntk_scaling_rope.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/rotary_embedding/dynamic_ntk_scaling_rope.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/models/zaya.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/models/zaya.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/test-amd.yaml",
+      "line_start": 33,
+      "line_end": 43,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/test-amd.yaml#L33-L43"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/test_areas/kernels.yaml",
+      "line_start": 1,
+      "line_end": 4,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/test_areas/kernels.yaml#L1-L4"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/test-amd.yaml",
+      "line_start": 1,
+      "line_end": 30,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/test-amd.yaml#L1-L30"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/test_areas/kernels.yaml",
+      "line_start": 1,
+      "line_end": 15,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/test_areas/kernels.yaml#L1-L15"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/test_areas/kernels.yaml",
+      "line_start": 1,
+      "line_end": 34,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/test_areas/kernels.yaml#L1-L34"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/test_areas/misc.yaml",
+      "line_start": 1,
+      "line_end": 15,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/test_areas/misc.yaml#L1-L15"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/test-amd.yaml",
+      "line_start": 20,
+      "line_end": 25,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/test-amd.yaml#L20-L25"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/test_areas/kernels.yaml",
+      "line_start": 5,
+      "line_end": 10,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/test_areas/kernels.yaml#L5-L10"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/test-amd.yaml",
+      "line_start": 1,
+      "line_end": 25,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/test-amd.yaml#L1-L25"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/test_areas/kernels.yaml",
+      "line_start": 1,
+      "line_end": 35,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/test_areas/kernels.yaml#L1-L35"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/conftest.py",
+      "line_start": 117,
+      "line_end": 135,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/conftest.py#L117-L135"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/test_areas/misc.yaml",
+      "line_start": 5,
+      "line_end": 30,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/test_areas/misc.yaml#L5-L30"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/test_areas/models_basic.yaml",
+      "line_start": 1,
+      "line_end": 10,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/test_areas/models_basic.yaml#L1-L10"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/test_areas/models_multimodal.yaml",
+      "line_start": 1,
+      "line_end": 15,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/test_areas/models_multimodal.yaml#L1-L15"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/test_areas/kernels.yaml",
+      "line_start": 35,
+      "line_end": 48,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/test_areas/kernels.yaml#L35-L48"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/test_areas/lm_eval.yaml",
+      "line_start": 5,
+      "line_end": 16,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/test_areas/lm_eval.yaml#L5-L16"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/test_areas/misc.yaml",
+      "line_start": 5,
+      "line_end": 31,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/test_areas/misc.yaml#L5-L31"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/test_areas/misc.yaml",
+      "line_start": 1,
+      "line_end": 35,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/test_areas/misc.yaml#L1-L35"
+    },
+    {
+      "commit": "8046d172",
+      "path": ".buildkite/test_areas/lm_eval.yaml",
+      "line_start": 104,
+      "line_end": 116,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/.buildkite/test_areas/lm_eval.yaml#L104-L116"
+    }
+  ]
+}

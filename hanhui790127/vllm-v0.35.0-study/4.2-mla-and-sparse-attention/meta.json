@@ -1,0 +1,866 @@
+{
+  "slug": "4.2-mla-and-sparse-attention",
+  "title": "MLA and Sparse Attention",
+  "page_title": "MLA and Sparse Attention | hanhui790127/vllm-v0.35.0-study | DeepWiki",
+  "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/4.2-mla-and-sparse-attention",
+  "http_status": 200,
+  "rendered": true,
+  "stats": {
+    "body_chars": 9309,
+    "html_bytes": 1141612,
+    "code_tags": 38,
+    "pre_blocks": 3,
+    "tables": 0,
+    "svg_total": 157,
+    "github_links": 128,
+    "headings": {
+      "h1": 1,
+      "h2": 6,
+      "h3": 1,
+      "h4": 0,
+      "h5": 0,
+      "h6": 0
+    },
+    "flowchart_svgs": 3
+  },
+  "figures": [
+    "fig_001.svg",
+    "fig_002.svg",
+    "fig_003.svg"
+  ],
+  "github_refs": [
+    {
+      "commit": "8046d172",
+      "path": "benchmarks/kernels/benchmark_dsv41_mega_attn.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/benchmarks/kernels/benchmark_dsv41_mega_attn.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "cmake/external_projects/flashmla.cmake",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/cmake/external_projects/flashmla.cmake"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/kernels/attention/test_dcp_indexer_rocm.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/kernels/attention/test_dcp_indexer_rocm.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/kernels/attention/test_flashinfer_mla_decode.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/kernels/attention/test_flashinfer_mla_decode.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/kernels/attention/test_rocm_aiter_candidate_mask.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/kernels/attention/test_rocm_aiter_candidate_mask.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/kernels/attention/test_rocm_aiter_flydsl_sparse_mla.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/kernels/attention/test_rocm_aiter_flydsl_sparse_mla.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/kernels/attention/test_rocm_aiter_mla_causal_verify_mask.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/kernels/attention/test_rocm_aiter_mla_causal_verify_mask.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/kernels/attention/test_rocm_aiter_mla_fp8_prefill.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/kernels/attention/test_rocm_aiter_mla_fp8_prefill.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/kernels/attention/test_rocm_aiter_mla_fp8_support.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/kernels/attention/test_rocm_aiter_mla_fp8_support.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/kernels/attention/test_rocm_aiter_mla_head_padding.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/kernels/attention/test_rocm_aiter_mla_head_padding.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/kernels/attention/test_rocm_aiter_mla_op_registration.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/kernels/attention/test_rocm_aiter_mla_op_registration.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/kernels/attention/test_rocm_triton_attn_dsv4.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/kernels/attention/test_rocm_triton_attn_dsv4.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/kernels/conftest.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/kernels/conftest.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/kernels/quantization/test_aiter_hipb_mm_linear_kernel.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/kernels/quantization/test_aiter_hipb_mm_linear_kernel.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/kernels/quantization/test_quant_op_schema.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/kernels/quantization/test_quant_op_schema.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/kernels/quantization/test_rocm_aiter_grouped_quant.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/kernels/quantization/test_rocm_aiter_grouped_quant.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/kernels/test_compressor_kv_cache.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/kernels/test_compressor_kv_cache.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/kernels/test_dsv41_mega_attn_layouts.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/kernels/test_dsv41_mega_attn_layouts.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/kernels/test_flex_attention.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/kernels/test_flex_attention.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/kernels/test_fused_deepseek_v32_norm_rope.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/kernels/test_fused_deepseek_v32_norm_rope.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/model_executor/layers/test_mla_short_prefill_indexer.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/model_executor/layers/test_mla_short_prefill_indexer.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/models/deepseek_v41/nvidia/specialized_decode/test_all_gather.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/models/deepseek_v41/nvidia/specialized_decode/test_all_gather.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/models/deepseek_v41/nvidia/specialized_decode/test_decode_topk.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/models/deepseek_v41/nvidia/specialized_decode/test_decode_topk.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/models/deepseek_v41/nvidia/specialized_decode/test_sparse_mla_cute.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/models/deepseek_v41/nvidia/specialized_decode/test_sparse_mla_cute.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/models/deepseek_v41/nvidia/test_swapab_decode.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/models/deepseek_v41/nvidia/test_swapab_decode.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/models/hy_v4/test_shardq_sinks.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/models/hy_v4/test_shardq_sinks.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/models/kimi_k3/test_amd_kda_adaptive_verification.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/models/kimi_k3/test_amd_kda_adaptive_verification.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/models/kimi_k3/test_amd_kda_fused_conv1d.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/models/kimi_k3/test_amd_kda_fused_conv1d.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/models/test_deepseek_v41_pcp.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/models/test_deepseek_v41_pcp.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/attention/test_deepseek_v4_rocm_adaptive.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/attention/test_deepseek_v4_rocm_adaptive.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/attention/test_deepseek_v4_swa_visible.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/attention/test_deepseek_v4_swa_visible.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/attention/test_dspark_noncausal_sparse_mla.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/attention/test_dspark_noncausal_sparse_mla.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/attention/test_expand_page_indices.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/attention/test_expand_page_indices.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/attention/test_flashinfer_mla_dcp.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/attention/test_flashinfer_mla_dcp.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/attention/test_flashmla_nope_sm90_backend_selection.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/attention/test_flashmla_nope_sm90_backend_selection.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/attention/test_indexer_dcp_localize.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/attention/test_indexer_dcp_localize.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/attention/test_indexer_deepseek_v4_slot_mapping.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/attention/test_indexer_deepseek_v4_slot_mapping.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/attention/test_mla_backends.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/attention/test_mla_backends.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/attention/test_rocm_aiter_mla_dcp_cprr.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/attention/test_rocm_aiter_mla_dcp_cprr.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/attention/test_rocm_aiter_mla_dcp_cprr_numerics.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/attention/test_rocm_aiter_mla_dcp_cprr_numerics.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/attention/test_rocm_aiter_mla_dcp_verify_gfx942.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/attention/test_rocm_aiter_mla_dcp_verify_gfx942.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/attention/test_rocm_aiter_mla_fp8_decode_routing.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/attention/test_rocm_aiter_mla_fp8_decode_routing.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/attention/test_rocm_aiter_mla_mtp_split.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/attention/test_rocm_aiter_mla_mtp_split.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/attention/test_rocm_mla_dcp_context.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/attention/test_rocm_mla_dcp_context.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/attention/test_shardq.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/attention/test_shardq.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/attention/test_sparse_mla_backends.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/attention/test_sparse_mla_backends.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/config/attention.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/config/attention.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/kernels/attention/dsa/dcp_indexer_cutedsl.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/kernels/attention/dsa/dcp_indexer_cutedsl.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/attention/mla_attention.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/attention/mla_attention.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/attention/sparse_mla_attention.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/attention/sparse_mla_attention.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/sparse_attn_indexer.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/sparse_attn_indexer.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/common/ops/moe_tail_fusion/primitives.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/common/ops/moe_tail_fusion/primitives.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v32/__init__.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v32/__init__.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v32/amd/rocm.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v32/amd/rocm.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v32/attention.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v32/attention.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v32/common/kernels.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v32/common/kernels.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v4/nvidia/ops/dequant_gather_k_cutedsl.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v4/nvidia/ops/dequant_gather_k_cutedsl.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v41/amd/rocm.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v41/amd/rocm.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v41/attention.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v41/attention.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v41/common/ops/cache_utils.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v41/common/ops/cache_utils.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v41/common/ops/fused_compress_quant_cache.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v41/common/ops/fused_compress_quant_cache.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v41/common/ops/fused_layout.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v41/common/ops/fused_layout.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v41/compressor.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v41/compressor.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v41/nvidia/flash_mla_mega_attn.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v41/nvidia/flash_mla_mega_attn.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v41/nvidia/flashinfer_sparse.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v41/nvidia/flashinfer_sparse.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v41/nvidia/flashmla.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v41/nvidia/flashmla.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v41/nvidia/ops/swapab_decode_attn.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v41/nvidia/ops/swapab_decode_attn.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v41/sparse_mla.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v41/sparse_mla.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/hy_v4/nvidia/flashmla_sparse.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/hy_v4/nvidia/flashmla_sparse.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/kimi_k3/amd/kda_metadata.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/kimi_k3/amd/kda_metadata.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/kimi_k3/amd/ops/kda_checkpoint.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/kimi_k3/amd/ops/kda_checkpoint.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/backends/flex_attention.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/backends/flex_attention.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/backends/mla/compressor_utils.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/backends/mla/compressor_utils.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/backends/mla/cutlass_mla.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/backends/mla/cutlass_mla.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/backends/mla/flashattn_mla.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/backends/mla/flashattn_mla.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/backends/mla/flashattn_mla_sparse.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/backends/mla/flashattn_mla_sparse.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/backends/mla/flashinfer_mla.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/backends/mla/flashinfer_mla.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/backends/mla/flashinfer_mla_sparse.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/backends/mla/flashinfer_mla_sparse.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/backends/mla/flashmla.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/backends/mla/flashmla.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/backends/mla/flashmla_sparse.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/backends/mla/flashmla_sparse.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/backends/mla/indexer.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/backends/mla/indexer.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/backends/mla/rocm_aiter_mla.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/backends/mla/rocm_aiter_mla.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/backends/mla/sparse_utils.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/backends/mla/sparse_utils.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/backends/mla/tokenspeed_mla.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/backends/mla/tokenspeed_mla.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/ops/metadata.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/ops/metadata.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/ops/rocm_aiter_mla_merge.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/ops/rocm_aiter_mla_merge.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/ops/rocm_aiter_mla_prefill.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/ops/rocm_aiter_mla_prefill.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/ops/rocm_aiter_mla_sparse.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/ops/rocm_aiter_mla_sparse.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/ops/shardq.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/ops/shardq.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/selector.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/selector.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/attention/mla_attention.py",
+      "line_start": 25,
+      "line_end": 42,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/attention/mla_attention.py#L25-L42"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/attention/mla_attention.py",
+      "line_start": 12,
+      "line_end": 16,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/attention/mla_attention.py#L12-L16"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/attention/mla_attention.py",
+      "line_start": 65,
+      "line_end": 85,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/attention/mla_attention.py#L65-L85"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/attention/mla_attention.py",
+      "line_start": 93,
+      "line_end": 118,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/attention/mla_attention.py#L93-L118"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/attention/mla_attention.py",
+      "line_start": 129,
+      "line_end": 143,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/attention/mla_attention.py#L129-L143"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/attention/mla_attention.py",
+      "line_start": 3,
+      "line_end": 172,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/attention/mla_attention.py#L3-L172"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/attention/test_mla_backends.py",
+      "line_start": 28,
+      "line_end": 36,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/attention/test_mla_backends.py#L28-L36"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/sparse_attn_indexer.py",
+      "line_start": 3,
+      "line_end": 48,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/sparse_attn_indexer.py#L3-L48"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/backends/mla/indexer.py",
+      "line_start": 61,
+      "line_end": 110,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/backends/mla/indexer.py#L61-L110"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/sparse_attn_indexer.py",
+      "line_start": 62,
+      "line_end": 67,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/sparse_attn_indexer.py#L62-L67"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/sparse_attn_indexer.py",
+      "line_start": 44,
+      "line_end": 48,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/sparse_attn_indexer.py#L44-L48"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/sparse_attn_indexer.py",
+      "line_start": 145,
+      "line_end": 175,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/sparse_attn_indexer.py#L145-L175"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/sparse_attn_indexer.py",
+      "line_start": 3,
+      "line_end": 175,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/sparse_attn_indexer.py#L3-L175"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/backends/mla/indexer.py",
+      "line_start": 57,
+      "line_end": 110,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/backends/mla/indexer.py#L57-L110"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/backends/mla/flashmla_sparse.py",
+      "line_start": 51,
+      "line_end": 54,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/backends/mla/flashmla_sparse.py#L51-L54"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/backends/mla/flashmla_sparse.py",
+      "line_start": 75,
+      "line_end": 103,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/backends/mla/flashmla_sparse.py#L75-L103"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/attention/test_sparse_mla_backends.py",
+      "line_start": 101,
+      "line_end": 104,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/attention/test_sparse_mla_backends.py#L101-L104"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/ops/rocm_aiter_mla_sparse.py",
+      "line_start": 73,
+      "line_end": 84,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/ops/rocm_aiter_mla_sparse.py#L73-L84"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/attention/test_sparse_mla_backends.py",
+      "line_start": 37,
+      "line_end": 162,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/attention/test_sparse_mla_backends.py#L37-L162"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/backends/mla/flashmla_sparse.py",
+      "line_start": 16,
+      "line_end": 58,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/backends/mla/flashmla_sparse.py#L16-L58"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/ops/rocm_aiter_mla_sparse.py",
+      "line_start": 72,
+      "line_end": 106,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/ops/rocm_aiter_mla_sparse.py#L72-L106"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v32/attention.py",
+      "line_start": 43,
+      "line_end": 47,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v32/attention.py#L43-L47"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/attention/sparse_mla_attention.py",
+      "line_start": 54,
+      "line_end": 61,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/attention/sparse_mla_attention.py#L54-L61"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/deepseek_v32/attention.py",
+      "line_start": 43,
+      "line_end": 46,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/deepseek_v32/attention.py#L43-L46"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/config/attention.py",
+      "line_start": 21,
+      "line_end": 38,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/config/attention.py#L21-L38"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/config/attention.py",
+      "line_start": 24,
+      "line_end": 30,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/config/attention.py#L24-L30"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/config/attention.py",
+      "line_start": 32,
+      "line_end": 37,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/config/attention.py#L32-L37"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/attention/test_sparse_mla_backends.py",
+      "line_start": 37,
+      "line_end": 39,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/attention/test_sparse_mla_backends.py#L37-L39"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/hisparse/runtime.py",
+      "line_start": 130,
+      "line_end": 135,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/hisparse/runtime.py#L130-L135"
+    }
+  ]
+}

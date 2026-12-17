@@ -1,0 +1,382 @@
+{
+  "slug": "11.4-benchmarking-and-profiling",
+  "title": "Benchmarking and Profiling",
+  "page_title": "Benchmarking and Profiling | hanhui790127/vllm-v0.35.0-study | DeepWiki",
+  "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/11.4-benchmarking-and-profiling",
+  "http_status": 200,
+  "rendered": true,
+  "stats": {
+    "body_chars": 10097,
+    "html_bytes": 1067089,
+    "code_tags": 28,
+    "pre_blocks": 14,
+    "tables": 0,
+    "svg_total": 96,
+    "github_links": 64,
+    "headings": {
+      "h1": 1,
+      "h2": 6,
+      "h3": 8,
+      "h4": 0,
+      "h5": 0,
+      "h6": 0
+    },
+    "flowchart_svgs": 2
+  },
+  "figures": [
+    "fig_001.svg",
+    "fig_002.svg"
+  ],
+  "github_refs": [
+    {
+      "commit": "8046d172",
+      "path": "benchmarks/attention_benchmarks/benchmark.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/benchmarks/attention_benchmarks/benchmark.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "benchmarks/attention_benchmarks/common.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/benchmarks/attention_benchmarks/common.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "benchmarks/attention_benchmarks/mla_runner.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/benchmarks/attention_benchmarks/mla_runner.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "benchmarks/attention_benchmarks/runner.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/benchmarks/attention_benchmarks/runner.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "benchmarks/backend_request_func.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/benchmarks/backend_request_func.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docs/benchmarking/cli.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docs/benchmarking/cli.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "recipes/models/MiniMaxAI/MiniMax-M3.yaml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/recipes/models/MiniMaxAI/MiniMax-M3.yaml"
+    },
+    {
+      "commit": "8046d172",
+      "path": "recipes/models/Qwen/Qwen3.8-2.4T-A95B.yaml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/recipes/models/Qwen/Qwen3.8-2.4T-A95B.yaml"
+    },
+    {
+      "commit": "8046d172",
+      "path": "recipes/models/Qwen/Qwen3.8-Flash-Next.yaml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/recipes/models/Qwen/Qwen3.8-Flash-Next.yaml"
+    },
+    {
+      "commit": "8046d172",
+      "path": "recipes/models/RecursiveSI/flint.yaml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/recipes/models/RecursiveSI/flint.yaml"
+    },
+    {
+      "commit": "8046d172",
+      "path": "recipes/models/deepseek-ai/DeepSeek-V4.1-Flash.yaml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/recipes/models/deepseek-ai/DeepSeek-V4.1-Flash.yaml"
+    },
+    {
+      "commit": "8046d172",
+      "path": "recipes/models/inclusionAI/Ling-3.0-flash-VL.yaml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/recipes/models/inclusionAI/Ling-3.0-flash-VL.yaml"
+    },
+    {
+      "commit": "8046d172",
+      "path": "recipes/models/inclusionAI/Ling-3.1-flash.yaml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/recipes/models/inclusionAI/Ling-3.1-flash.yaml"
+    },
+    {
+      "commit": "8046d172",
+      "path": "recipes/models/inclusionAI/Ming-3.0-asr-tiny.yaml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/recipes/models/inclusionAI/Ming-3.0-asr-tiny.yaml"
+    },
+    {
+      "commit": "8046d172",
+      "path": "recipes/models/moonshotai/Kimi-K3.1-Pro.yaml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/recipes/models/moonshotai/Kimi-K3.1-Pro.yaml"
+    },
+    {
+      "commit": "8046d172",
+      "path": "recipes/models/moonshotai/Kimi-K3.yaml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/recipes/models/moonshotai/Kimi-K3.yaml"
+    },
+    {
+      "commit": "8046d172",
+      "path": "recipes/models/thinkingmachines/Inkling-Small.yaml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/recipes/models/thinkingmachines/Inkling-Small.yaml"
+    },
+    {
+      "commit": "8046d172",
+      "path": "recipes/models/thinkingmachines/Inkling.yaml",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/recipes/models/thinkingmachines/Inkling.yaml"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/bench/tests/cli_parity.rs",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/bench/tests/cli_parity.rs"
+    },
+    {
+      "commit": "8046d172",
+      "path": "rust/src/bench/tests/python_serve_flags.txt",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/rust/src/bench/tests/python_serve_flags.txt"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/benchmarks/test_audio_dataset.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/benchmarks/test_audio_dataset.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/benchmarks/test_custom_dataset_chat_template_kwargs.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/benchmarks/test_custom_dataset_chat_template_kwargs.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/benchmarks/test_custom_dataset_seed.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/benchmarks/test_custom_dataset_seed.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/benchmarks/test_custom_image_dataset.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/benchmarks/test_custom_image_dataset.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/benchmarks/test_endpoint_request_func_timing.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/benchmarks/test_endpoint_request_func_timing.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/benchmarks/test_random_dataset.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/benchmarks/test_random_dataset.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/benchmarks/test_random_multimodal_dataset_video.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/benchmarks/test_random_multimodal_dataset_video.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/benchmarks/test_responses_request_func.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/benchmarks/test_responses_request_func.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/benchmarks/test_serve_cache_salt.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/benchmarks/test_serve_cache_salt.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/benchmarks/test_serve_cli.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/benchmarks/test_serve_cli.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/benchmarks/test_skip_tokenizer_init.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/benchmarks/test_skip_tokenizer_init.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/benchmarks/test_txt_slices_dataset.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/benchmarks/test_txt_slices_dataset.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/entrypoints/speech_to_text/correctness/test_transcription_api_correctness.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/entrypoints/speech_to_text/correctness/test_transcription_api_correctness.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/benchmarks/datasets/datasets.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/benchmarks/datasets/datasets.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/benchmarks/lib/endpoint_request_func.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/benchmarks/lib/endpoint_request_func.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/benchmarks/serve.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/benchmarks/serve.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/transformers_utils/processors/moondream3.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/transformers_utils/processors/moondream3.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/benchmarks/serve.py",
+      "line_start": 3,
+      "line_end": 19,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/benchmarks/serve.py#L3-L19"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/benchmarks/lib/endpoint_request_func.py",
+      "line_start": 68,
+      "line_end": 113,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/benchmarks/lib/endpoint_request_func.py#L68-L113"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/benchmarks/lib/endpoint_request_func.py",
+      "line_start": 25,
+      "line_end": 64,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/benchmarks/lib/endpoint_request_func.py#L25-L64"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/benchmarks/serve.py",
+      "line_start": 3,
+      "line_end": 45,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/benchmarks/serve.py#L3-L45"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/benchmarks/lib/endpoint_request_func.py",
+      "line_start": 25,
+      "line_end": 113,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/benchmarks/lib/endpoint_request_func.py#L25-L113"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/benchmarks/datasets/datasets.py",
+      "line_start": 73,
+      "line_end": 193,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/benchmarks/datasets/datasets.py#L73-L193"
+    },
+    {
+      "commit": "8046d172",
+      "path": "benchmarks/attention_benchmarks/benchmark.py",
+      "line_start": 5,
+      "line_end": 59,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/benchmarks/attention_benchmarks/benchmark.py#L5-L59"
+    },
+    {
+      "commit": "8046d172",
+      "path": "benchmarks/attention_benchmarks/benchmark.py",
+      "line_start": 89,
+      "line_end": 116,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/benchmarks/attention_benchmarks/benchmark.py#L89-L116"
+    },
+    {
+      "commit": "8046d172",
+      "path": "benchmarks/attention_benchmarks/benchmark.py",
+      "line_start": 5,
+      "line_end": 116,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/benchmarks/attention_benchmarks/benchmark.py#L5-L116"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/benchmarks/lib/endpoint_request_func.py",
+      "line_start": 183,
+      "line_end": 206,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/benchmarks/lib/endpoint_request_func.py#L183-L206"
+    },
+    {
+      "commit": "8046d172",
+      "path": "recipes/models/moonshotai/Kimi-K3.1-Pro.yaml",
+      "line_start": 1,
+      "line_end": 53,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/recipes/models/moonshotai/Kimi-K3.1-Pro.yaml#L1-L53"
+    },
+    {
+      "commit": "8046d172",
+      "path": "recipes/models/moonshotai/Kimi-K3.yaml",
+      "line_start": 1,
+      "line_end": 90,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/recipes/models/moonshotai/Kimi-K3.yaml#L1-L90"
+    },
+    {
+      "commit": "8046d172",
+      "path": "recipes/models/deepseek-ai/DeepSeek-V4.1-Flash.yaml",
+      "line_start": 1,
+      "line_end": 79,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/recipes/models/deepseek-ai/DeepSeek-V4.1-Flash.yaml#L1-L79"
+    }
+  ]
+}

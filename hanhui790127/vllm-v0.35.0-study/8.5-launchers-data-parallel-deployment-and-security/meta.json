@@ -1,0 +1,236 @@
+{
+  "slug": "8.5-launchers-data-parallel-deployment-and-security",
+  "title": "Launchers, Data Parallel Deployment and Security",
+  "page_title": "Launchers, Data Parallel Deployment and Security | hanhui790127/vllm-v0.35.0-study | DeepWiki",
+  "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/8.5-launchers-data-parallel-deployment-and-security",
+  "http_status": 200,
+  "rendered": true,
+  "stats": {
+    "body_chars": 8363,
+    "html_bytes": 1028145,
+    "code_tags": 58,
+    "pre_blocks": 3,
+    "tables": 1,
+    "svg_total": 64,
+    "github_links": 32,
+    "headings": {
+      "h1": 1,
+      "h2": 4,
+      "h3": 6,
+      "h4": 0,
+      "h5": 0,
+      "h6": 0
+    },
+    "flowchart_svgs": 3
+  },
+  "figures": [
+    "fig_001.svg",
+    "fig_002.svg",
+    "fig_003.svg"
+  ],
+  "github_refs": [
+    {
+      "commit": "8046d172",
+      "path": "docs/features/disagg_prefill.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docs/features/disagg_prefill.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docs/serving/data_parallel_deployment.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docs/serving/data_parallel_deployment.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docs/serving/online_serving/README.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docs/serving/online_serving/README.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docs/usage/security.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docs/usage/security.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "examples/disaggregated/example_connector/README.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/examples/disaggregated/example_connector/README.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "examples/scale_out/example_mm_serve.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/examples/scale_out/example_mm_serve.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "examples/scale_out/token_generation_client.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/examples/scale_out/token_generation_client.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/entrypoints/common/test_stale_rust_frontend.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/entrypoints/common/test_stale_rust_frontend.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/entrypoints/launchers/api_server/test_api_server_process_manager.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/entrypoints/launchers/api_server/test_api_server_process_manager.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/entrypoints/openai/chat_completion/test_chat_completion.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/entrypoints/openai/chat_completion/test_chat_completion.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/entrypoints/scale_out/render/test_render_multimodal.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/entrypoints/scale_out/render/test_render_multimodal.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/multimodal/media/test_connector.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/multimodal/media/test_connector.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/multimodal/media/test_unprocessable_entity_error.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/multimodal/media/test_unprocessable_entity_error.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/test_audio_media_size_precheck.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/test_audio_media_size_precheck.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/test_connections.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/test_connections.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/distributed/test_async_llm_dp.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/distributed/test_async_llm_dp.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/engine/test_core_engine_actor_manager.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/engine/test_core_engine_actor_manager.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/engine/test_dp_world_group_port.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/engine/test_dp_world_group_port.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/engine/test_startup_watch_processes.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/engine/test_startup_watch_processes.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/connections.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/connections.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/entrypoints/cli/serve.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/entrypoints/cli/serve.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/entrypoints/common/stale_rust_frontend.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/entrypoints/common/stale_rust_frontend.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/multimodal/media/base.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/multimodal/media/base.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/multimodal/media/connector.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/multimodal/media/connector.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/core/sched/interface.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/core/sched/interface.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/engine/coordinator.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/engine/coordinator.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/engine/utils.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/engine/utils.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/utils.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/utils.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/utils.py",
+      "line_start": 168,
+      "line_end": 186,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/utils.py#L168-L186"
+    }
+  ]
+}

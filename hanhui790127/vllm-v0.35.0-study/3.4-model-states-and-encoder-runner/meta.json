@@ -1,0 +1,593 @@
+{
+  "slug": "3.4-model-states-and-encoder-runner",
+  "title": "Model States and Encoder Runner",
+  "page_title": "Model States and Encoder Runner | hanhui790127/vllm-v0.35.0-study | DeepWiki",
+  "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/3.4-model-states-and-encoder-runner",
+  "http_status": 200,
+  "rendered": true,
+  "stats": {
+    "body_chars": 7350,
+    "html_bytes": 1105768,
+    "code_tags": 30,
+    "pre_blocks": 3,
+    "tables": 0,
+    "svg_total": 116,
+    "github_links": 86,
+    "headings": {
+      "h1": 1,
+      "h2": 3,
+      "h3": 5,
+      "h4": 0,
+      "h5": 0,
+      "h6": 0
+    },
+    "flowchart_svgs": 3
+  },
+  "figures": [
+    "fig_001.svg",
+    "fig_002.svg",
+    "fig_003.svg"
+  ],
+  "github_refs": [
+    {
+      "commit": "8046d172",
+      "path": "docs/design/cuda_graphs_multimodal.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docs/design/cuda_graphs_multimodal.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docs/usage/troubleshooting.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docs/usage/troubleshooting.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "examples/generate/multimodal/vision_language_offline.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/examples/generate/multimodal/vision_language_offline.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/distributed/test_deepseek_v41_multimodal_pcp.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/distributed/test_deepseek_v41_multimodal_pcp.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/kernels/attention/test_minimax_m3_varlen_cudagraph.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/kernels/attention/test_minimax_m3_varlen_cudagraph.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/kernels/attention/test_pack_unpack_triton.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/kernels/attention/test_pack_unpack_triton.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/kernels/core/test_fused_embed_norm.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/kernels/core/test_fused_embed_norm.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/kernels/core/test_vit_bilinear_pos_embed.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/kernels/core/test_vit_bilinear_pos_embed.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/kernels/mamba/test_memcpy_u64_tiled.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/kernels/mamba/test_memcpy_u64_tiled.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/kernels/mamba/test_precopy_mamba_align.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/kernels/mamba/test_precopy_mamba_align.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/kernels/mamba/test_ssu_dispatch.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/kernels/mamba/test_ssu_dispatch.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/model_executor/test_replayssm_warmup.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/model_executor/test_replayssm_warmup.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/models/inkling/test_sconv_metadata.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/models/inkling/test_sconv_metadata.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/models/kimi_k3/nvidia/specialized_decode/test_recoverssm_state.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/models/kimi_k3/nvidia/specialized_decode/test_recoverssm_state.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/models/kimi_k3/test_recoverssm_kernels.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/models/kimi_k3/test_recoverssm_kernels.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/models/multimodal/generation/test_gemma_ragged_audio.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/models/multimodal/generation/test_gemma_ragged_audio.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/models/multimodal/generation/test_vit_cudagraph.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/models/multimodal/generation/test_vit_cudagraph.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/models/multimodal/processing/test_gemma4.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/models/multimodal/processing/test_gemma4.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/models/multimodal/processing/test_gemma4_unified.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/models/multimodal/processing/test_gemma4_unified.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/models/multimodal/processing/test_video_budget.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/models/multimodal/processing/test_video_budget.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/attention/test_replayssm_metadata_builder.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/attention/test_replayssm_metadata_builder.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/attention/utils.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/attention/utils.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/cudagraph/test_encoder_cudagraph.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/cudagraph/test_encoder_cudagraph.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/cudagraph/test_encoder_only_full_cudagraph.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/cudagraph/test_encoder_only_full_cudagraph.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/e2e/general/test_mamba_prefix_cache.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/e2e/general/test_mamba_prefix_cache.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/e2e/test_replayssm_decode.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/e2e/test_replayssm_decode.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/worker/test_encoder_runner.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/worker/test_encoder_runner.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/worker/test_mamba_hybrid_model_state.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/worker/test_mamba_hybrid_model_state.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/worker/test_mamba_utils.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/worker/test_mamba_utils.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/fused_embed_norm.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/fused_embed_norm.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/mamba/mamba_mixer2.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/mamba/mamba_mixer2.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/mamba/mamba_utils.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/mamba/mamba_utils.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/mamba/ops/ssu_dispatch.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/mamba/ops/ssu_dispatch.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/layers/mamba/short_conv.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/layers/mamba/short_conv.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/models/diffusion_gemma.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/models/diffusion_gemma.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/models/dots_ocr.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/models/dots_ocr.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/models/embedding_gemma2.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/models/embedding_gemma2.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/models/ernie45_vl.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/models/ernie45_vl.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/models/gemma3_mm.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/models/gemma3_mm.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/models/gemma3n_mm.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/models/gemma3n_mm.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/models/gemma4_mm.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/models/gemma4_mm.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/models/gemma4_unified.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/models/gemma4_unified.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/models/glm4_1v.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/models/glm4_1v.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/models/interfaces.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/models/interfaces.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/models/qwen2_5_vl.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/models/qwen2_5_vl.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/models/qwen2_vl.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/models/qwen2_vl.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/models/qwen3_vl.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/models/qwen3_vl.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/models/step3_vl.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/models/step3_vl.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/warmup/replayssm_warmup.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/warmup/replayssm_warmup.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/kimi_k3/nvidia/ops/recoverssm.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/kimi_k3/nvidia/ops/recoverssm.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/kimi_k3/nvidia/recoverssm/__init__.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/kimi_k3/nvidia/recoverssm/__init__.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/kimi_k3/nvidia/recoverssm/cutedsl/__init__.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/kimi_k3/nvidia/recoverssm/cutedsl/__init__.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/models/kimi_k3/nvidia/specialized_decode/recoverssm/state.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/models/kimi_k3/nvidia/specialized_decode/recoverssm/state.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/backends/mamba2_attn.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/backends/mamba2_attn.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/backends/mamba_attn.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/backends/mamba_attn.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/encoder_cudagraph.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/encoder_cudagraph.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/encoder_cudagraph_defs.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/encoder_cudagraph_defs.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/gpu/mm/encoder_runner.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/gpu/mm/encoder_runner.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/gpu/model_states/__init__.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/gpu/model_states/__init__.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/gpu/model_states/default.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/gpu/model_states/default.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/gpu/model_states/encoder_decoder.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/gpu/model_states/encoder_decoder.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/gpu/model_states/encoder_only.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/gpu/model_states/encoder_only.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/gpu/model_states/interface.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/gpu/model_states/interface.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/gpu/model_states/mamba_hybrid.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/gpu/model_states/mamba_hybrid.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/gpu/model_states/recoverssm.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/gpu/model_states/recoverssm.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/mamba_utils.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/mamba_utils.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/gpu/model_states/interface.py",
+      "line_start": 1,
+      "line_end": 50,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/gpu/model_states/interface.py#L1-L50"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/gpu/model_states/default.py",
+      "line_start": 33,
+      "line_end": 85,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/gpu/model_states/default.py#L33-L85"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/gpu/model_states/encoder_decoder.py",
+      "line_start": 1,
+      "line_end": 30,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/gpu/model_states/encoder_decoder.py#L1-L30"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/gpu/model_states/encoder_only.py",
+      "line_start": 1,
+      "line_end": 30,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/gpu/model_states/encoder_only.py#L1-L30"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/gpu/model_states/mamba_hybrid.py",
+      "line_start": 77,
+      "line_end": 125,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/gpu/model_states/mamba_hybrid.py#L77-L125"
+    },
+    {
+      "commit": "8046d172",
+      "path": "1-50",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/1-50"
+    },
+    {
+      "commit": "8046d172",
+      "path": "33-85",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/33-85"
+    },
+    {
+      "commit": "8046d172",
+      "path": "77-125",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/77-125"
+    },
+    {
+      "commit": "8046d172",
+      "path": "1-100",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/1-100"
+    },
+    {
+      "commit": "8046d172",
+      "path": "151-167",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/151-167"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/encoder_cudagraph.py",
+      "line_start": 1,
+      "line_end": 120,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/encoder_cudagraph.py#L1-L120"
+    },
+    {
+      "commit": "8046d172",
+      "path": "1-150",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/1-150"
+    },
+    {
+      "commit": "8046d172",
+      "path": "1-60",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/1-60"
+    },
+    {
+      "commit": "8046d172",
+      "path": "1-87",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/1-87"
+    }
+  ]
+}

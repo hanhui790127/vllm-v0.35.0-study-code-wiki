@@ -1,0 +1,560 @@
+{
+  "slug": "7.4-weight-transfer-and-rl-integration",
+  "title": "Weight Transfer and RL Integration",
+  "page_title": "Weight Transfer and RL Integration | hanhui790127/vllm-v0.35.0-study | DeepWiki",
+  "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/7.4-weight-transfer-and-rl-integration",
+  "http_status": 200,
+  "rendered": true,
+  "stats": {
+    "body_chars": 12346,
+    "html_bytes": 1188381,
+    "code_tags": 46,
+    "pre_blocks": 5,
+    "tables": 0,
+    "svg_total": 134,
+    "github_links": 88,
+    "headings": {
+      "h1": 1,
+      "h2": 6,
+      "h3": 10,
+      "h4": 0,
+      "h5": 0,
+      "h6": 0
+    },
+    "flowchart_svgs": 5
+  },
+  "figures": [
+    "fig_001.svg",
+    "fig_002.svg",
+    "fig_003.svg",
+    "fig_004.svg",
+    "fig_005.svg"
+  ],
+  "github_refs": [
+    {
+      "commit": "8046d172",
+      "path": "docs/training/README.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docs/training/README.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docs/training/rollout_artifacts/README.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docs/training/rollout_artifacts/README.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docs/training/rollout_artifacts/prompt_token_id_logprobs.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docs/training/rollout_artifacts/prompt_token_id_logprobs.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docs/training/rollout_artifacts/routed_experts.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docs/training/rollout_artifacts/routed_experts.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docs/training/rollout_artifacts/sampling_mask.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docs/training/rollout_artifacts/sampling_mask.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docs/training/weight_updates/README.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docs/training/weight_updates/README.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docs/training/weight_updates/engines/connex.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docs/training/weight_updates/engines/connex.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docs/training/weight_updates/engines/ipc.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docs/training/weight_updates/engines/ipc.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docs/training/weight_updates/engines/m2n.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docs/training/weight_updates/engines/m2n.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docs/training/weight_updates/engines/nccl.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docs/training/weight_updates/engines/nccl.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docs/training/weight_updates/engines/sharded_rdt.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docs/training/weight_updates/engines/sharded_rdt.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docs/training/weight_updates/engines/sparse_disk.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docs/training/weight_updates/engines/sparse_disk.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "examples/rl/rlhf_async_new_apis.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/examples/rl/rlhf_async_new_apis.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "examples/rl/rlhf_http_ipc.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/examples/rl/rlhf_http_ipc.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "examples/rl/rlhf_http_ipc_no_vllm.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/examples/rl/rlhf_http_ipc_no_vllm.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "examples/rl/rlhf_http_nccl_no_vllm.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/examples/rl/rlhf_http_nccl_no_vllm.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "examples/rl/rlhf_ipc_fsdp_ep.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/examples/rl/rlhf_ipc_fsdp_ep.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "examples/rl/rlhf_nccl_fsdp_ep.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/examples/rl/rlhf_nccl_fsdp_ep.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "examples/rl/rlhf_sharded_rdt_small_ep.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/examples/rl/rlhf_sharded_rdt_small_ep.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "examples/rl/rlhf_sparse_nccl.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/examples/rl/rlhf_sparse_nccl.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/distributed/test_packed_tensor.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/distributed/test_packed_tensor.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/distributed/test_sharded_rdt_plan.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/distributed/test_sharded_rdt_plan.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/distributed/test_sharded_rdt_producer.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/distributed/test_sharded_rdt_producer.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/distributed/test_sharded_rdt_trainer.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/distributed/test_sharded_rdt_trainer.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/distributed/test_weight_transfer.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/distributed/test_weight_transfer.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/model_executor/model_loader/test_gpt_oss_weight_loading.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/model_executor/model_loader/test_gpt_oss_weight_loading.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/model_executor/model_loader/test_reload.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/model_executor/model_loader/test_reload.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/config/weight_transfer.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/config/weight_transfer.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/weight_transfer/base.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/weight_transfer/base.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/weight_transfer/connex_engine.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/weight_transfer/connex_engine.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/weight_transfer/factory.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/weight_transfer/factory.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/weight_transfer/ipc_engine.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/weight_transfer/ipc_engine.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/weight_transfer/nccl_common.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/weight_transfer/nccl_common.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/weight_transfer/nccl_engine.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/weight_transfer/nccl_engine.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/weight_transfer/packed_tensor.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/weight_transfer/packed_tensor.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/weight_transfer/sharded_rdt_common.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/weight_transfer/sharded_rdt_common.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/weight_transfer/sharded_rdt_engine.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/weight_transfer/sharded_rdt_engine.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/weight_transfer/sharded_rdt_trainer.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/weight_transfer/sharded_rdt_trainer.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/weight_transfer/sparse_disk_engine.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/weight_transfer/sparse_disk_engine.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/weight_transfer/sparse_nccl_engine.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/weight_transfer/sparse_nccl_engine.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/model_loader/reload/inplace.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/model_loader/reload/inplace.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/model_loader/reload/layerwise.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/model_loader/reload/layerwise.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/model_loader/reload/meta.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/model_loader/reload/meta.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/model_loader/reload/types.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/model_loader/reload/types.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/model_loader/reload/utils.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/model_loader/reload/utils.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/models/gpt_oss.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/models/gpt_oss.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/weight_transfer/factory.py",
+      "line_start": 102,
+      "line_end": 187,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/weight_transfer/factory.py#L102-L187"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/distributed/test_weight_transfer.py",
+      "line_start": 48,
+      "line_end": 53,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/distributed/test_weight_transfer.py#L48-L53"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/weight_transfer/factory.py",
+      "line_start": 102,
+      "line_end": 139,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/weight_transfer/factory.py#L102-L139"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/weight_transfer/factory.py",
+      "line_start": 141,
+      "line_end": 187,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/weight_transfer/factory.py#L141-L187"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/distributed/test_weight_transfer.py",
+      "line_start": 35,
+      "line_end": 47,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/distributed/test_weight_transfer.py#L35-L47"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/weight_transfer/nccl_engine.py",
+      "line_start": 166,
+      "line_end": 171,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/weight_transfer/nccl_engine.py#L166-L171"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/weight_transfer/nccl_engine.py",
+      "line_start": 86,
+      "line_end": 98,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/weight_transfer/nccl_engine.py#L86-L98"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/weight_transfer/nccl_common.py",
+      "line_start": 77,
+      "line_end": 117,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/weight_transfer/nccl_common.py#L77-L117"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/weight_transfer/sparse_nccl_engine.py",
+      "line_start": 58,
+      "line_end": 66,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/weight_transfer/sparse_nccl_engine.py#L58-L66"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/weight_transfer/sparse_nccl_engine.py",
+      "line_start": 5,
+      "line_end": 8,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/weight_transfer/sparse_nccl_engine.py#L5-L8"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/weight_transfer/sparse_nccl_engine.py",
+      "line_start": 84,
+      "line_end": 136,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/weight_transfer/sparse_nccl_engine.py#L84-L136"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/weight_transfer/ipc_engine.py",
+      "line_start": 113,
+      "line_end": 121,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/weight_transfer/ipc_engine.py#L113-L121"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/weight_transfer/ipc_engine.py",
+      "line_start": 53,
+      "line_end": 70,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/weight_transfer/ipc_engine.py#L53-L70"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/weight_transfer/sparse_nccl_engine.py",
+      "line_start": 58,
+      "line_end": 146,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/weight_transfer/sparse_nccl_engine.py#L58-L146"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/weight_transfer/packed_tensor.py",
+      "line_start": 1,
+      "line_end": 3,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/weight_transfer/packed_tensor.py#L1-L3"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/weight_transfer/packed_tensor.py",
+      "line_start": 18,
+      "line_end": 46,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/weight_transfer/packed_tensor.py#L18-L46"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/weight_transfer/packed_tensor.py",
+      "line_start": 49,
+      "line_end": 57,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/weight_transfer/packed_tensor.py#L49-L57"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/weight_transfer/packed_tensor.py",
+      "line_start": 25,
+      "line_end": 30,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/weight_transfer/packed_tensor.py#L25-L30"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/weight_transfer/packed_tensor.py",
+      "line_start": 82,
+      "line_end": 105,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/weight_transfer/packed_tensor.py#L82-L105"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/weight_transfer/packed_tensor.py",
+      "line_start": 33,
+      "line_end": 164,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/weight_transfer/packed_tensor.py#L33-L164"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/model_executor/model_loader/test_reload.py",
+      "line_start": 33,
+      "line_end": 46,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/model_executor/model_loader/test_reload.py#L33-L46"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/model_loader/reload/layerwise.py",
+      "line_start": 74,
+      "line_end": 84,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/model_loader/reload/layerwise.py#L74-L84"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/model_loader/reload/layerwise.py",
+      "line_start": 97,
+      "line_end": 153,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/model_loader/reload/layerwise.py#L97-L153"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/model_loader/reload/layerwise.py",
+      "line_start": 106,
+      "line_end": 113,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/model_loader/reload/layerwise.py#L106-L113"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/model_loader/reload/layerwise.py",
+      "line_start": 150,
+      "line_end": 161,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/model_loader/reload/layerwise.py#L150-L161"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/model_loader/reload/layerwise.py",
+      "line_start": 107,
+      "line_end": 112,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/model_loader/reload/layerwise.py#L107-L112"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/model_loader/reload/layerwise.py",
+      "line_start": 74,
+      "line_end": 138,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/model_loader/reload/layerwise.py#L74-L138"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/model_executor/model_loader/reload/meta.py",
+      "line_start": 123,
+      "line_end": 161,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/model_executor/model_loader/reload/meta.py#L123-L161"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/weight_transfer/factory.py",
+      "line_start": 155,
+      "line_end": 187,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/weight_transfer/factory.py#L155-L187"
+    }
+  ]
+}

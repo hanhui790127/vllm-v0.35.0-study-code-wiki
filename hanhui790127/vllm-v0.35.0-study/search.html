@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>搜索 | vLLM v0.35.0 Study Wiki</title>
+<link rel="stylesheet" href="../../_assets/css/15730e9f7c5c55ef.css"/>
+<link rel="stylesheet" href="../../_assets/css/084ccf8771a7559a.css"/>
+<style>
+:root{--bg:#f8f7f6;--fg:#1f2328;--muted:#656d76;--border:#d0d7de;--accent:#0969da;--card:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"PingFang SC","Microsoft YaHei",sans-serif}
+.wrap{max-width:920px;margin:0 auto;padding:28px 20px 80px}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.hd{display:flex;align-items:center;gap:14px;margin-bottom:6px}
+.hd h1{font-size:24px;margin:0}
+.badge{font-size:12px;color:var(--muted);border:1px solid var(--border);border-radius:20px;padding:2px 10px}
+.sub{color:var(--muted);font-size:13px;margin:0 0 22px}
+.searchbar{display:flex;gap:10px;margin-bottom:18px}
+.searchbar input{flex:1;padding:12px 14px;font-size:15px;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--fg);outline:none}
+.searchbar input:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(9,105,218,.15)}
+.searchbar button{padding:0 20px;border:0;border-radius:8px;background:var(--accent);color:#fff;font-size:14px;cursor:pointer}
+.topics{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.topic{font-size:12px;padding:5px 11px;border:1px solid var(--border);border-radius:16px;background:var(--card);cursor:pointer;color:var(--fg)}
+.topic:hover,.topic.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+.stat{color:var(--muted);font-size:13px;margin-bottom:12px}
+.res{background:var(--card);border:1px solid var(--border);border-radius:8px;padding:14px 16px;margin-bottom:12px}
+.res h3{margin:0 0 6px;font-size:16px}
+.res .meta{font-size:12px;color:var(--muted);margin-bottom:8px}
+.res .snip{font-size:13px;line-height:1.6;color:#424a53;white-space:pre-wrap;word-break:break-word}
+mark{background:#fff3b0;color:inherit;padding:0 2px;border-radius:2px}
+.empty{color:var(--muted);padding:40px 0;text-align:center}
+.nav{font-size:13px;margin-bottom:20px}
+</style></head>
+<body><div class="wrap">
+<div class="nav"><a href="index.html">← 返回 vLLM v0.35.0 Study Wiki 首页</a></div>
+<div class="hd"><h1>搜索 vLLM v0.35.0 Study Wiki</h1><span class="badge">58 页 · 全文检索</span></div>
+<p class="sub">输入关键词搜索正文、标题与主题；支持空格分隔的多关键词（全部匹配）。点击下方主题标签可按章节筛选。</p>
+<div class="searchbar"><input id="q" type="search" placeholder="例如：KV Cache、Scheduler、speculative decoding…" autocomplete="off"/><button id="go">搜索</button></div>
+<div class="topics" id="topics"></div>
+<div class="stat" id="stat"></div>
+<div id="results"></div>
+</div>
+<script src="_search/search-data.js"></script>
+<script>
+(function(){
+  var IDX = window.__DW_SEARCH_INDEX__ || {pages:[],topics:{}};
+  var pages = IDX.pages, topics = IDX.topics;
+  var qEl=document.getElementById('q'), resEl=document.getElementById('results'),
+      statEl=document.getElementById('stat'), topicEl=document.getElementById('topics');
+  var activeTopic='';
+  // 主题标签
+  var order = Object.keys(topics).sort(function(a,b){return (a==='0')?-1:(b==='0')?1:(parseInt(a)-parseInt(b));});
+  order.forEach(function(k){
+    var b=document.createElement('button'); b.className='topic'+(k==='0'?' on':'');
+    b.textContent=(k==='0'?'全部':k+' · '+topics[k]); b.dataset.topic=(k==='0'?'':k);
+    b.onclick=function(){ activeTopic=this.dataset.topic;
+      [].forEach.call(topicEl.children,function(c){c.classList.remove('on');}); this.classList.add('on'); render();};
+    topicEl.appendChild(b);
+  });
+  function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+  function hl(s, terms){
+    s=esc(s);
+    terms.forEach(function(t){ if(!t) return;
+      try{ var re=new RegExp('('+t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','ig'); s=s.replace(re,'<mark>$1</mark>'); }catch(e){}
+    });
+    return s;
+  }
+  function snippet(text, terms){
+    var low=text.toLowerCase(), pos=-1;
+    for(var i=0;i<terms.length;i++){ if(terms[i]){ pos=low.indexOf(terms[i].toLowerCase()); if(pos>=0) break; } }
+    if(pos<0) pos=0;
+    var start=Math.max(0,pos-90), end=Math.min(text.length,start+320);
+    return (start>0?'…':'')+text.slice(start,end)+(end<text.length?'…':'');
+  }
+  function render(){
+    var raw=qEl.value.trim(), terms=raw.split(/\s+/).filter(Boolean).slice(0,6);
+    var pool = activeTopic ? pages.filter(function(p){return p.topic===activeTopic;}) : pages;
+    var out=[];
+    pool.forEach(function(p){
+      if(terms.length){
+        var hay=(p.title+'\n'+p.text).toLowerCase();
+        for(var i=0;i<terms.length;i++){ if(hay.indexOf(terms[i].toLowerCase())<0) return; }
+      }
+      out.push(p);
+    });
+    statEl.textContent = '找到 ' + out.length + ' 个结果' + (raw?('：'+raw):'') + (activeTopic?(' · 主题 '+topics[activeTopic]):'');
+    if(!out.length){ resEl.innerHTML='<div class="empty">没有匹配结果，换个关键词试试。</div>'; return; }
+    var frag=document.createDocumentFragment();
+    out.slice(0,60).forEach(function(p){
+      var d=document.createElement('div'); d.className='res';
+      var h=document.createElement('h3'), a=document.createElement('a');
+      a.href=p.path; a.textContent=p.title; h.appendChild(a); d.appendChild(h);
+      var meta=document.createElement('div'); meta.className='meta';
+      meta.textContent='主题 '+(topics[p.topic]||p.topic)+' · '+p.slug; d.appendChild(meta);
+      var sn=document.createElement('div'); sn.className='snip';
+      sn.innerHTML=terms.length?hl(snippet(p.text,terms),terms):hl(p.text.slice(0,260),[]); d.appendChild(sn);
+      frag.appendChild(d);
+    });
+    resEl.innerHTML=''; resEl.appendChild(frag);
+  }
+  qEl.addEventListener('input',render);
+  document.getElementById('go').onclick=render;
+  render();
+})();
+</script></body></html>

@@ -1,0 +1,339 @@
+{
+  "slug": "2.3-kv-cache-management-and-prefix-caching",
+  "title": "KV Cache Management and Prefix Caching",
+  "page_title": "KV Cache Management and Prefix Caching | hanhui790127/vllm-v0.35.0-study | DeepWiki",
+  "url": "https://deepwiki.com/hanhui790127/vllm-v0.35.0-study/2.3-kv-cache-management-and-prefix-caching",
+  "http_status": 200,
+  "rendered": true,
+  "stats": {
+    "body_chars": 8241,
+    "html_bytes": 1016732,
+    "code_tags": 60,
+    "pre_blocks": 4,
+    "tables": 1,
+    "svg_total": 76,
+    "github_links": 47,
+    "headings": {
+      "h1": 1,
+      "h2": 6,
+      "h3": 6,
+      "h4": 0,
+      "h5": 0,
+      "h6": 0
+    },
+    "flowchart_svgs": 1
+  },
+  "figures": [
+    "fig_001.svg"
+  ],
+  "github_refs": [
+    {
+      "commit": "8046d172",
+      "path": "csrc/hisparse_kernels.cu",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/csrc/hisparse_kernels.cu"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docs/design/hisparse.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docs/design/hisparse.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docs/features/automatic_prefix_caching.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docs/features/automatic_prefix_caching.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docs/mkdocs/gen_files/generate_metrics.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docs/mkdocs/gen_files/generate_metrics.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "docs/usage/metrics.md",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/docs/usage/metrics.md?plain=1"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/attention/test_flashinfer_sparse_mla_sm120_api.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/attention/test_flashinfer_sparse_mla_sm120_api.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/core/prefix_cache/test_partial_prefix_cache_hits.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/core/prefix_cache/test_partial_prefix_cache_hits.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/core/test_kv_cache_utils.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/core/test_kv_cache_utils.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/core/test_mamba_align_chunk_split.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/core/test_mamba_align_chunk_split.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/core/test_prefix_caching.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/core/test_prefix_caching.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/core/test_single_type_kv_cache_manager.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/core/test_single_type_kv_cache_manager.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/kv_connector/unit/test_hisparse_connector.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/kv_connector/unit/test_hisparse_connector.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/kv_connector/unit/test_hisparse_stats.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/kv_connector/unit/test_hisparse_stats.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/worker/test_attn_utils.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/worker/test_attn_utils.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/worker/test_kv_block_zeroer.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/worker/test_kv_block_zeroer.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/worker/test_kv_cache_allocation_scope.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/worker/test_kv_cache_allocation_scope.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/worker/test_utils.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/worker/test_utils.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/kv_transfer/kv_connector/v1/hisparse/connector.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/kv_transfer/kv_connector/v1/hisparse/connector.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/kv_transfer/kv_connector/v1/hisparse/stats.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/kv_transfer/kv_connector/v1/hisparse/stats.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/distributed/kv_transfer/kv_connector/v1/hisparse/worker.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/distributed/kv_transfer/kv_connector/v1/hisparse/worker.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/backends/mla/flashinfer_mla_sparse_sm120.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/backends/mla/flashinfer_mla_sparse_sm120.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/attention/backends/mla/index_group.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/attention/backends/mla/index_group.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/core/block_pool.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/core/block_pool.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/core/kv_cache_coordinator.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/core/kv_cache_coordinator.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/core/kv_cache_manager.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/core/kv_cache_manager.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/core/kv_cache_utils.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/core/kv_cache_utils.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/core/single_type_kv_cache_manager.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/core/single_type_kv_cache_manager.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/hisparse/binding.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/hisparse/binding.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/hisparse/coordinator.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/hisparse/coordinator.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/hisparse/runtime.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/hisparse/runtime.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/hisparse/types.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/hisparse/types.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/kv_cache_interface.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/kv_cache_interface.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/gpu/attn_utils.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/gpu/attn_utils.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/worker/utils.py",
+      "line_start": null,
+      "line_end": null,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/worker/utils.py"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/core/kv_cache_utils.py",
+      "line_start": 160,
+      "line_end": 178,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/core/kv_cache_utils.py#L160-L178"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/core/kv_cache_utils.py",
+      "line_start": 42,
+      "line_end": 45,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/core/kv_cache_utils.py#L42-L45"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/core/kv_cache_utils.py",
+      "line_start": 47,
+      "line_end": 68,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/core/kv_cache_utils.py#L47-L68"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/core/kv_cache_utils.py",
+      "line_start": 88,
+      "line_end": 156,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/core/kv_cache_utils.py#L88-L156"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/core/kv_cache_coordinator.py",
+      "line_start": 83,
+      "line_end": 133,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/core/kv_cache_coordinator.py#L83-L133"
+    },
+    {
+      "commit": "8046d172",
+      "path": "vllm/v1/core/kv_cache_coordinator.py",
+      "line_start": 104,
+      "line_end": 107,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/vllm/v1/core/kv_cache_coordinator.py#L104-L107"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/core/prefix_cache/test_partial_prefix_cache_hits.py",
+      "line_start": 48,
+      "line_end": 86,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/core/prefix_cache/test_partial_prefix_cache_hits.py#L48-L86"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/core/test_kv_cache_utils.py",
+      "line_start": 121,
+      "line_end": 135,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/core/test_kv_cache_utils.py#L121-L135"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/core/test_kv_cache_utils.py",
+      "line_start": 136,
+      "line_end": 140,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/core/test_kv_cache_utils.py#L136-L140"
+    },
+    {
+      "commit": "8046d172",
+      "path": "tests/v1/core/test_prefix_caching.py",
+      "line_start": 30,
+      "line_end": 34,
+      "url": "https://github.com/hanhui790127/vllm-v0.35.0-study/blob/8046d172/tests/v1/core/test_prefix_caching.py#L30-L34"
+    }
+  ]
+}
